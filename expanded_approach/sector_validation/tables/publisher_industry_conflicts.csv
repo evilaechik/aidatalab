@@ -1,0 +1,2 @@
+company_id,company,publisher_map_name,identity_match_method,ranking_rank,publisher_map_rank,rank_agrees,revenue_agrees,industry_agrees,publisher_map_industry,ranking_industry,latitude,longitude,cbsa_match_n,cbsa_assignment_method,company_broad_industry
+f2025_136,GuideWell Mutual Holding,GuideWell Mutual Holding,normalized_publisher_name,136,136,True,True,False,"Insurance: Life, Health (stock)",Health Care: Insurance and Managed Care,30.2529258,-81.5462036,1,2023_500k_cartographic_point_in_polygon,Financials

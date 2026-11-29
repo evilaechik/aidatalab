@@ -1,0 +1,252 @@
+check,passed
+All frozen inputs retain original hashes,True
+All 500 source sectors and industries match,True
+One row per partition metro and all 21 sectors,True
+Sector counts reconstruct independently,True
+Sector probabilities reconstruct independently,True
+Sectors add to aggregate observed,True
+Sectors add to aggregate expected,True
+provided_outer_0 excludes test and Atlanta,True
+provided_outer_0 sector employment baseline,True
+provided_outer_1 excludes test and Atlanta,True
+provided_outer_1 sector employment baseline,True
+provided_outer_2 excludes test and Atlanta,True
+provided_outer_2 sector employment baseline,True
+provided_outer_3 excludes test and Atlanta,True
+provided_outer_3 sector employment baseline,True
+provided_outer_4 excludes test and Atlanta,True
+provided_outer_4 sector employment baseline,True
+random_1_outer_0 excludes test and Atlanta,True
+random_1_outer_0 sector employment baseline,True
+random_1_outer_1 excludes test and Atlanta,True
+random_1_outer_1 sector employment baseline,True
+random_1_outer_2 excludes test and Atlanta,True
+random_1_outer_2 sector employment baseline,True
+random_1_outer_3 excludes test and Atlanta,True
+random_1_outer_3 sector employment baseline,True
+random_1_outer_4 excludes test and Atlanta,True
+random_1_outer_4 sector employment baseline,True
+random_2_outer_0 excludes test and Atlanta,True
+random_2_outer_0 sector employment baseline,True
+random_2_outer_1 excludes test and Atlanta,True
+random_2_outer_1 sector employment baseline,True
+random_2_outer_2 excludes test and Atlanta,True
+random_2_outer_2 sector employment baseline,True
+random_2_outer_3 excludes test and Atlanta,True
+random_2_outer_3 sector employment baseline,True
+random_2_outer_4 excludes test and Atlanta,True
+random_2_outer_4 sector employment baseline,True
+random_3_outer_0 excludes test and Atlanta,True
+random_3_outer_0 sector employment baseline,True
+random_3_outer_1 excludes test and Atlanta,True
+random_3_outer_1 sector employment baseline,True
+random_3_outer_2 excludes test and Atlanta,True
+random_3_outer_2 sector employment baseline,True
+random_3_outer_3 excludes test and Atlanta,True
+random_3_outer_3 sector employment baseline,True
+random_3_outer_4 excludes test and Atlanta,True
+random_3_outer_4 sector employment baseline,True
+random_4_outer_0 excludes test and Atlanta,True
+random_4_outer_0 sector employment baseline,True
+random_4_outer_1 excludes test and Atlanta,True
+random_4_outer_1 sector employment baseline,True
+random_4_outer_2 excludes test and Atlanta,True
+random_4_outer_2 sector employment baseline,True
+random_4_outer_3 excludes test and Atlanta,True
+random_4_outer_3 sector employment baseline,True
+random_4_outer_4 excludes test and Atlanta,True
+random_4_outer_4 sector employment baseline,True
+random_5_outer_0 excludes test and Atlanta,True
+random_5_outer_0 sector employment baseline,True
+random_5_outer_1 excludes test and Atlanta,True
+random_5_outer_1 sector employment baseline,True
+random_5_outer_2 excludes test and Atlanta,True
+random_5_outer_2 sector employment baseline,True
+random_5_outer_3 excludes test and Atlanta,True
+random_5_outer_3 sector employment baseline,True
+random_5_outer_4 excludes test and Atlanta,True
+random_5_outer_4 sector employment baseline,True
+region_block_outer_0 excludes test and Atlanta,True
+region_block_outer_0 sector employment baseline,True
+region_block_outer_1 excludes test and Atlanta,True
+region_block_outer_1 sector employment baseline,True
+region_block_outer_2 excludes test and Atlanta,True
+region_block_outer_2 sector employment baseline,True
+region_block_outer_3 excludes test and Atlanta,True
+region_block_outer_3 sector employment baseline,True
+Average losses within metro before comparison,True
+All sector populations reported,True
+Aerospace & Defense paired interval,True
+Apparel paired interval,True
+Business Services paired interval,True
+Chemicals paired interval,True
+Energy paired interval,True
+Engineering & Construction paired interval,True
+Financials paired interval,True
+Food & Drug Stores paired interval,True
+"Food, Beverages & Tobacco paired interval",True
+Health Care paired interval,True
+"Hotels, Restaurants & Leisure paired interval",True
+Household Products paired interval,True
+Industrials paired interval,True
+Materials paired interval,True
+Media paired interval,True
+Motor Vehicles & Parts paired interval,True
+Retailing paired interval,True
+Technology paired interval,True
+Telecommunications paired interval,True
+Transportation paired interval,True
+Wholesalers paired interval,True
+Atlanta final sectors reconstruct,True
+Atlanta observed remains 15,True
+Every sector gate has all declared conditions,True
+All 34 saved outer fits for two families,True
+Gap rank ranges reconstruct,True
+provided_outer_0 FULL Atlanta reload,True
+provided_outer_0 NO_RATES Atlanta reload,True
+provided_outer_1 FULL Atlanta reload,True
+provided_outer_1 NO_RATES Atlanta reload,True
+provided_outer_2 FULL Atlanta reload,True
+provided_outer_2 NO_RATES Atlanta reload,True
+provided_outer_3 FULL Atlanta reload,True
+provided_outer_3 NO_RATES Atlanta reload,True
+provided_outer_4 FULL Atlanta reload,True
+provided_outer_4 NO_RATES Atlanta reload,True
+random_1_outer_0 FULL Atlanta reload,True
+random_1_outer_0 NO_RATES Atlanta reload,True
+random_1_outer_1 FULL Atlanta reload,True
+random_1_outer_1 NO_RATES Atlanta reload,True
+random_1_outer_2 FULL Atlanta reload,True
+random_1_outer_2 NO_RATES Atlanta reload,True
+random_1_outer_3 FULL Atlanta reload,True
+random_1_outer_3 NO_RATES Atlanta reload,True
+random_1_outer_4 FULL Atlanta reload,True
+random_1_outer_4 NO_RATES Atlanta reload,True
+random_2_outer_0 FULL Atlanta reload,True
+random_2_outer_0 NO_RATES Atlanta reload,True
+random_2_outer_1 FULL Atlanta reload,True
+random_2_outer_1 NO_RATES Atlanta reload,True
+random_2_outer_2 FULL Atlanta reload,True
+random_2_outer_2 NO_RATES Atlanta reload,True
+random_2_outer_3 FULL Atlanta reload,True
+random_2_outer_3 NO_RATES Atlanta reload,True
+random_2_outer_4 FULL Atlanta reload,True
+random_2_outer_4 NO_RATES Atlanta reload,True
+random_3_outer_0 FULL Atlanta reload,True
+random_3_outer_0 NO_RATES Atlanta reload,True
+random_3_outer_1 FULL Atlanta reload,True
+random_3_outer_1 NO_RATES Atlanta reload,True
+random_3_outer_2 FULL Atlanta reload,True
+random_3_outer_2 NO_RATES Atlanta reload,True
+random_3_outer_3 FULL Atlanta reload,True
+random_3_outer_3 NO_RATES Atlanta reload,True
+random_3_outer_4 FULL Atlanta reload,True
+random_3_outer_4 NO_RATES Atlanta reload,True
+random_4_outer_0 FULL Atlanta reload,True
+random_4_outer_0 NO_RATES Atlanta reload,True
+random_4_outer_1 FULL Atlanta reload,True
+random_4_outer_1 NO_RATES Atlanta reload,True
+random_4_outer_2 FULL Atlanta reload,True
+random_4_outer_2 NO_RATES Atlanta reload,True
+random_4_outer_3 FULL Atlanta reload,True
+random_4_outer_3 NO_RATES Atlanta reload,True
+random_4_outer_4 FULL Atlanta reload,True
+random_4_outer_4 NO_RATES Atlanta reload,True
+random_5_outer_0 FULL Atlanta reload,True
+random_5_outer_0 NO_RATES Atlanta reload,True
+random_5_outer_1 FULL Atlanta reload,True
+random_5_outer_1 NO_RATES Atlanta reload,True
+random_5_outer_2 FULL Atlanta reload,True
+random_5_outer_2 NO_RATES Atlanta reload,True
+random_5_outer_3 FULL Atlanta reload,True
+random_5_outer_3 NO_RATES Atlanta reload,True
+random_5_outer_4 FULL Atlanta reload,True
+random_5_outer_4 NO_RATES Atlanta reload,True
+region_block_outer_0 FULL Atlanta reload,True
+region_block_outer_0 NO_RATES Atlanta reload,True
+region_block_outer_1 FULL Atlanta reload,True
+region_block_outer_1 NO_RATES Atlanta reload,True
+region_block_outer_2 FULL Atlanta reload,True
+region_block_outer_2 NO_RATES Atlanta reload,True
+region_block_outer_3 FULL Atlanta reload,True
+region_block_outer_3 NO_RATES Atlanta reload,True
+EXCLUDE_BLOCK all 99 metros and correct roster,True
+EXCLUDE_BLOCK fold 0 training geography,True
+EXCLUDE_BLOCK fold 0 reloaded probability,True
+EXCLUDE_BLOCK fold 0 correct target,True
+EXCLUDE_BLOCK fold 1 training geography,True
+EXCLUDE_BLOCK fold 1 reloaded probability,True
+EXCLUDE_BLOCK fold 1 correct target,True
+EXCLUDE_BLOCK fold 2 training geography,True
+EXCLUDE_BLOCK fold 2 reloaded probability,True
+EXCLUDE_BLOCK fold 2 correct target,True
+EXCLUDE_BLOCK fold 3 training geography,True
+EXCLUDE_BLOCK fold 3 reloaded probability,True
+EXCLUDE_BLOCK fold 3 correct target,True
+EXCLUDE_BLOCK fold 4 training geography,True
+EXCLUDE_BLOCK fold 4 reloaded probability,True
+EXCLUDE_BLOCK fold 4 correct target,True
+EXCLUDE_BLOCK final training excludes Atlanta,True
+EXCLUDE_BLOCK final Atlanta reload,True
+EXCLUDE_BLOCK final sector predictions reconstruct,True
+QVC_LATER_2025 QVC moves exactly one selected point,True
+QVC_LATER_2025 all 99 metros and correct roster,True
+QVC_LATER_2025 fold 0 training geography,True
+QVC_LATER_2025 fold 0 reloaded probability,True
+QVC_LATER_2025 fold 0 correct target,True
+QVC_LATER_2025 fold 1 training geography,True
+QVC_LATER_2025 fold 1 reloaded probability,True
+QVC_LATER_2025 fold 1 correct target,True
+QVC_LATER_2025 fold 2 training geography,True
+QVC_LATER_2025 fold 2 reloaded probability,True
+QVC_LATER_2025 fold 2 correct target,True
+QVC_LATER_2025 fold 3 training geography,True
+QVC_LATER_2025 fold 3 reloaded probability,True
+QVC_LATER_2025 fold 3 correct target,True
+QVC_LATER_2025 fold 4 training geography,True
+QVC_LATER_2025 fold 4 reloaded probability,True
+QVC_LATER_2025 fold 4 correct target,True
+QVC_LATER_2025 final training excludes Atlanta,True
+QVC_LATER_2025 final Atlanta reload,True
+QVC_LATER_2025 final sector predictions reconstruct,True
+GUIDEWELL_HEALTH_SECTOR all 99 metros and correct roster,True
+GUIDEWELL_HEALTH_SECTOR fold 0 training geography,True
+GUIDEWELL_HEALTH_SECTOR fold 0 reloaded probability,True
+GUIDEWELL_HEALTH_SECTOR fold 0 correct target,True
+GUIDEWELL_HEALTH_SECTOR fold 1 training geography,True
+GUIDEWELL_HEALTH_SECTOR fold 1 reloaded probability,True
+GUIDEWELL_HEALTH_SECTOR fold 1 correct target,True
+GUIDEWELL_HEALTH_SECTOR fold 2 training geography,True
+GUIDEWELL_HEALTH_SECTOR fold 2 reloaded probability,True
+GUIDEWELL_HEALTH_SECTOR fold 2 correct target,True
+GUIDEWELL_HEALTH_SECTOR fold 3 training geography,True
+GUIDEWELL_HEALTH_SECTOR fold 3 reloaded probability,True
+GUIDEWELL_HEALTH_SECTOR fold 3 correct target,True
+GUIDEWELL_HEALTH_SECTOR fold 4 training geography,True
+GUIDEWELL_HEALTH_SECTOR fold 4 reloaded probability,True
+GUIDEWELL_HEALTH_SECTOR fold 4 correct target,True
+GUIDEWELL_HEALTH_SECTOR final training excludes Atlanta,True
+GUIDEWELL_HEALTH_SECTOR final Atlanta reload,True
+GUIDEWELL_HEALTH_SECTOR final sector predictions reconstruct,True
+JOINT QVC moves exactly one selected point,True
+JOINT all 99 metros and correct roster,True
+JOINT fold 0 training geography,True
+JOINT fold 0 reloaded probability,True
+JOINT fold 0 correct target,True
+JOINT fold 1 training geography,True
+JOINT fold 1 reloaded probability,True
+JOINT fold 1 correct target,True
+JOINT fold 2 training geography,True
+JOINT fold 2 reloaded probability,True
+JOINT fold 2 correct target,True
+JOINT fold 3 training geography,True
+JOINT fold 3 reloaded probability,True
+JOINT fold 3 correct target,True
+JOINT fold 4 training geography,True
+JOINT fold 4 reloaded probability,True
+JOINT fold 4 correct target,True
+JOINT final training excludes Atlanta,True
+JOINT final Atlanta reload,True
+JOINT final sector predictions reconstruct,True
+All 15 Atlanta firms receive dated primary HQ role review,True
+Evidence has sources and 2025 dates,True

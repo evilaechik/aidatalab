@@ -1,0 +1,1429 @@
+partition,fold,family,company_broad_industry,expected,observed
+provided,0,FULL,Aerospace & Defense,0.24155351656898155,0
+provided,0,FULL,Apparel,0.07666542636337884,0
+provided,0,FULL,Business Services,0.3545240211718436,1
+provided,0,FULL,Chemicals,0.253463838470972,0
+provided,0,FULL,Energy,1.1510336975642699,1
+provided,0,FULL,Engineering & Construction,0.22789170353684238,1
+provided,0,FULL,Financials,2.2531247343554037,2
+provided,0,FULL,Food & Drug Stores,0.10001637676730049,0
+provided,0,FULL,"Food, Beverages & Tobacco",0.4806253121105433,1
+provided,0,FULL,Health Care,0.9469086923901442,0
+provided,0,FULL,"Hotels, Restaurants & Leisure",0.21675299927415648,0
+provided,0,FULL,Household Products,0.1532772458014412,1
+provided,0,FULL,Industrials,0.39027209452942335,1
+provided,0,FULL,Materials,0.3500989201947931,1
+provided,0,FULL,Media,0.19636283920773623,0
+provided,0,FULL,Motor Vehicles & Parts,0.19378224859009105,0
+provided,0,FULL,Retailing,0.8958230502553374,2
+provided,0,FULL,Technology,1.2489184633262351,0
+provided,0,FULL,Telecommunications,0.13437634165330647,0
+provided,0,FULL,Transportation,0.32938587055618657,3
+provided,0,FULL,Wholesalers,0.40889487631342064,1
+provided,0,NO_RATES,Aerospace & Defense,0.24658787008697408,0
+provided,0,NO_RATES,Apparel,0.07823408715165996,0
+provided,0,NO_RATES,Business Services,0.36177772247173073,1
+provided,0,NO_RATES,Chemicals,0.2587514504198083,0
+provided,0,NO_RATES,Energy,1.174605261184567,1
+provided,0,NO_RATES,Engineering & Construction,0.23255715652626918,1
+provided,0,NO_RATES,Financials,2.299558983462888,2
+provided,0,NO_RATES,Food & Drug Stores,0.10206046318985185,0
+provided,0,NO_RATES,"Food, Beverages & Tobacco",0.4904740730954027,1
+provided,0,NO_RATES,Health Care,0.9664911765927263,0
+provided,0,NO_RATES,"Hotels, Restaurants & Leisure",0.2211861656817506,0
+provided,0,NO_RATES,Household Products,0.15641389928573557,1
+provided,0,NO_RATES,Industrials,0.39841365061206935,1
+provided,0,NO_RATES,Materials,0.35740384671540676,1
+provided,0,NO_RATES,Media,0.20037975840987068,0
+provided,0,NO_RATES,Motor Vehicles & Parts,0.1978234645296934,0
+provided,0,NO_RATES,Retailing,0.9141550229309267,2
+provided,0,NO_RATES,Technology,1.2743189731250393,0
+provided,0,NO_RATES,Telecommunications,0.13712570072305447,0
+provided,0,NO_RATES,Transportation,0.33612685533858006,3
+provided,0,NO_RATES,Wholesalers,0.4172643322441151,1
+provided,1,FULL,Aerospace & Defense,0.2592252982012083,0
+provided,1,FULL,Apparel,0.07923703882570743,0
+provided,1,FULL,Business Services,0.35490694972563236,1
+provided,1,FULL,Chemicals,0.2809952206495244,0
+provided,1,FULL,Energy,1.229395331610634,1
+provided,1,FULL,Engineering & Construction,0.23504790873734888,1
+provided,1,FULL,Financials,2.1943789474110216,2
+provided,1,FULL,Food & Drug Stores,0.10110112952558016,0
+provided,1,FULL,"Food, Beverages & Tobacco",0.5290256776028558,1
+provided,1,FULL,Health Care,1.0842801042086745,0
+provided,1,FULL,"Hotels, Restaurants & Leisure",0.2179073097254712,0
+provided,1,FULL,Household Products,0.1565998400935397,1
+provided,1,FULL,Industrials,0.42509881221265294,1
+provided,1,FULL,Materials,0.39093181757129164,1
+provided,1,FULL,Media,0.20233647904596544,0
+provided,1,FULL,Motor Vehicles & Parts,0.21222154707467988,0
+provided,1,FULL,Retailing,0.8862724050889724,2
+provided,1,FULL,Technology,1.7619750568985477,0
+provided,1,FULL,Telecommunications,0.14049285279962911,0
+provided,1,FULL,Transportation,0.33263028093442293,3
+provided,1,FULL,Wholesalers,0.42550166708414217,1
+provided,1,NO_RATES,Aerospace & Defense,0.2496853060049532,0
+provided,1,NO_RATES,Apparel,0.07636441926676779,0
+provided,1,NO_RATES,Business Services,0.34203772783583947,1
+provided,1,NO_RATES,Chemicals,0.2706531421370447,0
+provided,1,NO_RATES,Energy,1.1848539677631047,1
+provided,1,NO_RATES,Engineering & Construction,0.2265215652678701,1
+provided,1,NO_RATES,Financials,2.114990203225812,2
+provided,1,NO_RATES,Food & Drug Stores,0.09743699893446213,0
+provided,1,NO_RATES,"Food, Beverages & Tobacco",0.509846956476212,1
+provided,1,NO_RATES,Health Care,1.0448840133673598,0
+provided,1,NO_RATES,"Hotels, Restaurants & Leisure",0.21001006724801397,0
+provided,1,NO_RATES,Household Products,0.15092109306111473,1
+provided,1,NO_RATES,Industrials,0.40944791076637527,1
+provided,1,NO_RATES,Materials,0.37654411559348094,1
+provided,1,NO_RATES,Media,0.19500140512665698,0
+provided,1,NO_RATES,Motor Vehicles & Parts,0.20440940740893565,0
+provided,1,NO_RATES,Retailing,0.8541360068194551,2
+provided,1,NO_RATES,Technology,1.6996582724104499,0
+provided,1,NO_RATES,Telecommunications,0.13539926708434905,0
+provided,1,NO_RATES,Transportation,0.3205667196218296,3
+provided,1,NO_RATES,Wholesalers,0.41007403164056816,1
+provided,2,FULL,Aerospace & Defense,0.21887656043484677,0
+provided,2,FULL,Apparel,0.07930147508367438,0
+provided,2,FULL,Business Services,0.37649045394510317,1
+provided,2,FULL,Chemicals,0.24336401164487778,0
+provided,2,FULL,Energy,1.241365783873638,1
+provided,2,FULL,Engineering & Construction,0.24586857304151916,1
+provided,2,FULL,Financials,2.3934960881519856,2
+provided,2,FULL,Food & Drug Stores,0.10137058477892853,0
+provided,2,FULL,"Food, Beverages & Tobacco",0.5455272588170257,1
+provided,2,FULL,Health Care,1.0589350942993585,0
+provided,2,FULL,"Hotels, Restaurants & Leisure",0.2192716561899723,0
+provided,2,FULL,Household Products,0.15936979404794788,1
+provided,2,FULL,Industrials,0.3728715776471773,1
+provided,2,FULL,Materials,0.34065145121807433,1
+provided,2,FULL,Media,0.2019084278910297,0
+provided,2,FULL,Motor Vehicles & Parts,0.17839500857661847,0
+provided,2,FULL,Retailing,0.9215152325959175,2
+provided,2,FULL,Technology,1.818421101609787,0
+provided,2,FULL,Telecommunications,0.14321663933898343,0
+provided,2,FULL,Transportation,0.34913554489708437,3
+provided,2,FULL,Wholesalers,0.42425105054262335,1
+provided,2,NO_RATES,Aerospace & Defense,0.21563211371527757,0
+provided,2,NO_RATES,Apparel,0.07813645765148897,0
+provided,2,NO_RATES,Business Services,0.3709673135010109,1
+provided,2,NO_RATES,Chemicals,0.23976132694186905,0
+provided,2,NO_RATES,Energy,1.2232081870570928,1
+provided,2,NO_RATES,Engineering & Construction,0.24226171222723625,1
+provided,2,NO_RATES,Financials,2.3588349469005148,2
+provided,2,NO_RATES,Food & Drug Stores,0.09987948370616251,0
+provided,2,NO_RATES,"Food, Beverages & Tobacco",0.5375320512056782,1
+provided,2,NO_RATES,Health Care,1.0435215579090777,0
+provided,2,NO_RATES,"Hotels, Restaurants & Leisure",0.21604873562284144,0
+provided,2,NO_RATES,Household Products,0.15702863201685938,1
+provided,2,NO_RATES,Industrials,0.367349477771998,1
+provided,2,NO_RATES,Materials,0.3356106808148553,1
+provided,2,NO_RATES,Media,0.19894471592074256,0
+provided,2,NO_RATES,Motor Vehicles & Parts,0.17574939198184944,0
+provided,2,NO_RATES,Retailing,0.9080068540652931,2
+provided,2,NO_RATES,Technology,1.7933347661691312,0
+provided,2,NO_RATES,Telecommunications,0.14111262649117334,0
+provided,2,NO_RATES,Transportation,0.34401029117026266,3
+provided,2,NO_RATES,Wholesalers,0.4180274700113587,1
+provided,3,FULL,Aerospace & Defense,0.21868910264477445,0
+provided,3,FULL,Apparel,0.06335129904056774,0
+provided,3,FULL,Business Services,0.29521715369992907,1
+provided,3,FULL,Chemicals,0.22429488700781347,0
+provided,3,FULL,Energy,0.819922909146005,1
+provided,3,FULL,Engineering & Construction,0.18554803872943842,1
+provided,3,FULL,Financials,1.9072726018865227,2
+provided,3,FULL,Food & Drug Stores,0.08415712727036646,0
+provided,3,FULL,"Food, Beverages & Tobacco",0.4057675267053156,1
+provided,3,FULL,Health Care,0.8354388704401567,0
+provided,3,FULL,"Hotels, Restaurants & Leisure",0.19027827412876244,0
+provided,3,FULL,Household Products,0.12761657017527467,1
+provided,3,FULL,Industrials,0.35608348353021435,1
+provided,3,FULL,Materials,0.30766471664976713,1
+provided,3,FULL,Media,0.15889954507854046,0
+provided,3,FULL,Motor Vehicles & Parts,0.1756945036431934,0
+provided,3,FULL,Retailing,0.7257676847589704,2
+provided,3,FULL,Technology,1.4762570531191923,0
+provided,3,FULL,Telecommunications,0.11398425436433322,0
+provided,3,FULL,Transportation,0.2775800949916227,3
+provided,3,FULL,Wholesalers,0.32474007028349416,1
+provided,3,NO_RATES,Aerospace & Defense,0.2254367936175229,0
+provided,3,NO_RATES,Apparel,0.06526319418300816,0
+provided,3,NO_RATES,Business Services,0.3041251412108214,1
+provided,3,NO_RATES,Chemicals,0.23122511181706815,0
+provided,3,NO_RATES,Energy,0.8447563937898892,1
+provided,3,NO_RATES,Engineering & Construction,0.19115324913985168,1
+provided,3,NO_RATES,Financials,1.9650773709928577,2
+provided,3,NO_RATES,Food & Drug Stores,0.08669373944800986,0
+provided,3,NO_RATES,"Food, Beverages & Tobacco",0.41802836814891503,1
+provided,3,NO_RATES,Health Care,0.8609172424139403,0
+provided,3,NO_RATES,"Hotels, Restaurants & Leisure",0.1960104271392807,0
+provided,3,NO_RATES,Household Products,0.13146791300308341,1
+provided,3,NO_RATES,Industrials,0.3670748372771,1
+provided,3,NO_RATES,Materials,0.3171723975896838,1
+provided,3,NO_RATES,Media,0.16369719478257733,0
+provided,3,NO_RATES,Motor Vehicles & Parts,0.18111922312544196,0
+provided,3,NO_RATES,Retailing,0.7476846297431937,2
+provided,3,NO_RATES,Technology,1.520256959472168,0
+provided,3,NO_RATES,Telecommunications,0.11742331909812403,0
+provided,3,NO_RATES,Transportation,0.28595605233944765,3
+provided,3,NO_RATES,Wholesalers,0.3345534691690446,1
+provided,4,FULL,Aerospace & Defense,0.25012211939041906,0
+provided,4,FULL,Apparel,0.08567797908906183,0
+provided,4,FULL,Business Services,0.37942073198393705,1
+provided,4,FULL,Chemicals,0.2691953878245112,0
+provided,4,FULL,Energy,1.3485283774913552,1
+provided,4,FULL,Engineering & Construction,0.2705200569435702,1
+provided,4,FULL,Financials,2.1449958069158988,2
+provided,4,FULL,Food & Drug Stores,0.1022270716428996,0
+provided,4,FULL,"Food, Beverages & Tobacco",0.5695910660678294,1
+provided,4,FULL,Health Care,1.0776487143285987,0
+provided,4,FULL,"Hotels, Restaurants & Leisure",0.224639021987449,0
+provided,4,FULL,Household Products,0.16627709518086115,1
+provided,4,FULL,Industrials,0.42936955552873113,1
+provided,4,FULL,Materials,0.39412028102394453,1
+provided,4,FULL,Media,0.214487397148292,0
+provided,4,FULL,Motor Vehicles & Parts,0.1987743381560465,0
+provided,4,FULL,Retailing,0.9409109889056654,2
+provided,4,FULL,Technology,1.9485745494133535,0
+provided,4,FULL,Telecommunications,0.1460258516804211,0
+provided,4,FULL,Transportation,0.3518053222197945,3
+provided,4,FULL,Wholesalers,0.47498691450947494,1
+provided,4,NO_RATES,Aerospace & Defense,0.24936249973606045,0
+provided,4,NO_RATES,Apparel,0.08542854954973474,0
+provided,4,NO_RATES,Business Services,0.37831447942046487,1
+provided,4,NO_RATES,Chemicals,0.2683768123554093,0
+provided,4,NO_RATES,Energy,1.3445861643413668,1
+provided,4,NO_RATES,Engineering & Construction,0.26973188356474537,1
+provided,4,NO_RATES,Financials,2.1385484187358443,2
+provided,4,NO_RATES,Food & Drug Stores,0.10192993096686337,0
+provided,4,NO_RATES,"Food, Beverages & Tobacco",0.5679281594248097,1
+provided,4,NO_RATES,Health Care,1.0744098221375964,0
+provided,4,NO_RATES,"Hotels, Restaurants & Leisure",0.22398493804194716,0
+provided,4,NO_RATES,Household Products,0.16579265581913227,1
+provided,4,NO_RATES,Industrials,0.4280660892430912,1
+provided,4,NO_RATES,Materials,0.39292319556574506,1
+provided,4,NO_RATES,Media,0.21386222476394579,0
+provided,4,NO_RATES,Motor Vehicles & Parts,0.19817023494326239,0
+provided,4,NO_RATES,Retailing,0.938161734331032,2
+provided,4,NO_RATES,Technology,1.9428139559598565,0
+provided,4,NO_RATES,Telecommunications,0.14560078995252887,0
+provided,4,NO_RATES,Transportation,0.3507796767406912,3
+provided,4,NO_RATES,Wholesalers,0.473601562498266,1
+random_1,0,FULL,Aerospace & Defense,0.19472708438489034,0
+random_1,0,FULL,Apparel,0.07325080228080927,0
+random_1,0,FULL,Business Services,0.34229337858622483,1
+random_1,0,FULL,Chemicals,0.22191476000616395,0
+random_1,0,FULL,Energy,1.1373875269087959,1
+random_1,0,FULL,Engineering & Construction,0.22338135747780571,1
+random_1,0,FULL,Financials,2.1314654596629743,2
+random_1,0,FULL,Food & Drug Stores,0.09244543794619457,0
+random_1,0,FULL,"Food, Beverages & Tobacco",0.49357608760822225,1
+random_1,0,FULL,Health Care,0.9936632427778324,0
+random_1,0,FULL,"Hotels, Restaurants & Leisure",0.20038063093717237,0
+random_1,0,FULL,Household Products,0.14540512946006046,1
+random_1,0,FULL,Industrials,0.3355147187080213,1
+random_1,0,FULL,Materials,0.31083188181453797,1
+random_1,0,FULL,Media,0.1901718383595138,0
+random_1,0,FULL,Motor Vehicles & Parts,0.16002829512734618,0
+random_1,0,FULL,Retailing,0.8393805964770648,2
+random_1,0,FULL,Technology,1.6728966524171658,0
+random_1,0,FULL,Telecommunications,0.13018016888558753,0
+random_1,0,FULL,Transportation,0.31420471506722447,3
+random_1,0,FULL,Wholesalers,0.39131738349671674,1
+random_1,0,NO_RATES,Aerospace & Defense,0.19001013889426996,0
+random_1,0,NO_RATES,Apparel,0.07149984596099106,0
+random_1,0,NO_RATES,Business Services,0.33411669888466944,1
+random_1,0,NO_RATES,Chemicals,0.21654674549556385,0
+random_1,0,NO_RATES,Energy,1.1102708165690982,1
+random_1,0,NO_RATES,Engineering & Construction,0.21804534442840448,1
+random_1,0,NO_RATES,Financials,2.080770957717363,2
+random_1,0,NO_RATES,Food & Drug Stores,0.09023365177300988,0
+random_1,0,NO_RATES,"Food, Beverages & Tobacco",0.48179085245618747,1
+random_1,0,NO_RATES,Health Care,0.9698994168910089,0
+random_1,0,NO_RATES,"Hotels, Restaurants & Leisure",0.19558735718007247,0
+random_1,0,NO_RATES,Household Products,0.1419286943102685,1
+random_1,0,NO_RATES,Industrials,0.32739480682645233,1
+random_1,0,NO_RATES,Materials,0.3033158762538821,1
+random_1,0,NO_RATES,Media,0.18563031913422867,0
+random_1,0,NO_RATES,Motor Vehicles & Parts,0.15615114145596842,0
+random_1,0,NO_RATES,Retailing,0.8193357233516411,2
+random_1,0,NO_RATES,Technology,1.6348508103461319,0
+random_1,0,NO_RATES,Telecommunications,0.12706820239767175,0
+random_1,0,NO_RATES,Transportation,0.3066940661367766,3
+random_1,0,NO_RATES,Wholesalers,0.3819705840231804,1
+random_1,1,FULL,Aerospace & Defense,0.24022677712500165,0
+random_1,1,FULL,Apparel,0.08098805091089716,0
+random_1,1,FULL,Business Services,0.37525200101310996,1
+random_1,1,FULL,Chemicals,0.24651042147728033,0
+random_1,1,FULL,Energy,1.1925979863068834,1
+random_1,1,FULL,Engineering & Construction,0.24460160473674186,1
+random_1,1,FULL,Financials,2.3079227608784207,2
+random_1,1,FULL,Food & Drug Stores,0.10776808518733302,0
+random_1,1,FULL,"Food, Beverages & Tobacco",0.5375770549772734,1
+random_1,1,FULL,Health Care,1.1156996925391727,0
+random_1,1,FULL,"Hotels, Restaurants & Leisure",0.23418946954336764,0
+random_1,1,FULL,Household Products,0.1638426358002525,1
+random_1,1,FULL,Industrials,0.38928967284872174,1
+random_1,1,FULL,Materials,0.3397492941338947,1
+random_1,1,FULL,Media,0.20186331232968535,0
+random_1,1,FULL,Motor Vehicles & Parts,0.19319392087695927,0
+random_1,1,FULL,Retailing,0.9525190423262372,2
+random_1,1,FULL,Technology,1.8357554680570192,0
+random_1,1,FULL,Telecommunications,0.14792948275696002,0
+random_1,1,FULL,Transportation,0.3563621399362382,3
+random_1,1,FULL,Wholesalers,0.43050673564587283,1
+random_1,1,NO_RATES,Aerospace & Defense,0.2413960576712999,0
+random_1,1,NO_RATES,Apparel,0.081371822602944,0
+random_1,1,NO_RATES,Business Services,0.37703096508843686,1
+random_1,1,NO_RATES,Chemicals,0.24771186264546974,0
+random_1,1,NO_RATES,Energy,1.198262394331835,1
+random_1,1,NO_RATES,Engineering & Construction,0.24576103999777216,1
+random_1,1,NO_RATES,Financials,2.319060190820224,2
+random_1,1,NO_RATES,Food & Drug Stores,0.10827787502873464,0
+random_1,1,NO_RATES,"Food, Beverages & Tobacco",0.5401269222357625,1
+random_1,1,NO_RATES,Health Care,1.1210754836109216,0
+random_1,1,NO_RATES,"Hotels, Restaurants & Leisure",0.23529890079899615,0
+random_1,1,NO_RATES,Household Products,0.16461905854699133,1
+random_1,1,NO_RATES,Industrials,0.3911857996771559,1
+random_1,1,NO_RATES,Materials,0.3414053093416725,1
+random_1,1,NO_RATES,Media,0.20282011201785366,0
+random_1,1,NO_RATES,Motor Vehicles & Parts,0.19413474049436563,0
+random_1,1,NO_RATES,Retailing,0.9570375760967379,2
+random_1,1,NO_RATES,Technology,1.8443528505847588,0
+random_1,1,NO_RATES,Telecommunications,0.14862977494656246,0
+random_1,1,NO_RATES,Transportation,0.35805109068179386,3
+random_1,1,NO_RATES,Wholesalers,0.4325483553948715,1
+random_1,2,FULL,Aerospace & Defense,0.28612402690019345,0
+random_1,2,FULL,Apparel,0.08700164160403122,0
+random_1,2,FULL,Business Services,0.3928024860032822,1
+random_1,2,FULL,Chemicals,0.3010002212919904,0
+random_1,2,FULL,Energy,1.1159255078547992,1
+random_1,2,FULL,Engineering & Construction,0.256497303704311,1
+random_1,2,FULL,Financials,2.416908530230655,2
+random_1,2,FULL,Food & Drug Stores,0.11185193118098943,0
+random_1,2,FULL,"Food, Beverages & Tobacco",0.5685225501549249,1
+random_1,2,FULL,Health Care,1.1037827661162565,0
+random_1,2,FULL,"Hotels, Restaurants & Leisure",0.24984810612056546,0
+random_1,2,FULL,Household Products,0.17382564658092037,1
+random_1,2,FULL,Industrials,0.47438224745673463,1
+random_1,2,FULL,Materials,0.4226456971768633,1
+random_1,2,FULL,Media,0.21261189733937086,0
+random_1,2,FULL,Motor Vehicles & Parts,0.2256981205444523,0
+random_1,2,FULL,Retailing,0.9383614454142295,2
+random_1,2,FULL,Technology,0.9476961281317352,0
+random_1,2,FULL,Telecommunications,0.1492119827508699,0
+random_1,2,FULL,Transportation,0.3685734925085441,3
+random_1,2,FULL,Wholesalers,0.4478703992610703,1
+random_1,2,NO_RATES,Aerospace & Defense,0.2811314956244408,0
+random_1,2,NO_RATES,Apparel,0.08549962908365213,0
+random_1,2,NO_RATES,Business Services,0.3860243052644106,1
+random_1,2,NO_RATES,Chemicals,0.29574125738884893,0
+random_1,2,NO_RATES,Energy,1.0965814384691357,1
+random_1,2,NO_RATES,Engineering & Construction,0.2520630238907219,1
+random_1,2,NO_RATES,Financials,2.3757265162946286,2
+random_1,2,NO_RATES,Food & Drug Stores,0.10992299719230868,0
+random_1,2,NO_RATES,"Food, Beverages & Tobacco",0.5587007327120378,1
+random_1,2,NO_RATES,Health Care,1.0847907938400312,0
+random_1,2,NO_RATES,"Hotels, Restaurants & Leisure",0.24554684262797155,0
+random_1,2,NO_RATES,Household Products,0.17082505397740572,1
+random_1,2,NO_RATES,Industrials,0.466102301010628,1
+random_1,2,NO_RATES,Materials,0.41526239095417683,1
+random_1,2,NO_RATES,Media,0.20893582216858902,0
+random_1,2,NO_RATES,Motor Vehicles & Parts,0.22175493270364094,0
+random_1,2,NO_RATES,Retailing,0.9221541054614362,2
+random_1,2,NO_RATES,Technology,0.9311588581712186,0
+random_1,2,NO_RATES,Telecommunications,0.1466333676282342,0
+random_1,2,NO_RATES,Transportation,0.3622118324304711,3
+random_1,2,NO_RATES,Wholesalers,0.440126110569678,1
+random_1,3,FULL,Aerospace & Defense,0.24098376742717642,0
+random_1,3,FULL,Apparel,0.06908852222211806,0
+random_1,3,FULL,Business Services,0.3114695578306682,1
+random_1,3,FULL,Chemicals,0.25342724979318304,0
+random_1,3,FULL,Energy,1.091214920929507,1
+random_1,3,FULL,Engineering & Construction,0.21217061254946257,1
+random_1,3,FULL,Financials,1.8264339789482065,2
+random_1,3,FULL,Food & Drug Stores,0.09072289439822165,0
+random_1,3,FULL,"Food, Beverages & Tobacco",0.46352893760288694,1
+random_1,3,FULL,Health Care,0.8014197871560711,0
+random_1,3,FULL,"Hotels, Restaurants & Leisure",0.1957327328555685,0
+random_1,3,FULL,Household Products,0.13469324191421383,1
+random_1,3,FULL,Industrials,0.39557244011824244,1
+random_1,3,FULL,Materials,0.35371433128380414,1
+random_1,3,FULL,Media,0.17595168480369855,0
+random_1,3,FULL,Motor Vehicles & Parts,0.1957372369777423,0
+random_1,3,FULL,Retailing,0.8141419596332597,2
+random_1,3,FULL,Technology,1.746132701769008,0
+random_1,3,FULL,Telecommunications,0.12208221210994256,0
+random_1,3,FULL,Transportation,0.2976576206855834,3
+random_1,3,FULL,Wholesalers,0.38507746774532997,1
+random_1,3,NO_RATES,Aerospace & Defense,0.24984290653585772,0
+random_1,3,NO_RATES,Apparel,0.07156691178482558,0
+random_1,3,NO_RATES,Business Services,0.3226459991422486,1
+random_1,3,NO_RATES,Chemicals,0.26275482798292366,0
+random_1,3,NO_RATES,Energy,1.1304017306324394,1
+random_1,3,NO_RATES,Engineering & Construction,0.2197855666047548,1
+random_1,3,NO_RATES,Financials,1.8924655143342566,2
+random_1,3,NO_RATES,Food & Drug Stores,0.09397215560913466,0
+random_1,3,NO_RATES,"Food, Beverages & Tobacco",0.48016917538719694,1
+random_1,3,NO_RATES,Health Care,0.8305419107884212,0
+random_1,3,NO_RATES,"Hotels, Restaurants & Leisure",0.20274447158518094,0
+random_1,3,NO_RATES,Household Products,0.13952751052736517,1
+random_1,3,NO_RATES,Industrials,0.4101200184631056,1
+random_1,3,NO_RATES,Materials,0.36673123863397405,1
+random_1,3,NO_RATES,Media,0.18226632221411282,0
+random_1,3,NO_RATES,Motor Vehicles & Parts,0.20293629643458783,0
+random_1,3,NO_RATES,Retailing,0.8433512275572981,2
+random_1,3,NO_RATES,Technology,1.8079052410333352,0
+random_1,3,NO_RATES,Telecommunications,0.12646175166874074,0
+random_1,3,NO_RATES,Transportation,0.3083354291150393,3
+random_1,3,NO_RATES,Wholesalers,0.39889446435717274,1
+random_1,4,FULL,Aerospace & Defense,0.23068016155091678,0
+random_1,4,FULL,Apparel,0.07429147475835766,0
+random_1,4,FULL,Business Services,0.34205763009451823,1
+random_1,4,FULL,Chemicals,0.24806749295332384,0
+random_1,4,FULL,Energy,1.1848799039744673,1
+random_1,4,FULL,Engineering & Construction,0.22463320961131214,1
+random_1,4,FULL,Financials,2.1880558331674766,2
+random_1,4,FULL,Food & Drug Stores,0.08913574273141013,0
+random_1,4,FULL,"Food, Beverages & Tobacco",0.46225024712426654,1
+random_1,4,FULL,Health Care,0.9569789073717114,0
+random_1,4,FULL,"Hotels, Restaurants & Leisure",0.19626074981816163,0
+random_1,4,FULL,Household Products,0.14748434260165472,1
+random_1,4,FULL,Industrials,0.3823587043827745,1
+random_1,4,FULL,Materials,0.3537890228804731,1
+random_1,4,FULL,Media,0.19241514451574557,0
+random_1,4,FULL,Motor Vehicles & Parts,0.18652588073818238,0
+random_1,4,FULL,Retailing,0.8260232100184852,2
+random_1,4,FULL,Technology,1.6979379702202209,0
+random_1,4,FULL,Telecommunications,0.13019667326937434,0
+random_1,4,FULL,Transportation,0.30814664461308283,3
+random_1,4,FULL,Wholesalers,0.39566087884888557,1
+random_1,4,NO_RATES,Aerospace & Defense,0.2300117906398267,0
+random_1,4,NO_RATES,Apparel,0.07407357036949841,0
+random_1,4,NO_RATES,Business Services,0.34105528339871155,1
+random_1,4,NO_RATES,Chemicals,0.24734915836550891,0
+random_1,4,NO_RATES,Energy,1.1814225012460762,1
+random_1,4,NO_RATES,Engineering & Construction,0.2239750587431021,1
+random_1,4,NO_RATES,Financials,2.1817767218973727,2
+random_1,4,NO_RATES,Food & Drug Stores,0.08887365466454415,0
+random_1,4,NO_RATES,"Food, Beverages & Tobacco",0.4608953557404613,1
+random_1,4,NO_RATES,Health Care,0.9542275440315519,0
+random_1,4,NO_RATES,"Hotels, Restaurants & Leisure",0.19568428233960408,0
+random_1,4,NO_RATES,Household Products,0.14705172491249696,1
+random_1,4,NO_RATES,Industrials,0.38125035251381945,1
+random_1,4,NO_RATES,Materials,0.35276488871352385,1
+random_1,4,NO_RATES,Media,0.19185148683845546,0
+random_1,4,NO_RATES,Motor Vehicles & Parts,0.18598523524604677,0
+random_1,4,NO_RATES,Retailing,0.8236045269815515,2
+random_1,4,NO_RATES,Technology,1.6932179067912043,0
+random_1,4,NO_RATES,Telecommunications,0.12981460893369545,0
+random_1,4,NO_RATES,Transportation,0.3072425706854199,3
+random_1,4,NO_RATES,Wholesalers,0.3945023334422714,1
+random_2,0,FULL,Aerospace & Defense,0.21223528495837787,0
+random_2,0,FULL,Apparel,0.07305952961713684,0
+random_2,0,FULL,Business Services,0.3170580756718444,1
+random_2,0,FULL,Chemicals,0.2293722555664362,0
+random_2,0,FULL,Energy,1.1570425051146336,1
+random_2,0,FULL,Engineering & Construction,0.22613593835703857,1
+random_2,0,FULL,Financials,1.9163647232762444,2
+random_2,0,FULL,Food & Drug Stores,0.09133079518502854,0
+random_2,0,FULL,"Food, Beverages & Tobacco",0.4994423888535459,1
+random_2,0,FULL,Health Care,0.8721982804295356,0
+random_2,0,FULL,"Hotels, Restaurants & Leisure",0.19412075850975927,0
+random_2,0,FULL,Household Products,0.14238704699597923,1
+random_2,0,FULL,Industrials,0.35150522139750506,1
+random_2,0,FULL,Materials,0.32593813884237177,1
+random_2,0,FULL,Media,0.18500699638378448,0
+random_2,0,FULL,Motor Vehicles & Parts,0.17116607575553575,0
+random_2,0,FULL,Retailing,0.8022068626427062,2
+random_2,0,FULL,Technology,1.7543497558294143,0
+random_2,0,FULL,Telecommunications,0.12654510585988596,0
+random_2,0,FULL,Transportation,0.3091013431921453,3
+random_2,0,FULL,Wholesalers,0.4067191899072305,1
+random_2,0,NO_RATES,Aerospace & Defense,0.2104549779150078,0
+random_2,0,NO_RATES,Apparel,0.07244398641506772,0
+random_2,0,NO_RATES,Business Services,0.31438586933327994,1
+random_2,0,NO_RATES,Chemicals,0.2274500048361059,0
+random_2,0,NO_RATES,Energy,1.1473535522752822,1
+random_2,0,NO_RATES,Engineering & Construction,0.2242342293796346,1
+random_2,0,NO_RATES,Financials,1.900457294907785,2
+random_2,0,NO_RATES,Food & Drug Stores,0.09055961230980081,0
+random_2,0,NO_RATES,"Food, Beverages & Tobacco",0.4952459920146571,1
+random_2,0,NO_RATES,Health Care,0.8649328371147726,0
+random_2,0,NO_RATES,"Hotels, Restaurants & Leisure",0.19248221129924387,0
+random_2,0,NO_RATES,Household Products,0.14118674597212502,1
+random_2,0,NO_RATES,Industrials,0.3485565146344645,1
+random_2,0,NO_RATES,Materials,0.32320797959220166,1
+random_2,0,NO_RATES,Media,0.18345008421457612,0
+random_2,0,NO_RATES,Motor Vehicles & Parts,0.16972953069149732,0
+random_2,0,NO_RATES,Retailing,0.7954587497425416,2
+random_2,0,NO_RATES,Technology,1.7405099584818615,0
+random_2,0,NO_RATES,Telecommunications,0.12547806955877416,0
+random_2,0,NO_RATES,Transportation,0.3064969843551221,3
+random_2,0,NO_RATES,Wholesalers,0.4033022495700621,1
+random_2,1,FULL,Aerospace & Defense,0.24013791643882126,0
+random_2,1,FULL,Apparel,0.07397147132698818,0
+random_2,1,FULL,Business Services,0.3442588841630001,1
+random_2,1,FULL,Chemicals,0.26128710348382017,0
+random_2,1,FULL,Energy,1.185270094315443,1
+random_2,1,FULL,Engineering & Construction,0.22657982549717393,1
+random_2,1,FULL,Financials,2.089384932897181,2
+random_2,1,FULL,Food & Drug Stores,0.09032331745432413,0
+random_2,1,FULL,"Food, Beverages & Tobacco",0.46602971240646257,1
+random_2,1,FULL,Health Care,0.9837357528950473,0
+random_2,1,FULL,"Hotels, Restaurants & Leisure",0.2035707765628127,0
+random_2,1,FULL,Household Products,0.14704408019307696,1
+random_2,1,FULL,Industrials,0.3861824556237325,1
+random_2,1,FULL,Materials,0.3648201098712515,1
+random_2,1,FULL,Media,0.19268739731778475,0
+random_2,1,FULL,Motor Vehicles & Parts,0.19254566797481765,0
+random_2,1,FULL,Retailing,0.8668268837127096,2
+random_2,1,FULL,Technology,1.677155665370667,0
+random_2,1,FULL,Telecommunications,0.1309299498276491,0
+random_2,1,FULL,Transportation,0.31044930983562535,3
+random_2,1,FULL,Wholesalers,0.3949717362261264,1
+random_2,1,NO_RATES,Aerospace & Defense,0.2428940602662077,0
+random_2,1,NO_RATES,Apparel,0.07480767068710667,0
+random_2,1,NO_RATES,Business Services,0.34814807596838493,1
+random_2,1,NO_RATES,Chemicals,0.2642856757950527,0
+random_2,1,NO_RATES,Energy,1.1986398683640989,1
+random_2,1,NO_RATES,Engineering & Construction,0.22914052540412344,1
+random_2,1,NO_RATES,Financials,2.112927294887664,2
+random_2,1,NO_RATES,Food & Drug Stores,0.09134512690372792,0
+random_2,1,NO_RATES,"Food, Beverages & Tobacco",0.47130275150325224,1
+random_2,1,NO_RATES,Health Care,0.9948417859008946,0
+random_2,1,NO_RATES,"Hotels, Restaurants & Leisure",0.20587111094754454,0
+random_2,1,NO_RATES,Household Products,0.14870663516308874,1
+random_2,1,NO_RATES,Industrials,0.39061808475919363,1
+random_2,1,NO_RATES,Materials,0.36900611808670386,1
+random_2,1,NO_RATES,Media,0.19486407417912224,0
+random_2,1,NO_RATES,Motor Vehicles & Parts,0.1947574443830259,0
+random_2,1,NO_RATES,Retailing,0.8766159047423135,2
+random_2,1,NO_RATES,Technology,1.695564238389623,0
+random_2,1,NO_RATES,Telecommunications,0.13241037867294214,0
+random_2,1,NO_RATES,Transportation,0.3139600144497232,3
+random_2,1,NO_RATES,Wholesalers,0.39943676624674984,1
+random_2,2,FULL,Aerospace & Defense,0.2592789197380312,0
+random_2,2,FULL,Apparel,0.08224644754235778,0
+random_2,2,FULL,Business Services,0.3725854035777721,1
+random_2,2,FULL,Chemicals,0.27942993224899365,0
+random_2,2,FULL,Energy,1.2053491415392157,1
+random_2,2,FULL,Engineering & Construction,0.24789532709053227,1
+random_2,2,FULL,Financials,2.20139864406231,2
+random_2,2,FULL,Food & Drug Stores,0.10313899720485496,0
+random_2,2,FULL,"Food, Beverages & Tobacco",0.5302759654078818,1
+random_2,2,FULL,Health Care,1.0172016283290806,0
+random_2,2,FULL,"Hotels, Restaurants & Leisure",0.23279450552931505,0
+random_2,2,FULL,Household Products,0.16358820027577786,1
+random_2,2,FULL,Industrials,0.43119253685321923,1
+random_2,2,FULL,Materials,0.3886542591172175,1
+random_2,2,FULL,Media,0.20371061487180603,0
+random_2,2,FULL,Motor Vehicles & Parts,0.20731372536135395,0
+random_2,2,FULL,Retailing,0.8739167037148474,2
+random_2,2,FULL,Technology,0.8691848662245572,0
+random_2,2,FULL,Telecommunications,0.14319300786143294,0
+random_2,2,FULL,Transportation,0.3446702981899509,3
+random_2,2,FULL,Wholesalers,0.4285771607474985,1
+random_2,2,NO_RATES,Aerospace & Defense,0.2530535102540772,0
+random_2,2,NO_RATES,Apparel,0.0802833266770106,0
+random_2,2,NO_RATES,Business Services,0.3636948462908007,1
+random_2,2,NO_RATES,Chemicals,0.2727168836937563,0
+random_2,2,NO_RATES,Energy,1.1765579011203378,1
+random_2,2,NO_RATES,Engineering & Construction,0.2419749915644629,1
+random_2,2,NO_RATES,Financials,2.149227174865022,2
+random_2,2,NO_RATES,Food & Drug Stores,0.10067833855110342,0
+random_2,2,NO_RATES,"Food, Beverages & Tobacco",0.5176096298069041,1
+random_2,2,NO_RATES,Health Care,0.9929033890019863,0
+random_2,2,NO_RATES,"Hotels, Restaurants & Leisure",0.2272471059634666,0
+random_2,2,NO_RATES,Household Products,0.1596834275206645,1
+random_2,2,NO_RATES,Industrials,0.4208341028938194,1
+random_2,2,NO_RATES,Materials,0.3793148877425988,1
+random_2,2,NO_RATES,Media,0.19884429574163762,0
+random_2,2,NO_RATES,Motor Vehicles & Parts,0.20233248953523766,0
+random_2,2,NO_RATES,Retailing,0.8530402863880989,2
+random_2,2,NO_RATES,Technology,0.8482237845953691,0
+random_2,2,NO_RATES,Telecommunications,0.13977409643680122,0
+random_2,2,NO_RATES,Transportation,0.3364423446974092,3
+random_2,2,NO_RATES,Wholesalers,0.4183381723920892,1
+random_2,3,FULL,Aerospace & Defense,0.21174058887206992,0
+random_2,3,FULL,Apparel,0.0733025453347652,0
+random_2,3,FULL,Business Services,0.34750722613538854,1
+random_2,3,FULL,Chemicals,0.23071135170657991,0
+random_2,3,FULL,Energy,1.1408808019686763,1
+random_2,3,FULL,Engineering & Construction,0.22346128048439143,1
+random_2,3,FULL,Financials,2.183458635307605,2
+random_2,3,FULL,Food & Drug Stores,0.09697135130939273,0
+random_2,3,FULL,"Food, Beverages & Tobacco",0.4941339372294616,1
+random_2,3,FULL,Health Care,1.0229834600148693,0
+random_2,3,FULL,"Hotels, Restaurants & Leisure",0.20586038773108628,0
+random_2,3,FULL,Household Products,0.1484538862811144,1
+random_2,3,FULL,Industrials,0.36692780547115944,1
+random_2,3,FULL,Materials,0.32173611522497186,1
+random_2,3,FULL,Media,0.18568231726650825,0
+random_2,3,FULL,Motor Vehicles & Parts,0.1749778113999899,0
+random_2,3,FULL,Retailing,0.866708182927313,2
+random_2,3,FULL,Technology,1.7613488984802421,0
+random_2,3,FULL,Telecommunications,0.13451185521078318,0
+random_2,3,FULL,Transportation,0.32403395590588874,3
+random_2,3,FULL,Wholesalers,0.3852151005236196,1
+random_2,3,NO_RATES,Aerospace & Defense,0.21270722538051945,0
+random_2,3,NO_RATES,Apparel,0.0736242363009405,0
+random_2,3,NO_RATES,Business Services,0.34903369023171454,1
+random_2,3,NO_RATES,Chemicals,0.23176480896717358,0
+random_2,3,NO_RATES,Energy,1.1459096263825062,1
+random_2,3,NO_RATES,Engineering & Construction,0.22444264718965945,1
+random_2,3,NO_RATES,Financials,2.193403944282665,2
+random_2,3,NO_RATES,Food & Drug Stores,0.09739634649109401,0
+random_2,3,NO_RATES,"Food, Beverages & Tobacco",0.4963055525679047,1
+random_2,3,NO_RATES,Health Care,1.0276033767695887,0
+random_2,3,NO_RATES,"Hotels, Restaurants & Leisure",0.20676482303087715,0
+random_2,3,NO_RATES,Household Products,0.14910557613326675,1
+random_2,3,NO_RATES,Industrials,0.3686018098646452,1
+random_2,3,NO_RATES,Materials,0.3232048168151608,1
+random_2,3,NO_RATES,Media,0.18649751629046551,0
+random_2,3,NO_RATES,Motor Vehicles & Parts,0.17577647297023535,0
+random_2,3,NO_RATES,Retailing,0.8705230567656952,2
+random_2,3,NO_RATES,Technology,1.7690606940221412,0
+random_2,3,NO_RATES,Telecommunications,0.13510151809610432,0
+random_2,3,NO_RATES,Transportation,0.3254572164217031,3
+random_2,3,NO_RATES,Wholesalers,0.3869084023462693,1
+random_2,4,FULL,Aerospace & Defense,0.24489967719803593,0
+random_2,4,FULL,Apparel,0.07425862844143936,0
+random_2,4,FULL,Business Services,0.3471253998879369,1
+random_2,4,FULL,Chemicals,0.24689723808260208,0
+random_2,4,FULL,Energy,0.9467219459568779,1
+random_2,4,FULL,Engineering & Construction,0.21518033758793303,1
+random_2,4,FULL,Financials,2.2748430431362605,2
+random_2,4,FULL,Food & Drug Stores,0.09959169294377818,0
+random_2,4,FULL,"Food, Beverages & Tobacco",0.48514694995457913,1
+random_2,4,FULL,Health Care,0.9879791208807133,0
+random_2,4,FULL,"Hotels, Restaurants & Leisure",0.21658325276942714,0
+random_2,4,FULL,Household Products,0.14774022301067644,1
+random_2,4,FULL,Industrials,0.4016589020647858,1
+random_2,4,FULL,Materials,0.3461489566428563,1
+random_2,4,FULL,Media,0.18745184370113255,0
+random_2,4,FULL,Motor Vehicles & Parts,0.19619681958258808,0
+random_2,4,FULL,Retailing,0.8746479742525178,2
+random_2,4,FULL,Technology,1.724485677291943,0
+random_2,4,FULL,Telecommunications,0.1307806211428536,0
+random_2,4,FULL,Transportation,0.32253258036407567,3
+random_2,4,FULL,Wholesalers,0.3963069646669449,1
+random_2,4,NO_RATES,Aerospace & Defense,0.24773258312318747,0
+random_2,4,NO_RATES,Apparel,0.07509373048422298,0
+random_2,4,NO_RATES,Business Services,0.35102942506778345,1
+random_2,4,NO_RATES,Chemicals,0.24975900546402688,0
+random_2,4,NO_RATES,Energy,0.9574251483739967,1
+random_2,4,NO_RATES,Engineering & Construction,0.21760360341657337,1
+random_2,4,NO_RATES,Financials,2.300728004611329,2
+random_2,4,NO_RATES,Food & Drug Stores,0.10070946433897321,0
+random_2,4,NO_RATES,"Food, Beverages & Tobacco",0.49061051760378366,1
+random_2,4,NO_RATES,Health Care,0.9992677479069929,0
+random_2,4,NO_RATES,"Hotels, Restaurants & Leisure",0.21901587707096823,0
+random_2,4,NO_RATES,Household Products,0.1494021659949872,1
+random_2,4,NO_RATES,Industrials,0.40630698800398546,1
+random_2,4,NO_RATES,Materials,0.35016010471532993,1
+random_2,4,NO_RATES,Media,0.18956079797854172,0
+random_2,4,NO_RATES,Motor Vehicles & Parts,0.19846802878047323,0
+random_2,4,NO_RATES,Retailing,0.8844949625362717,2
+random_2,4,NO_RATES,Technology,1.743791749076942,0
+random_2,4,NO_RATES,Telecommunications,0.1322513018544126,0
+random_2,4,NO_RATES,Transportation,0.32616067156843814,3
+random_2,4,NO_RATES,Wholesalers,0.4007682835165288,1
+random_3,0,FULL,Aerospace & Defense,0.24173974820004535,0
+random_3,0,FULL,Apparel,0.08171627204125231,0
+random_3,0,FULL,Business Services,0.38017522218529776,1
+random_3,0,FULL,Chemicals,0.2502093227354157,0
+random_3,0,FULL,Energy,1.068068014842475,1
+random_3,0,FULL,Engineering & Construction,0.24076193598051,1
+random_3,0,FULL,Financials,2.286375211803384,2
+random_3,0,FULL,Food & Drug Stores,0.10573408218380664,0
+random_3,0,FULL,"Food, Beverages & Tobacco",0.5232134492016342,1
+random_3,0,FULL,Health Care,1.0780334277801993,0
+random_3,0,FULL,"Hotels, Restaurants & Leisure",0.23914385964368784,0
+random_3,0,FULL,Household Products,0.1621924897049785,1
+random_3,0,FULL,Industrials,0.4068176850454005,1
+random_3,0,FULL,Materials,0.3587755763041195,1
+random_3,0,FULL,Media,0.20535727716645935,0
+random_3,0,FULL,Motor Vehicles & Parts,0.18788861484054972,0
+random_3,0,FULL,Retailing,0.9212854170506856,2
+random_3,0,FULL,Technology,1.9202170265588563,0
+random_3,0,FULL,Telecommunications,0.14462476190196238,0
+random_3,0,FULL,Transportation,0.34959524603650294,3
+random_3,0,FULL,Wholesalers,0.43111476207848576,1
+random_3,0,NO_RATES,Aerospace & Defense,0.24346114237199284,0
+random_3,0,NO_RATES,Apparel,0.08226487605127762,0
+random_3,0,NO_RATES,Business Services,0.38273027694409534,1
+random_3,0,NO_RATES,Chemicals,0.25199435823817995,0
+random_3,0,NO_RATES,Energy,1.075306290481106,1
+random_3,0,NO_RATES,Engineering & Construction,0.24238185096497772,1
+random_3,0,NO_RATES,Financials,2.3022756033629355,2
+random_3,0,NO_RATES,Food & Drug Stores,0.10644201952169044,0
+random_3,0,NO_RATES,"Food, Beverages & Tobacco",0.5267392359692228,1
+random_3,0,NO_RATES,Health Care,1.0855543468134032,0
+random_3,0,NO_RATES,"Hotels, Restaurants & Leisure",0.24074678405865316,0
+random_3,0,NO_RATES,Household Products,0.1632818514314348,1
+random_3,0,NO_RATES,Industrials,0.40971289327853033,1
+random_3,0,NO_RATES,Materials,0.36133255973545964,1
+random_3,0,NO_RATES,Media,0.20673776278328765,0
+random_3,0,NO_RATES,Motor Vehicles & Parts,0.18922835598877596,0
+random_3,0,NO_RATES,Retailing,0.9274992859995121,2
+random_3,0,NO_RATES,Technology,1.9333158590952504,0
+random_3,0,NO_RATES,Telecommunications,0.14559529564791268,0
+random_3,0,NO_RATES,Transportation,0.35194503923824555,3
+random_3,0,NO_RATES,Wholesalers,0.4340176920864725,1
+random_3,1,FULL,Aerospace & Defense,0.2931840573446737,0
+random_3,1,FULL,Apparel,0.09688540473070274,0
+random_3,1,FULL,Business Services,0.43018045193006305,1
+random_3,1,FULL,Chemicals,0.3202839791110861,0
+random_3,1,FULL,Energy,1.4897175519703065,1
+random_3,1,FULL,Engineering & Construction,0.29922659718429445,1
+random_3,1,FULL,Financials,2.244869962274515,2
+random_3,1,FULL,Food & Drug Stores,0.11873604607426061,0
+random_3,1,FULL,"Food, Beverages & Tobacco",0.6511645372809302,1
+random_3,1,FULL,Health Care,1.115126406546755,0
+random_3,1,FULL,"Hotels, Restaurants & Leisure",0.26870382971895856,0
+random_3,1,FULL,Household Products,0.19018222357566783,1
+random_3,1,FULL,Industrials,0.48796200651645066,1
+random_3,1,FULL,Materials,0.4536701918561863,1
+random_3,1,FULL,Media,0.23811321640523508,0
+random_3,1,FULL,Motor Vehicles & Parts,0.23281390017826922,0
+random_3,1,FULL,Retailing,1.0990008731911465,2
+random_3,1,FULL,Technology,1.3723087977701331,0
+random_3,1,FULL,Telecommunications,0.1633790988406856,0
+random_3,1,FULL,Transportation,0.40950198185425546,3
+random_3,1,FULL,Wholesalers,0.5314718787234413,1
+random_3,1,NO_RATES,Aerospace & Defense,0.2897838313589407,0
+random_3,1,NO_RATES,Apparel,0.09578086688751024,0
+random_3,1,NO_RATES,Business Services,0.42527355128686933,1
+random_3,1,NO_RATES,Chemicals,0.31656926366575383,0
+random_3,1,NO_RATES,Energy,1.472734653370873,1
+random_3,1,NO_RATES,Engineering & Construction,0.2958154993215447,1
+random_3,1,NO_RATES,Financials,2.219163668356059,2
+random_3,1,NO_RATES,Food & Drug Stores,0.11738207970279627,0
+random_3,1,NO_RATES,"Food, Beverages & Tobacco",0.643740264558593,1
+random_3,1,NO_RATES,Health Care,1.1023265929059234,0
+random_3,1,NO_RATES,"Hotels, Restaurants & Leisure",0.2656428439065351,0
+random_3,1,NO_RATES,Household Products,0.1880129741317607,1
+random_3,1,NO_RATES,Industrials,0.482301818944222,1
+random_3,1,NO_RATES,Materials,0.44841102432636626,1
+random_3,1,NO_RATES,Media,0.23539601044045577,0
+random_3,1,NO_RATES,Motor Vehicles & Parts,0.2301108812652555,0
+random_3,1,NO_RATES,Retailing,1.0864699527762263,2
+random_3,1,NO_RATES,Technology,1.3567384304033354,0
+random_3,1,NO_RATES,Telecommunications,0.16151431245797898,0
+random_3,1,NO_RATES,Transportation,0.4048318492146472,3
+random_3,1,NO_RATES,Wholesalers,0.5254137668400853,1
+random_3,2,FULL,Aerospace & Defense,0.19177657546551907,0
+random_3,2,FULL,Apparel,0.06717534406712344,0
+random_3,2,FULL,Business Services,0.30034080292718035,1
+random_3,2,FULL,Chemicals,0.21446163912654015,0
+random_3,2,FULL,Energy,1.042997646705028,1
+random_3,2,FULL,Engineering & Construction,0.20143386559267532,1
+random_3,2,FULL,Financials,2.034525878842484,2
+random_3,2,FULL,Food & Drug Stores,0.08350812403499165,0
+random_3,2,FULL,"Food, Beverages & Tobacco",0.4536875224243048,1
+random_3,2,FULL,Health Care,0.8840836550564867,0
+random_3,2,FULL,"Hotels, Restaurants & Leisure",0.1796616490225007,0
+random_3,2,FULL,Household Products,0.13248353861078707,1
+random_3,2,FULL,Industrials,0.3242592015136282,1
+random_3,2,FULL,Materials,0.295412721571538,1
+random_3,2,FULL,Media,0.1729002625284089,0
+random_3,2,FULL,Motor Vehicles & Parts,0.16236654023838348,0
+random_3,2,FULL,Retailing,0.7550690407718579,2
+random_3,2,FULL,Technology,1.5109646070578335,0
+random_3,2,FULL,Telecommunications,0.11845671233675026,0
+random_3,2,FULL,Transportation,0.2832835767158864,3
+random_3,2,FULL,Wholesalers,0.35593152664841504,1
+random_3,2,NO_RATES,Aerospace & Defense,0.19077234585064753,0
+random_3,2,NO_RATES,Apparel,0.06682017137387494,0
+random_3,2,NO_RATES,Business Services,0.2987539740276709,1
+random_3,2,NO_RATES,Chemicals,0.21333950355213221,0
+random_3,2,NO_RATES,Energy,1.0375063123840973,1
+random_3,2,NO_RATES,Engineering & Construction,0.20036899946161496,1
+random_3,2,NO_RATES,Financials,2.0240917860396066,2
+random_3,2,NO_RATES,Food & Drug Stores,0.08306610846564705,0
+random_3,2,NO_RATES,"Food, Beverages & Tobacco",0.45129253656990004,1
+random_3,2,NO_RATES,Health Care,0.8794891784844739,0
+random_3,2,NO_RATES,"Hotels, Restaurants & Leisure",0.17871206080114208,0
+random_3,2,NO_RATES,Household Products,0.13178300261533793,1
+random_3,2,NO_RATES,Industrials,0.3225614197624755,1
+random_3,2,NO_RATES,Materials,0.2938665103076253,1
+random_3,2,NO_RATES,Media,0.17198652613029933,0
+random_3,2,NO_RATES,Motor Vehicles & Parts,0.16151664166247923,0
+random_3,2,NO_RATES,Retailing,0.751086353793278,2
+random_3,2,NO_RATES,Technology,1.5033264667760338,0
+random_3,2,NO_RATES,Telecommunications,0.1178300248006919,0
+random_3,2,NO_RATES,Transportation,0.2817864564402824,3
+random_3,2,NO_RATES,Wholesalers,0.35405089152322183,1
+random_3,3,FULL,Aerospace & Defense,0.22475454708942583,0
+random_3,3,FULL,Apparel,0.06908364584459402,0
+random_3,3,FULL,Business Services,0.3223940049633402,1
+random_3,3,FULL,Chemicals,0.235354243855318,0
+random_3,3,FULL,Energy,1.0622689865499206,1
+random_3,3,FULL,Engineering & Construction,0.20792403318407415,1
+random_3,3,FULL,Financials,2.076241963155556,2
+random_3,3,FULL,Food & Drug Stores,0.091500512576315,0
+random_3,3,FULL,"Food, Beverages & Tobacco",0.44211647030505397,1
+random_3,3,FULL,Health Care,0.9684714567985063,0
+random_3,3,FULL,"Hotels, Restaurants & Leisure",0.1904411633503519,0
+random_3,3,FULL,Household Products,0.1384222075480885,1
+random_3,3,FULL,Industrials,0.3579438715514071,1
+random_3,3,FULL,Materials,0.3207061044577956,1
+random_3,3,FULL,Media,0.17984923298433414,0
+random_3,3,FULL,Motor Vehicles & Parts,0.18358338945662178,0
+random_3,3,FULL,Retailing,0.8096649048159997,2
+random_3,3,FULL,Technology,1.567714476295549,0
+random_3,3,FULL,Telecommunications,0.12750781307356962,0
+random_3,3,FULL,Transportation,0.29901543093455996,3
+random_3,3,FULL,Wholesalers,0.3653481656228336,1
+random_3,3,NO_RATES,Aerospace & Defense,0.22679584208568784,0
+random_3,3,NO_RATES,Apparel,0.06969366262701303,0
+random_3,3,NO_RATES,Business Services,0.32524127702550026,1
+random_3,3,NO_RATES,Chemicals,0.23749405849947208,0
+random_3,3,NO_RATES,Energy,1.0716620320529986,1
+random_3,3,NO_RATES,Engineering & Construction,0.2097610390737525,1
+random_3,3,NO_RATES,Financials,2.0948571241918863,2
+random_3,3,NO_RATES,Food & Drug Stores,0.09230725123250162,0
+random_3,3,NO_RATES,"Food, Beverages & Tobacco",0.4460266225333879,1
+random_3,3,NO_RATES,Health Care,0.9771511553791898,0
+random_3,3,NO_RATES,"Hotels, Restaurants & Leisure",0.19212289441603664,0
+random_3,3,NO_RATES,Household Products,0.13964480406187368,1
+random_3,3,NO_RATES,Industrials,0.36119780403649493,1
+random_3,3,NO_RATES,Materials,0.3236227828831084,1
+random_3,3,NO_RATES,Media,0.18143668962620488,0
+random_3,3,NO_RATES,Motor Vehicles & Parts,0.18525126081876103,0
+random_3,3,NO_RATES,Retailing,0.8168211161103066,2
+random_3,3,NO_RATES,Technology,1.5813877879645046,0
+random_3,3,NO_RATES,Telecommunications,0.12863276707800042,0
+random_3,3,NO_RATES,Transportation,0.3016567958785158,3
+random_3,3,NO_RATES,Wholesalers,0.36857728464306844,1
+random_3,4,FULL,Aerospace & Defense,0.24970986994254282,0
+random_3,4,FULL,Apparel,0.07321687543240968,0
+random_3,4,FULL,Business Services,0.3443353160475541,1
+random_3,4,FULL,Chemicals,0.26341551842562927,0
+random_3,4,FULL,Energy,1.131296031390755,1
+random_3,4,FULL,Engineering & Construction,0.2250482188668348,1
+random_3,4,FULL,Financials,2.250157711628739,2
+random_3,4,FULL,Food & Drug Stores,0.09443211884856255,0
+random_3,4,FULL,"Food, Beverages & Tobacco",0.4816725046711429,1
+random_3,4,FULL,Health Care,0.9658804878698696,0
+random_3,4,FULL,"Hotels, Restaurants & Leisure",0.20689449577803615,0
+random_3,4,FULL,Household Products,0.14758850450757516,1
+random_3,4,FULL,Industrials,0.41786826347723477,1
+random_3,4,FULL,Materials,0.37315874171561997,1
+random_3,4,FULL,Media,0.18483173889215557,0
+random_3,4,FULL,Motor Vehicles & Parts,0.20011543374725846,0
+random_3,4,FULL,Retailing,0.8275647281651384,2
+random_3,4,FULL,Technology,1.7910101486075145,0
+random_3,4,FULL,Telecommunications,0.1294728575227891,0
+random_3,4,FULL,Transportation,0.31633586992962315,3
+random_3,4,FULL,Wholesalers,0.3921897644161983,1
+random_3,4,NO_RATES,Aerospace & Defense,0.25016231496392705,0
+random_3,4,NO_RATES,Apparel,0.07333392411070909,0
+random_3,4,NO_RATES,Business Services,0.34488939488885745,1
+random_3,4,NO_RATES,Chemicals,0.26389516326598034,0
+random_3,4,NO_RATES,Energy,1.13315968030721,1
+random_3,4,NO_RATES,Engineering & Construction,0.22541030106115287,1
+random_3,4,NO_RATES,Financials,2.2544186244694147,2
+random_3,4,NO_RATES,Food & Drug Stores,0.09458131552286697,0
+random_3,4,NO_RATES,"Food, Beverages & Tobacco",0.4824529495496566,1
+random_3,4,NO_RATES,Health Care,0.967619240847021,0
+random_3,4,NO_RATES,"Hotels, Restaurants & Leisure",0.20722510252532947,0
+random_3,4,NO_RATES,Household Products,0.1478247415098101,1
+random_3,4,NO_RATES,Industrials,0.4186270885159133,1
+random_3,4,NO_RATES,Materials,0.3738385168293796,1
+random_3,4,NO_RATES,Media,0.1851284279931586,0
+random_3,4,NO_RATES,Motor Vehicles & Parts,0.20047787192590333,0
+random_3,4,NO_RATES,Retailing,0.8289129332095657,2
+random_3,4,NO_RATES,Technology,1.7944501385383522,0
+random_3,4,NO_RATES,Telecommunications,0.12967898790322308,0
+random_3,4,NO_RATES,Transportation,0.31684389915391575,3
+random_3,4,NO_RATES,Wholesalers,0.3928236572075565,1
+random_4,0,FULL,Aerospace & Defense,0.23227019183843461,0
+random_4,0,FULL,Apparel,0.07409073187456648,0
+random_4,0,FULL,Business Services,0.3278209734596661,1
+random_4,0,FULL,Chemicals,0.24504977759989136,0
+random_4,0,FULL,Energy,0.9882852506216359,1
+random_4,0,FULL,Engineering & Construction,0.22645266249431806,1
+random_4,0,FULL,Financials,1.8193141025857589,2
+random_4,0,FULL,Food & Drug Stores,0.0985837202428005,0
+random_4,0,FULL,"Food, Beverages & Tobacco",0.5047474897014548,1
+random_4,0,FULL,Health Care,0.9105027200697134,0
+random_4,0,FULL,"Hotels, Restaurants & Leisure",0.22047624124191406,0
+random_4,0,FULL,Household Products,0.14481082132411077,1
+random_4,0,FULL,Industrials,0.3891364240798437,1
+random_4,0,FULL,Materials,0.3490192799711359,1
+random_4,0,FULL,Media,0.18101699684879882,0
+random_4,0,FULL,Motor Vehicles & Parts,0.1870786502669322,0
+random_4,0,FULL,Retailing,0.8415770563617109,2
+random_4,0,FULL,Technology,1.6376567435223102,0
+random_4,0,FULL,Telecommunications,0.13008031483368976,0
+random_4,0,FULL,Transportation,0.32930970788395914,3
+random_4,0,FULL,Wholesalers,0.39783080718147024,1
+random_4,0,NO_RATES,Aerospace & Defense,0.2318160074732375,0
+random_4,0,NO_RATES,Apparel,0.07394938910786332,0
+random_4,0,NO_RATES,Business Services,0.32719558283682376,1
+random_4,0,NO_RATES,Chemicals,0.24457000527086786,0
+random_4,0,NO_RATES,Energy,0.9863925975157247,1
+random_4,0,NO_RATES,Engineering & Construction,0.226020298210971,1
+random_4,0,NO_RATES,Financials,1.8158252733075988,2
+random_4,0,NO_RATES,Food & Drug Stores,0.09839617163378467,0
+random_4,0,NO_RATES,"Food, Beverages & Tobacco",0.5037836979930944,1
+random_4,0,NO_RATES,Health Care,0.9087511843564022,0
+random_4,0,NO_RATES,"Hotels, Restaurants & Leisure",0.22005682213696123,0
+random_4,0,NO_RATES,Household Products,0.14453454195129026,1
+random_4,0,NO_RATES,Industrials,0.3883756514778765,1
+random_4,0,NO_RATES,Materials,0.34833624467490587,1
+random_4,0,NO_RATES,Media,0.18067131044483714,0
+random_4,0,NO_RATES,Motor Vehicles & Parts,0.18671265486733404,0
+random_4,0,NO_RATES,Retailing,0.8399710247067645,2
+random_4,0,NO_RATES,Technology,1.634542571201297,0
+random_4,0,NO_RATES,Telecommunications,0.12983218125247084,0
+random_4,0,NO_RATES,Transportation,0.3286819846377487,3
+random_4,0,NO_RATES,Wholesalers,0.39707089175940263,1
+random_4,1,FULL,Aerospace & Defense,0.21836066653334538,0
+random_4,1,FULL,Apparel,0.0744469698183011,0
+random_4,1,FULL,Business Services,0.34206969364557543,1
+random_4,1,FULL,Chemicals,0.2376025560318316,0
+random_4,1,FULL,Energy,1.1228200572996794,1
+random_4,1,FULL,Engineering & Construction,0.22328185150134713,1
+random_4,1,FULL,Financials,2.315162158457714,2
+random_4,1,FULL,Food & Drug Stores,0.08905442138354897,0
+random_4,1,FULL,"Food, Beverages & Tobacco",0.5000909113477013,1
+random_4,1,FULL,Health Care,1.0329810473413095,0
+random_4,1,FULL,"Hotels, Restaurants & Leisure",0.20154242801145003,0
+random_4,1,FULL,Household Products,0.1460018721990675,1
+random_4,1,FULL,Industrials,0.36770036772248443,1
+random_4,1,FULL,Materials,0.3288531685523902,1
+random_4,1,FULL,Media,0.19264566456654647,0
+random_4,1,FULL,Motor Vehicles & Parts,0.1670046884722326,0
+random_4,1,FULL,Retailing,0.8234492980785568,2
+random_4,1,FULL,Technology,1.7235982350244852,0
+random_4,1,FULL,Telecommunications,0.12723219420497056,0
+random_4,1,FULL,Transportation,0.30332061675546484,3
+random_4,1,FULL,Wholesalers,0.4087296926170146,1
+random_4,1,NO_RATES,Aerospace & Defense,0.21843475122882755,0
+random_4,1,NO_RATES,Apparel,0.07445588305338843,0
+random_4,1,NO_RATES,Business Services,0.3421148495647658,1
+random_4,1,NO_RATES,Chemicals,0.23768461787129586,0
+random_4,1,NO_RATES,Energy,1.1230035885402014,1
+random_4,1,NO_RATES,Engineering & Construction,0.22331032942132958,1
+random_4,1,NO_RATES,Financials,2.316272263837114,2
+random_4,1,NO_RATES,Food & Drug Stores,0.08906356538274268,0
+random_4,1,NO_RATES,"Food, Beverages & Tobacco",0.5001617765384143,1
+random_4,1,NO_RATES,Health Care,1.033332920989779,0
+random_4,1,NO_RATES,"Hotels, Restaurants & Leisure",0.20156729771639595,0
+random_4,1,NO_RATES,Household Products,0.14601974196390524,1
+random_4,1,NO_RATES,Industrials,0.36782605505719845,1
+random_4,1,NO_RATES,Materials,0.3289669386905526,1
+random_4,1,NO_RATES,Media,0.19266954183812032,0
+random_4,1,NO_RATES,Motor Vehicles & Parts,0.16706124784515503,0
+random_4,1,NO_RATES,Retailing,0.823573936399033,2
+random_4,1,NO_RATES,Technology,1.7243905471044325,0
+random_4,1,NO_RATES,Telecommunications,0.12724662174681134,0
+random_4,1,NO_RATES,Transportation,0.30335943969409485,3
+random_4,1,NO_RATES,Wholesalers,0.4087854800627589,1
+random_4,2,FULL,Aerospace & Defense,0.22737168833996618,0
+random_4,2,FULL,Apparel,0.07352324675996247,0
+random_4,2,FULL,Business Services,0.33704109018389317,1
+random_4,2,FULL,Chemicals,0.2550963774176472,0
+random_4,2,FULL,Energy,1.1815468108723548,1
+random_4,2,FULL,Engineering & Construction,0.22336674803926218,1
+random_4,2,FULL,Financials,2.071795942137222,2
+random_4,2,FULL,Food & Drug Stores,0.08703215272221279,0
+random_4,2,FULL,"Food, Beverages & Tobacco",0.45323760649310185,1
+random_4,2,FULL,Health Care,0.9347123698160904,0
+random_4,2,FULL,"Hotels, Restaurants & Leisure",0.19535649676933145,0
+random_4,2,FULL,Household Products,0.14621950854356291,1
+random_4,2,FULL,Industrials,0.38362403124060396,1
+random_4,2,FULL,Materials,0.36350318601655707,1
+random_4,2,FULL,Media,0.18945833957530975,0
+random_4,2,FULL,Motor Vehicles & Parts,0.192562952039982,0
+random_4,2,FULL,Retailing,0.8447922771452793,2
+random_4,2,FULL,Technology,1.7163354049012367,0
+random_4,2,FULL,Telecommunications,0.13054506142405492,0
+random_4,2,FULL,Transportation,0.30924734467443893,3
+random_4,2,FULL,Wholesalers,0.3803530521736049,1
+random_4,2,NO_RATES,Aerospace & Defense,0.22297061528839937,0
+random_4,2,NO_RATES,Apparel,0.0721383634747831,0
+random_4,2,NO_RATES,Business Services,0.3306917846721714,1
+random_4,2,NO_RATES,Chemicals,0.2501624924731188,0
+random_4,2,NO_RATES,Energy,1.1593094433801074,1
+random_4,2,NO_RATES,Engineering & Construction,0.21915937363456078,1
+random_4,2,NO_RATES,Financials,2.032441819640842,2
+random_4,2,NO_RATES,Food & Drug Stores,0.0853912143323631,0
+random_4,2,NO_RATES,"Food, Beverages & Tobacco",0.44468682423361655,1
+random_4,2,NO_RATES,Health Care,0.9169077409164508,0
+random_4,2,NO_RATES,"Hotels, Restaurants & Leisure",0.19167390922555286,0
+random_4,2,NO_RATES,Household Products,0.14346460506539604,1
+random_4,2,NO_RATES,Industrials,0.3762021650062811,1
+random_4,2,NO_RATES,Materials,0.3564779180359463,1
+random_4,2,NO_RATES,Media,0.18589113232704174,0
+random_4,2,NO_RATES,Motor Vehicles & Parts,0.18883753999794828,0
+random_4,2,NO_RATES,Retailing,0.828873619096394,2
+random_4,2,NO_RATES,Technology,1.6849732418091725,0
+random_4,2,NO_RATES,Telecommunications,0.12808626905147588,0
+random_4,2,NO_RATES,Transportation,0.30341868183557436,3
+random_4,2,NO_RATES,Wholesalers,0.3731830384904029,1
+random_4,3,FULL,Aerospace & Defense,0.2507796638015237,0
+random_4,3,FULL,Apparel,0.07735461955480337,0
+random_4,3,FULL,Business Services,0.3529766986030089,1
+random_4,3,FULL,Chemicals,0.26112374061235694,0
+random_4,3,FULL,Energy,1.1945604707878377,1
+random_4,3,FULL,Engineering & Construction,0.23560227612719814,1
+random_4,3,FULL,Financials,2.2710609803457973,2
+random_4,3,FULL,Food & Drug Stores,0.10070010253016945,0
+random_4,3,FULL,"Food, Beverages & Tobacco",0.5035414237278488,1
+random_4,3,FULL,Health Care,0.945173375064455,0
+random_4,3,FULL,"Hotels, Restaurants & Leisure",0.20695191602032587,0
+random_4,3,FULL,Household Products,0.1540706607610887,1
+random_4,3,FULL,Industrials,0.41124353652351187,1
+random_4,3,FULL,Materials,0.3685898570052967,1
+random_4,3,FULL,Media,0.19961751434869923,0
+random_4,3,FULL,Motor Vehicles & Parts,0.20242003931380353,0
+random_4,3,FULL,Retailing,0.8905640703689589,2
+random_4,3,FULL,Technology,1.7658399459880891,0
+random_4,3,FULL,Telecommunications,0.1384457130594533,0
+random_4,3,FULL,Transportation,0.33186903174660864,3
+random_4,3,FULL,Wholesalers,0.4207898630620407,1
+random_4,3,NO_RATES,Aerospace & Defense,0.2474439925216681,0
+random_4,3,NO_RATES,Apparel,0.07633024856424298,0
+random_4,3,NO_RATES,Business Services,0.3483059189491995,1
+random_4,3,NO_RATES,Chemicals,0.2576502939767254,0
+random_4,3,NO_RATES,Energy,1.1788178341366236,1
+random_4,3,NO_RATES,Engineering & Construction,0.23248580887257894,1
+random_4,3,NO_RATES,Financials,2.2415072059118453,2
+random_4,3,NO_RATES,Food & Drug Stores,0.0993648404212747,0
+random_4,3,NO_RATES,"Food, Beverages & Tobacco",0.49688228364459947,1
+random_4,3,NO_RATES,Health Care,0.9327798830215228,0
+random_4,3,NO_RATES,"Hotels, Restaurants & Leisure",0.20420843339013148,0
+random_4,3,NO_RATES,Household Products,0.15203019463162032,1
+random_4,3,NO_RATES,Industrials,0.4057744675256526,1
+random_4,3,NO_RATES,Materials,0.3636903193414595,1
+random_4,3,NO_RATES,Media,0.1969770623386257,0
+random_4,3,NO_RATES,Motor Vehicles & Parts,0.19972547691038026,0
+random_4,3,NO_RATES,Retailing,0.878800388176462,2
+random_4,3,NO_RATES,Technology,1.743954975164286,0
+random_4,3,NO_RATES,Telecommunications,0.13661149388457247,0
+random_4,3,NO_RATES,Transportation,0.3274756460771602,3
+random_4,3,NO_RATES,Wholesalers,0.4152279587578285,1
+random_4,4,FULL,Aerospace & Defense,0.22904131733364538,0
+random_4,4,FULL,Apparel,0.0732319544548614,0
+random_4,4,FULL,Business Services,0.34968451218259655,1
+random_4,4,FULL,Chemicals,0.2378219826203654,0
+random_4,4,FULL,Energy,1.082557284758177,1
+random_4,4,FULL,Engineering & Construction,0.2179831261474822,1
+random_4,4,FULL,Financials,2.086653057660151,2
+random_4,4,FULL,Food & Drug Stores,0.1013530720653894,0
+random_4,4,FULL,"Food, Beverages & Tobacco",0.48827665831108136,1
+random_4,4,FULL,Health Care,1.0186202832947746,0
+random_4,4,FULL,"Hotels, Restaurants & Leisure",0.21762277498204244,0
+random_4,4,FULL,Household Products,0.14980144617795565,1
+random_4,4,FULL,Industrials,0.36986001682922925,1
+random_4,4,FULL,Materials,0.3237358084175072,1
+random_4,4,FULL,Media,0.1818112655222296,0
+random_4,4,FULL,Motor Vehicles & Parts,0.18591309422833513,0
+random_4,4,FULL,Retailing,0.8425078781234269,2
+random_4,4,FULL,Technology,1.1763433323180352,0
+random_4,4,FULL,Telecommunications,0.13224032268389213,0
+random_4,4,FULL,Transportation,0.32069482573873576,3
+random_4,4,FULL,Wholesalers,0.38352735292909174,1
+random_4,4,NO_RATES,Aerospace & Defense,0.23929533682695475,0
+random_4,4,NO_RATES,Apparel,0.07648140507547405,0
+random_4,4,NO_RATES,Business Services,0.36518860058139785,1
+random_4,4,NO_RATES,Chemicals,0.24848077067591806,0
+random_4,4,NO_RATES,Energy,1.1306036101897248,1
+random_4,4,NO_RATES,Engineering & Construction,0.22765797900311846,1
+random_4,4,NO_RATES,Financials,2.1796094160575983,2
+random_4,4,NO_RATES,Food & Drug Stores,0.1058402540213601,0
+random_4,4,NO_RATES,"Food, Beverages & Tobacco",0.509941834462161,1
+random_4,4,NO_RATES,Health Care,1.0640897740631776,0
+random_4,4,NO_RATES,"Hotels, Restaurants & Leisure",0.22726721490263768,0
+random_4,4,NO_RATES,Household Products,0.15644623766899468,1
+random_4,4,NO_RATES,Industrials,0.38643782811736027,1
+random_4,4,NO_RATES,Materials,0.33825425661722347,1
+random_4,4,NO_RATES,Media,0.1898799406477324,0
+random_4,4,NO_RATES,Motor Vehicles & Parts,0.19423835163304176,0
+random_4,4,NO_RATES,Retailing,0.8798901821550326,2
+random_4,4,NO_RATES,Technology,1.2281428950196882,0
+random_4,4,NO_RATES,Telecommunications,0.13810386958303741,0
+random_4,4,NO_RATES,Transportation,0.33492069932012697,3
+random_4,4,NO_RATES,Wholesalers,0.40055123312741814,1
+random_5,0,FULL,Aerospace & Defense,0.24698493654659165,0
+random_5,0,FULL,Apparel,0.07904162371933038,0
+random_5,0,FULL,Business Services,0.36417681354290066,1
+random_5,0,FULL,Chemicals,0.2644934669337074,0
+random_5,0,FULL,Energy,1.038000198409431,1
+random_5,0,FULL,Engineering & Construction,0.2332623002285628,1
+random_5,0,FULL,Financials,2.255066825275523,2
+random_5,0,FULL,Food & Drug Stores,0.09694610412684862,0
+random_5,0,FULL,"Food, Beverages & Tobacco",0.5120685039128616,1
+random_5,0,FULL,Health Care,1.1001623983715023,0
+random_5,0,FULL,"Hotels, Restaurants & Leisure",0.22223307822845378,0
+random_5,0,FULL,Household Products,0.15459675772908943,1
+random_5,0,FULL,Industrials,0.41791479295898865,1
+random_5,0,FULL,Materials,0.3760043407949713,1
+random_5,0,FULL,Media,0.19836056048879896,0
+random_5,0,FULL,Motor Vehicles & Parts,0.189583045420838,0
+random_5,0,FULL,Retailing,0.9000384483135377,2
+random_5,0,FULL,Technology,1.8115455526085722,0
+random_5,0,FULL,Telecommunications,0.13650248029847628,0
+random_5,0,FULL,Transportation,0.3360059777934325,3
+random_5,0,FULL,Wholesalers,0.4190093469987038,1
+random_5,0,NO_RATES,Aerospace & Defense,0.2505346227327553,0
+random_5,0,NO_RATES,Apparel,0.08014131460230847,0
+random_5,0,NO_RATES,Business Services,0.36924586144618576,1
+random_5,0,NO_RATES,Chemicals,0.26829684103551066,0
+random_5,0,NO_RATES,Energy,1.052505209497856,1
+random_5,0,NO_RATES,Engineering & Construction,0.23651060789444148,1
+random_5,0,NO_RATES,Financials,2.286929827056449,2
+random_5,0,NO_RATES,Food & Drug Stores,0.09829466452419255,0
+random_5,0,NO_RATES,"Food, Beverages & Tobacco",0.5192041544544749,1
+random_5,0,NO_RATES,Health Care,1.1157723738005632,0
+random_5,0,NO_RATES,"Hotels, Restaurants & Leisure",0.22532478647865117,0
+random_5,0,NO_RATES,Household Products,0.15674909819762103,1
+random_5,0,NO_RATES,Industrials,0.4239188659892426,1
+random_5,0,NO_RATES,Materials,0.3814075622245003,1
+random_5,0,NO_RATES,Media,0.20112120110515624,0
+random_5,0,NO_RATES,Motor Vehicles & Parts,0.19231240828372315,0
+random_5,0,NO_RATES,Retailing,0.9125819358059197,2
+random_5,0,NO_RATES,Technology,1.8363629059832884,0
+random_5,0,NO_RATES,Telecommunications,0.13840187690635977,0
+random_5,0,NO_RATES,Transportation,0.34068431524668386,3
+random_5,0,NO_RATES,Wholesalers,0.42484489322739644,1
+random_5,1,FULL,Aerospace & Defense,0.19607415518943344,0
+random_5,1,FULL,Apparel,0.0700148520990822,0
+random_5,1,FULL,Business Services,0.32332677541836896,1
+random_5,1,FULL,Chemicals,0.20798915439186977,0
+random_5,1,FULL,Energy,1.0934916362605334,1
+random_5,1,FULL,Engineering & Construction,0.2111670337036924,1
+random_5,1,FULL,Financials,2.0744682267207026,2
+random_5,1,FULL,Food & Drug Stores,0.08968467905026647,0
+random_5,1,FULL,"Food, Beverages & Tobacco",0.4689429714196333,1
+random_5,1,FULL,Health Care,0.9427548122292523,0
+random_5,1,FULL,"Hotels, Restaurants & Leisure",0.19140055310705342,0
+random_5,1,FULL,Household Products,0.1393727624472595,1
+random_5,1,FULL,Industrials,0.3216051108001009,1
+random_5,1,FULL,Materials,0.285992114791223,1
+random_5,1,FULL,Media,0.18162953021025635,0
+random_5,1,FULL,Motor Vehicles & Parts,0.15852119247216245,0
+random_5,1,FULL,Retailing,0.8115641250991003,2
+random_5,1,FULL,Technology,1.6192377967558518,0
+random_5,1,FULL,Telecommunications,0.12448134001824501,0
+random_5,1,FULL,Transportation,0.2973622315278507,3
+random_5,1,FULL,Wholesalers,0.3743324467689279,1
+random_5,1,NO_RATES,Aerospace & Defense,0.18786363532204736,0
+random_5,1,NO_RATES,Apparel,0.06713422619684059,0
+random_5,1,NO_RATES,Business Services,0.31002799210232784,1
+random_5,1,NO_RATES,Chemicals,0.1992768703218757,0
+random_5,1,NO_RATES,Energy,1.0485402520376481,1
+random_5,1,NO_RATES,Engineering & Construction,0.20247780341630367,1
+random_5,1,NO_RATES,Financials,1.98928354791735,2
+random_5,1,NO_RATES,Food & Drug Stores,0.08599529156963422,0
+random_5,1,NO_RATES,"Food, Beverages & Tobacco",0.44965209239937565,1
+random_5,1,NO_RATES,Health Care,0.9038004596161175,0
+random_5,1,NO_RATES,"Hotels, Restaurants & Leisure",0.18352572747669918,0
+random_5,1,NO_RATES,Household Products,0.13363775135437625,1
+random_5,1,NO_RATES,Industrials,0.3081380269387637,1
+random_5,1,NO_RATES,Materials,0.27401258789552657,1
+random_5,1,NO_RATES,Media,0.17415974121673705,0
+random_5,1,NO_RATES,Motor Vehicles & Parts,0.1518798056186484,0
+random_5,1,NO_RATES,Retailing,0.7781876504983624,2
+random_5,1,NO_RATES,Technology,1.5545619496847152,0
+random_5,1,NO_RATES,Telecommunications,0.11935958011700745,0
+random_5,1,NO_RATES,Transportation,0.2851253190700626,3
+random_5,1,NO_RATES,Wholesalers,0.35893034612362723,1
+random_5,2,FULL,Aerospace & Defense,0.2460686368650968,0
+random_5,2,FULL,Apparel,0.08033829557258365,0
+random_5,2,FULL,Business Services,0.3802764515925543,1
+random_5,2,FULL,Chemicals,0.26911252417890763,0
+random_5,2,FULL,Energy,1.2266951346182327,1
+random_5,2,FULL,Engineering & Construction,0.24352929837808152,1
+random_5,2,FULL,Financials,2.3057565291119055,2
+random_5,2,FULL,Food & Drug Stores,0.10362878690453266,0
+random_5,2,FULL,"Food, Beverages & Tobacco",0.5300179625114279,1
+random_5,2,FULL,Health Care,1.1128197426536843,0
+random_5,2,FULL,"Hotels, Restaurants & Leisure",0.2223456945950761,0
+random_5,2,FULL,Household Products,0.1618842193913077,1
+random_5,2,FULL,Industrials,0.41976550760588643,1
+random_5,2,FULL,Materials,0.38189389419573505,1
+random_5,2,FULL,Media,0.2019114329744908,0
+random_5,2,FULL,Motor Vehicles & Parts,0.20859171991229786,0
+random_5,2,FULL,Retailing,0.9437892041266743,2
+random_5,2,FULL,Technology,1.8590939613173996,0
+random_5,2,FULL,Telecommunications,0.14340113138099148,0
+random_5,2,FULL,Transportation,0.34083999479515686,3
+random_5,2,FULL,Wholesalers,0.4289155056354907,1
+random_5,2,NO_RATES,Aerospace & Defense,0.24749634641505303,0
+random_5,2,NO_RATES,Apparel,0.08078713648372363,0
+random_5,2,NO_RATES,Business Services,0.3824017952199976,1
+random_5,2,NO_RATES,Chemicals,0.2706744086385732,0
+random_5,2,NO_RATES,Energy,1.233571164466754,1
+random_5,2,NO_RATES,Engineering & Construction,0.2448905293483993,1
+random_5,2,NO_RATES,Financials,2.319053337882819,2
+random_5,2,NO_RATES,Food & Drug Stores,0.10420662107378205,0
+random_5,2,NO_RATES,"Food, Beverages & Tobacco",0.5329838074037988,1
+random_5,2,NO_RATES,Health Care,1.1192396337946902,0
+random_5,2,NO_RATES,"Hotels, Restaurants & Leisure",0.2235887593867138,0
+random_5,2,NO_RATES,Household Products,0.16278880519904937,1
+random_5,2,NO_RATES,Industrials,0.4222003024198521,1
+random_5,2,NO_RATES,Materials,0.3841091438543751,1
+random_5,2,NO_RATES,Media,0.20303973728497812,0
+random_5,2,NO_RATES,Motor Vehicles & Parts,0.20980099907496913,0
+random_5,2,NO_RATES,Retailing,0.9490735573113446,2
+random_5,2,NO_RATES,Technology,1.8693535644400336,0
+random_5,2,NO_RATES,Telecommunications,0.14420144446305067,0
+random_5,2,NO_RATES,Transportation,0.3427462164652423,3
+random_5,2,NO_RATES,Wholesalers,0.4313142649899232,1
+random_5,3,FULL,Aerospace & Defense,0.21819059774821425,0
+random_5,3,FULL,Apparel,0.06864490748782333,0
+random_5,3,FULL,Business Services,0.31510448296513,1
+random_5,3,FULL,Chemicals,0.2304212882564547,0
+random_5,3,FULL,Energy,1.0468149201731403,1
+random_5,3,FULL,Engineering & Construction,0.2119770749921581,1
+random_5,3,FULL,Financials,2.056742748814721,2
+random_5,3,FULL,Food & Drug Stores,0.08845550829654018,0
+random_5,3,FULL,"Food, Beverages & Tobacco",0.459212526357629,1
+random_5,3,FULL,Health Care,0.8198763054113316,0
+random_5,3,FULL,"Hotels, Restaurants & Leisure",0.19267689764527082,0
+random_5,3,FULL,Household Products,0.1381444636793364,1
+random_5,3,FULL,Industrials,0.35474706410403767,1
+random_5,3,FULL,Materials,0.3210825952901715,1
+random_5,3,FULL,Media,0.17924484755466713,0
+random_5,3,FULL,Motor Vehicles & Parts,0.17709502538380756,0
+random_5,3,FULL,Retailing,0.7546373454519514,2
+random_5,3,FULL,Technology,1.6147573737511944,0
+random_5,3,FULL,Telecommunications,0.12210294751704268,0
+random_5,3,FULL,Transportation,0.3008422722587432,3
+random_5,3,FULL,Wholesalers,0.3732324036088853,1
+random_5,3,NO_RATES,Aerospace & Defense,0.22733225786443453,0
+random_5,3,NO_RATES,Apparel,0.07147536359597997,0
+random_5,3,NO_RATES,Business Services,0.32809704511782906,1
+random_5,3,NO_RATES,Chemicals,0.24008300322822326,0
+random_5,3,NO_RATES,Energy,1.0900005301177897,1
+random_5,3,NO_RATES,Engineering & Construction,0.22071686781209748,1
+random_5,3,NO_RATES,Financials,2.141822452652405,2
+random_5,3,NO_RATES,Food & Drug Stores,0.09209979886234214,0
+random_5,3,NO_RATES,"Food, Beverages & Tobacco",0.47815237381346076,1
+random_5,3,NO_RATES,Health Care,0.853945437939821,0
+random_5,3,NO_RATES,"Hotels, Restaurants & Leisure",0.20061720740290395,0
+random_5,3,NO_RATES,Household Products,0.1438404655552616,1
+random_5,3,NO_RATES,Industrials,0.36962039220483206,1
+random_5,3,NO_RATES,Materials,0.33454547979554167,1
+random_5,3,NO_RATES,Media,0.1866323602786589,0
+random_5,3,NO_RATES,Motor Vehicles & Parts,0.18451753525660922,0
+random_5,3,NO_RATES,Retailing,0.7857857086254484,2
+random_5,3,NO_RATES,Technology,1.6803149512850601,0
+random_5,3,NO_RATES,Telecommunications,0.12713668817384385,0
+random_5,3,NO_RATES,Transportation,0.31324374098362834,3
+random_5,3,NO_RATES,Wholesalers,0.3886231662686678,1
+random_5,4,FULL,Aerospace & Defense,0.27949886458415735,0
+random_5,4,FULL,Apparel,0.08328661757830476,0
+random_5,4,FULL,Business Services,0.3657615883821742,1
+random_5,4,FULL,Chemicals,0.29604840171189295,0
+random_5,4,FULL,Energy,1.2937301759108053,1
+random_5,4,FULL,Engineering & Construction,0.2522665863154829,1
+random_5,4,FULL,Financials,2.0756987840212884,2
+random_5,4,FULL,Food & Drug Stores,0.10872368877610385,0
+random_5,4,FULL,"Food, Beverages & Tobacco",0.5318972937537777,1
+random_5,4,FULL,Health Care,0.9671438906549873,0
+random_5,4,FULL,"Hotels, Restaurants & Leisure",0.23700939973251425,0
+random_5,4,FULL,Household Products,0.16393752774350787,1
+random_5,4,FULL,Industrials,0.4567029494850731,1
+random_5,4,FULL,Materials,0.4130514302623321,1
+random_5,4,FULL,Media,0.20353780239927,0
+random_5,4,FULL,Motor Vehicles & Parts,0.22405244849233885,0
+random_5,4,FULL,Retailing,0.9322599163486452,2
+random_5,4,FULL,Technology,0.9179590407159655,0
+random_5,4,FULL,Telecommunications,0.14763001200814768,0
+random_5,4,FULL,Transportation,0.35499934573276615,3
+random_5,4,FULL,Wholesalers,0.4397837325319793,1
+random_5,4,NO_RATES,Aerospace & Defense,0.27964928693906477,0
+random_5,4,NO_RATES,Apparel,0.08330176034328712,0
+random_5,4,NO_RATES,Business Services,0.3658326967458609,1
+random_5,4,NO_RATES,Chemicals,0.2962078596019679,0
+random_5,4,NO_RATES,Energy,1.294007739689485,1
+random_5,4,NO_RATES,Engineering & Construction,0.2523128517163982,1
+random_5,4,NO_RATES,Financials,2.076820580802239,2
+random_5,4,NO_RATES,Food & Drug Stores,0.10874281073399435,0
+random_5,4,NO_RATES,"Food, Beverages & Tobacco",0.5320007857597455,1
+random_5,4,NO_RATES,Health Care,0.9675619113800543,0
+random_5,4,NO_RATES,"Hotels, Restaurants & Leisure",0.2370556383165879,0
+random_5,4,NO_RATES,Household Products,0.16396793273655516,1
+random_5,4,NO_RATES,Industrials,0.4569463502365572,1
+random_5,4,NO_RATES,Materials,0.41327188518649854,1
+random_5,4,NO_RATES,Media,0.2035746429927381,0
+random_5,4,NO_RATES,Motor Vehicles & Parts,0.22417334175910342,0
+random_5,4,NO_RATES,Retailing,0.9324563886684547,2
+random_5,4,NO_RATES,Technology,0.9182010861099895,0
+random_5,4,NO_RATES,Telecommunications,0.1476562682311484,0
+random_5,4,NO_RATES,Transportation,0.35506767669152695,3
+random_5,4,NO_RATES,Wholesalers,0.4398669470879052,1
+region_block,0,FULL,Aerospace & Defense,0.24190856748976147,0
+region_block,0,FULL,Apparel,0.07828315130348036,0
+region_block,0,FULL,Business Services,0.3496316966326674,1
+region_block,0,FULL,Chemicals,0.25228120707764584,0
+region_block,0,FULL,Energy,1.2465131545365495,1
+region_block,0,FULL,Engineering & Construction,0.24177257574425542,1
+region_block,0,FULL,Financials,1.9269016351569337,2
+region_block,0,FULL,Food & Drug Stores,0.10372381894921177,0
+region_block,0,FULL,"Food, Beverages & Tobacco",0.5187773340324626,1
+region_block,0,FULL,Health Care,0.871719867317659,0
+region_block,0,FULL,"Hotels, Restaurants & Leisure",0.22015469783470298,0
+region_block,0,FULL,Household Products,0.1536475355317234,1
+region_block,0,FULL,Industrials,0.39741876050573194,1
+region_block,0,FULL,Materials,0.3619520147397952,1
+region_block,0,FULL,Media,0.19709955372245894,0
+region_block,0,FULL,Motor Vehicles & Parts,0.1983035614762783,0
+region_block,0,FULL,Retailing,0.9006257469467325,2
+region_block,0,FULL,Technology,1.8233185133743743,0
+region_block,0,FULL,Telecommunications,0.13812885485791696,0
+region_block,0,FULL,Transportation,0.3372952575906744,3
+region_block,0,FULL,Wholesalers,0.436069526735739,1
+region_block,0,NO_RATES,Aerospace & Defense,0.2444248951722215,0
+region_block,0,NO_RATES,Apparel,0.07906003810712631,0
+region_block,0,NO_RATES,Business Services,0.3531056736737296,1
+region_block,0,NO_RATES,Chemicals,0.2549119394892956,0
+region_block,0,NO_RATES,Energy,1.2589650069131988,1
+region_block,0,NO_RATES,Engineering & Construction,0.24417680043950793,1
+region_block,0,NO_RATES,Financials,1.9466398485078737,2
+region_block,0,NO_RATES,Food & Drug Stores,0.10474866325894888,0
+region_block,0,NO_RATES,"Food, Beverages & Tobacco",0.5239438819084732,1
+region_block,0,NO_RATES,Health Care,0.8806281476149855,0
+region_block,0,NO_RATES,"Hotels, Restaurants & Leisure",0.2223339344636649,0
+region_block,0,NO_RATES,Household Products,0.15517307397045704,1
+region_block,0,NO_RATES,Industrials,0.4015543900018292,1
+region_block,0,NO_RATES,Materials,0.36572331183011486,1
+region_block,0,NO_RATES,Media,0.19905919545819042,0
+region_block,0,NO_RATES,Motor Vehicles & Parts,0.20036675816838184,0
+region_block,0,NO_RATES,Retailing,0.9095933214892548,2
+region_block,0,NO_RATES,Technology,1.8419924663970733,0
+region_block,0,NO_RATES,Telecommunications,0.13949903871878347,0
+region_block,0,NO_RATES,Transportation,0.34064392683555755,3
+region_block,0,NO_RATES,Wholesalers,0.44040852218171966,1
+region_block,1,FULL,Aerospace & Defense,0.19634904401961104,0
+region_block,1,FULL,Apparel,0.07371829252972166,0
+region_block,1,FULL,Business Services,0.33558931334640585,1
+region_block,1,FULL,Chemicals,0.20895928141766076,0
+region_block,1,FULL,Energy,1.1500348393941906,1
+region_block,1,FULL,Engineering & Construction,0.22427222608768588,1
+region_block,1,FULL,Financials,1.9193804373931438,2
+region_block,1,FULL,Food & Drug Stores,0.0899328678773087,0
+region_block,1,FULL,"Food, Beverages & Tobacco",0.44734820925507324,1
+region_block,1,FULL,Health Care,0.9399958189799217,0
+region_block,1,FULL,"Hotels, Restaurants & Leisure",0.2027639523722461,0
+region_block,1,FULL,Household Products,0.1441066139385498,1
+region_block,1,FULL,Industrials,0.3180293079826145,1
+region_block,1,FULL,Materials,0.2961817018301871,1
+region_block,1,FULL,Media,0.18893163111243214,0
+region_block,1,FULL,Motor Vehicles & Parts,0.1526747033110658,0
+region_block,1,FULL,Retailing,0.8443803114314223,2
+region_block,1,FULL,Technology,1.7193185826595412,0
+region_block,1,FULL,Telecommunications,0.1310659367179111,0
+region_block,1,FULL,Transportation,0.3110814507889611,3
+region_block,1,FULL,Wholesalers,0.3846560755441668,1
+region_block,1,NO_RATES,Aerospace & Defense,0.20011569561449685,0
+region_block,1,NO_RATES,Apparel,0.07511144448005623,0
+region_block,1,NO_RATES,Business Services,0.3419313338391139,1
+region_block,1,NO_RATES,Chemicals,0.2129688865258466,0
+region_block,1,NO_RATES,Energy,1.1717387273978166,1
+region_block,1,NO_RATES,Engineering & Construction,0.2285093727767232,1
+region_block,1,NO_RATES,Financials,1.9557347556896185,2
+region_block,1,NO_RATES,Food & Drug Stores,0.09163365530865898,0
+region_block,1,NO_RATES,"Food, Beverages & Tobacco",0.4558142925532753,1
+region_block,1,NO_RATES,Health Care,0.957814293961262,0
+region_block,1,NO_RATES,"Hotels, Restaurants & Leisure",0.2065967327930572,0
+region_block,1,NO_RATES,Household Products,0.14683142601596788,1
+region_block,1,NO_RATES,Industrials,0.3241337784267604,1
+region_block,1,NO_RATES,Materials,0.3018627020612431,1
+region_block,1,NO_RATES,Media,0.19250034191480406,0
+region_block,1,NO_RATES,Motor Vehicles & Parts,0.15560690940354852,0
+region_block,1,NO_RATES,Retailing,0.8603328174549937,2
+region_block,1,NO_RATES,Technology,1.750928583207404,0
+region_block,1,NO_RATES,Telecommunications,0.13354260374756288,0
+region_block,1,NO_RATES,Transportation,0.3169626178114412,3
+region_block,1,NO_RATES,Wholesalers,0.39192689012907217,1
+region_block,2,FULL,Aerospace & Defense,0.18805419552042066,0
+region_block,2,FULL,Apparel,0.06278816047806152,0
+region_block,2,FULL,Business Services,0.289148058782101,1
+region_block,2,FULL,Chemicals,0.21266697819045122,0
+region_block,2,FULL,Energy,0.8090689782690307,1
+region_block,2,FULL,Engineering & Construction,0.18124801074593133,1
+region_block,2,FULL,Financials,2.008864742087705,2
+region_block,2,FULL,Food & Drug Stores,0.07595519994240166,0
+region_block,2,FULL,"Food, Beverages & Tobacco",0.4248809925093578,1
+region_block,2,FULL,Health Care,0.8712883824407428,0
+region_block,2,FULL,"Hotels, Restaurants & Leisure",0.17032956298822766,0
+region_block,2,FULL,Household Products,0.12396211282323553,1
+region_block,2,FULL,Industrials,0.3298594564099604,1
+region_block,2,FULL,Materials,0.2946769287921316,1
+region_block,2,FULL,Media,0.1608223314873893,0
+region_block,2,FULL,Motor Vehicles & Parts,0.15748615536136898,0
+region_block,2,FULL,Retailing,0.6826986026709184,2
+region_block,2,FULL,Technology,1.5152974953699638,0
+region_block,2,FULL,Telecommunications,0.10645373992984938,0
+region_block,2,FULL,Transportation,0.25822947696743515,3
+region_block,2,FULL,Wholesalers,0.32946918354293947,1
+region_block,2,NO_RATES,Aerospace & Defense,0.18644932936867414,0
+region_block,2,NO_RATES,Apparel,0.06226800288334779,0
+region_block,2,NO_RATES,Business Services,0.28675225175357844,1
+region_block,2,NO_RATES,Chemicals,0.21085375209234275,0
+region_block,2,NO_RATES,Energy,0.8023499737424505,1
+region_block,2,NO_RATES,Engineering & Construction,0.17974551068326294,1
+region_block,2,NO_RATES,Financials,1.9920881179126442,2
+region_block,2,NO_RATES,Food & Drug Stores,0.0753255123848548,0
+region_block,2,NO_RATES,"Food, Beverages & Tobacco",0.42136170179853705,1
+region_block,2,NO_RATES,Health Care,0.863958619676562,0
+region_block,2,NO_RATES,"Hotels, Restaurants & Leisure",0.1689173390547905,0
+region_block,2,NO_RATES,Household Products,0.1229347800214346,1
+region_block,2,NO_RATES,Industrials,0.32704803661493,1
+region_block,2,NO_RATES,Materials,0.29216500509133253,1
+region_block,2,NO_RATES,Media,0.15949055682904578,0
+region_block,2,NO_RATES,Motor Vehicles & Parts,0.15614244025225357,0
+region_block,2,NO_RATES,Retailing,0.6770354424588853,2
+region_block,2,NO_RATES,Technology,1.5032952384975573,0
+region_block,2,NO_RATES,Telecommunications,0.10557136413243198,0
+region_block,2,NO_RATES,Transportation,0.2560880788730969,3
+region_block,2,NO_RATES,Wholesalers,0.3267390322397223,1
+region_block,3,FULL,Aerospace & Defense,0.3438649234305697,0
+region_block,3,FULL,Apparel,0.09949022755629752,0
+region_block,3,FULL,Business Services,0.4672216685682521,1
+region_block,3,FULL,Chemicals,0.3582582720380536,0
+region_block,3,FULL,Energy,1.4997181063745801,1
+region_block,3,FULL,Engineering & Construction,0.30451016930410996,1
+region_block,3,FULL,Financials,2.961748528319886,2
+region_block,3,FULL,Food & Drug Stores,0.13512346322905305,0
+region_block,3,FULL,"Food, Beverages & Tobacco",0.6757744249503433,1
+region_block,3,FULL,Health Care,1.3467850269293746,0
+region_block,3,FULL,"Hotels, Restaurants & Leisure",0.2875731183382888,0
+region_block,3,FULL,Household Products,0.20535014286605788,1
+region_block,3,FULL,Industrials,0.5640137694825501,1
+region_block,3,FULL,Materials,0.4911878878703257,1
+region_block,3,FULL,Media,0.24686088604938716,0
+region_block,3,FULL,Motor Vehicles & Parts,0.27419237257717766,0
+region_block,3,FULL,Retailing,1.1473905944646958,2
+region_block,3,FULL,Technology,1.056529318802995,0
+region_block,3,FULL,Telecommunications,0.18211439728480253,0
+region_block,3,FULL,Transportation,0.443161667288974,3
+region_block,3,FULL,Wholesalers,0.5260768080251326,1
+region_block,3,NO_RATES,Aerospace & Defense,0.325596577639507,0
+region_block,3,NO_RATES,Apparel,0.09423867799578017,0
+region_block,3,NO_RATES,Business Services,0.44258355545452277,1
+region_block,3,NO_RATES,Chemicals,0.33919650605365015,0
+region_block,3,NO_RATES,Energy,1.4205617777086441,1
+region_block,3,NO_RATES,Engineering & Construction,0.28843653284618004,1
+region_block,3,NO_RATES,Financials,2.8063365127624103,2
+region_block,3,NO_RATES,Food & Drug Stores,0.1280069925464362,0
+region_block,3,NO_RATES,"Food, Beverages & Tobacco",0.6401220696796236,1
+region_block,3,NO_RATES,Health Care,1.2757569834557292,0
+region_block,3,NO_RATES,"Hotels, Restaurants & Leisure",0.27242105345308243,0
+region_block,3,NO_RATES,Household Products,0.19451898761691222,1
+region_block,3,NO_RATES,Industrials,0.5340179742769922,1
+region_block,3,NO_RATES,Materials,0.46503547752688534,1
+region_block,3,NO_RATES,Media,0.23382217621085064,0
+region_block,3,NO_RATES,Motor Vehicles & Parts,0.2596111703869923,0
+region_block,3,NO_RATES,Retailing,1.0868688898550258,2
+region_block,3,NO_RATES,Technology,1.0003887822696471,0
+region_block,3,NO_RATES,Telecommunications,0.17251009015615987,0
+region_block,3,NO_RATES,Transportation,0.4197951943687178,3
+region_block,3,NO_RATES,Wholesalers,0.49829467176007547,1

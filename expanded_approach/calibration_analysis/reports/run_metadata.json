@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-11-28T20:11:34.585531+00:00",
+  "elapsed_seconds": 249.88425187500252,
+  "outer_splits": 34,
+  "retained_outer_base_fits": 136,
+  "final_base_fits": 3,
+  "selected": "FULL_RAW",
+  "assessment_started_utc": "2026-11-28T20:11:34.221654+00:00",
+  "threads": 1,
+  "probability_rows": 345114
+}

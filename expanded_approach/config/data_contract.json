@@ -1,0 +1,12 @@
+{
+  "metros": 100,
+  "original": 50,
+  "added": 50,
+  "companies": 498,
+  "rows": 49800,
+  "positives": 462,
+  "overlap_mismatches": 0,
+  "original_predictors_and_labels_preserved": true,
+  "refreshed_control": false,
+  "broader_footprint": false
+}

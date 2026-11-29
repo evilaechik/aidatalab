@@ -1,6 +1,8 @@
 # Atlanta business attraction and retention: research plan
 
-Updated October 27, 2026. **Current phase: collection is complete for all 50 metros in the supplied list, including Atlanta and 49 potential comparison areas (450 data files). The consistency audit passed for the required files, schemas, reference windows and supporting metadata. Source availability and headquarters-verification limits remain documented below. Benchmarking specifications and analysis remain to be completed.**
+**Current project status, 28 November 2026:** benchmarking, geographic expansion, repeated validation/calibration, sector validation and bounded HQ/classification review are complete. Expanded R1 FULL_RAW remains the primary predictive benchmark. Incentive-feasibility literature/program research and a preliminary assessment of all 42 inputs are complete; final numerical weights, a weighted ranking, PCA and broader-footprint modeling have not been implemented. Read [RESEARCH_HANDOFF.md](RESEARCH_HANDOFF.md) for the full decisions, evidence, reasoning and outstanding work, and [README.md](README.md) for the current entry points.
+
+**Historical collection reference below:** the remaining sections preserve the October 27 collection plan and inventory. Their statements that analysis is pending, the original 50-metro scope, and references to the former top-level `data/` layout describe that earlier stage. They do not supersede the current handoff. Current preparation sources are under `study_1/source_data/` and the documented study/reference directories; see [the cleanup record](study_1/CLEANUP.md). The historical collection context and qualifications remain useful for interpreting the inherited data.
 
 ## Aim
 

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": 22,
+  "elapsed_seconds": 152.04364033299498,
+  "fitted_new_models": 0,
+  "source_and_benchmark_artifacts_unchanged": true,
+  "original_49_identical_permutations": true,
+  "caveat": "Fixed-model, post-selection diagnostic; no causal interpretation or independent confirmation."
+}

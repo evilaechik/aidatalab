@@ -1,0 +1,11 @@
+{
+  "selected": "EXPANDED_100",
+  "frozen_at_utc": "2026-11-28T19:17:33.398426+00:00",
+  "paired_mae_difference": -0.6849398600955049,
+  "ci_low": -1.317555088989478,
+  "ci_high": -0.16178192659167476,
+  "final_C": {
+    "EXPANDED_100": 0.01
+  },
+  "atlanta_assessed": false
+}

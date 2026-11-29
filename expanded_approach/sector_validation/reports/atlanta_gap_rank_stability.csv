@@ -1,0 +1,43 @@
+family,company_broad_industry,rank_min,rank_max,top1_fraction,top3_fraction
+FULL,Aerospace & Defense,4.0,7.0,0.0,0.0
+FULL,Apparel,10.0,12.0,0.0,0.0
+FULL,Business Services,15.0,17.0,0.0,0.0
+FULL,Chemicals,3.0,4.0,0.0,0.6666666666666666
+FULL,Energy,3.0,12.0,0.0,0.06666666666666667
+FULL,Engineering & Construction,18.0,18.0,0.0,0.0
+FULL,Financials,3.0,12.0,0.0,0.26666666666666666
+FULL,Food & Drug Stores,9.0,11.0,0.0,0.0
+FULL,"Food, Beverages & Tobacco",13.0,13.0,0.0,0.0
+FULL,Health Care,1.0,2.0,0.1,1.0
+FULL,"Hotels, Restaurants & Leisure",4.0,7.0,0.0,0.0
+FULL,Household Products,19.0,19.0,0.0,0.0
+FULL,Industrials,14.0,16.0,0.0,0.0
+FULL,Materials,16.0,17.0,0.0,0.0
+FULL,Media,6.0,9.0,0.0,0.0
+FULL,Motor Vehicles & Parts,5.0,9.0,0.0,0.0
+FULL,Retailing,20.0,20.0,0.0,0.0
+FULL,Technology,1.0,2.0,0.9,1.0
+FULL,Telecommunications,8.0,10.0,0.0,0.0
+FULL,Transportation,21.0,21.0,0.0,0.0
+FULL,Wholesalers,14.0,15.0,0.0,0.0
+NO_RATES,Aerospace & Defense,4.0,7.0,0.0,0.0
+NO_RATES,Apparel,10.0,12.0,0.0,0.0
+NO_RATES,Business Services,15.0,17.0,0.0,0.0
+NO_RATES,Chemicals,3.0,4.0,0.0,0.6333333333333333
+NO_RATES,Energy,3.0,12.0,0.0,0.06666666666666667
+NO_RATES,Engineering & Construction,18.0,18.0,0.0,0.0
+NO_RATES,Financials,3.0,12.0,0.0,0.3
+NO_RATES,Food & Drug Stores,9.0,11.0,0.0,0.0
+NO_RATES,"Food, Beverages & Tobacco",13.0,13.0,0.0,0.0
+NO_RATES,Health Care,1.0,2.0,0.1,1.0
+NO_RATES,"Hotels, Restaurants & Leisure",4.0,7.0,0.0,0.0
+NO_RATES,Household Products,19.0,19.0,0.0,0.0
+NO_RATES,Industrials,14.0,16.0,0.0,0.0
+NO_RATES,Materials,16.0,17.0,0.0,0.0
+NO_RATES,Media,6.0,9.0,0.0,0.0
+NO_RATES,Motor Vehicles & Parts,5.0,9.0,0.0,0.0
+NO_RATES,Retailing,20.0,20.0,0.0,0.0
+NO_RATES,Technology,1.0,2.0,0.9,1.0
+NO_RATES,Telecommunications,8.0,10.0,0.0,0.0
+NO_RATES,Transportation,21.0,21.0,0.0,0.0
+NO_RATES,Wholesalers,14.0,15.0,0.0,0.0
