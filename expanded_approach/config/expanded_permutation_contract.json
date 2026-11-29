@@ -1,0 +1,315 @@
+{
+  "frozen_utc": "2026-11-28T19:37:04.423843+00:00",
+  "purpose": "Diagnostic follow-up to selected expanded R1; no refitting, tuning, feature selection or incentive weights.",
+  "repeats": 30,
+  "groups": {
+    "log_msa_private_employment": [
+      "regional",
+      [
+        "log_msa_private_employment"
+      ]
+    ],
+    "log_msa_population": [
+      "regional",
+      [
+        "log_msa_population"
+      ]
+    ],
+    "log_msa_gdp": [
+      "regional",
+      [
+        "log_msa_gdp"
+      ]
+    ],
+    "msa_private_employment_growth_q4_2023_2024": [
+      "regional",
+      [
+        "msa_private_employment_growth_q4_2023_2024"
+      ]
+    ],
+    "msa_population_growth_2023_2024": [
+      "regional",
+      [
+        "msa_population_growth_2023_2024"
+      ]
+    ],
+    "bachelors_plus_share_2024": [
+      "regional",
+      [
+        "bachelors_plus_share_2024"
+      ]
+    ],
+    "log_median_household_income": [
+      "regional",
+      [
+        "log_median_household_income"
+      ]
+    ],
+    "log_median_gross_rent": [
+      "regional",
+      [
+        "log_median_gross_rent"
+      ]
+    ],
+    "transit_commute_share_2024": [
+      "regional",
+      [
+        "transit_commute_share_2024"
+      ]
+    ],
+    "regional_price_parity_2024": [
+      "regional",
+      [
+        "regional_price_parity_2024"
+      ]
+    ],
+    "log_msa_private_average_pay": [
+      "regional",
+      [
+        "log_msa_private_average_pay"
+      ]
+    ],
+    "private_establishments_per_1000_jobs": [
+      "regional",
+      [
+        "private_establishments_per_1000_jobs"
+      ]
+    ],
+    "cbp_manufacturing_share_2023": [
+      "regional",
+      [
+        "cbp_manufacturing_share_2023"
+      ]
+    ],
+    "cbp_retail_share_2023": [
+      "regional",
+      [
+        "cbp_retail_share_2023"
+      ]
+    ],
+    "cbp_transport_warehousing_share_2023": [
+      "regional",
+      [
+        "cbp_transport_warehousing_share_2023"
+      ]
+    ],
+    "cbp_information_share_2023": [
+      "regional",
+      [
+        "cbp_information_share_2023"
+      ]
+    ],
+    "cbp_finance_insurance_share_2023": [
+      "regional",
+      [
+        "cbp_finance_insurance_share_2023"
+      ]
+    ],
+    "cbp_professional_technical_share_2023": [
+      "regional",
+      [
+        "cbp_professional_technical_share_2023"
+      ]
+    ],
+    "cbp_health_social_share_2023": [
+      "regional",
+      [
+        "cbp_health_social_share_2023"
+      ]
+    ],
+    "soc_management_jobs_per_1000": [
+      "regional",
+      [
+        "soc_management_jobs_per_1000"
+      ]
+    ],
+    "soc_management_wage_us_relative": [
+      "regional",
+      [
+        "soc_management_wage_us_relative"
+      ]
+    ],
+    "soc_business_financial_jobs_per_1000": [
+      "regional",
+      [
+        "soc_business_financial_jobs_per_1000"
+      ]
+    ],
+    "soc_business_financial_wage_us_relative": [
+      "regional",
+      [
+        "soc_business_financial_wage_us_relative"
+      ]
+    ],
+    "soc_computer_math_jobs_per_1000": [
+      "regional",
+      [
+        "soc_computer_math_jobs_per_1000"
+      ]
+    ],
+    "soc_computer_math_wage_us_relative": [
+      "regional",
+      [
+        "soc_computer_math_wage_us_relative"
+      ]
+    ],
+    "soc_architecture_engineering_jobs_per_1000": [
+      "regional",
+      [
+        "soc_architecture_engineering_jobs_per_1000"
+      ]
+    ],
+    "soc_architecture_engineering_wage_us_relative": [
+      "regional",
+      [
+        "soc_architecture_engineering_wage_us_relative"
+      ]
+    ],
+    "soc_legal_jobs_per_1000": [
+      "regional",
+      [
+        "soc_legal_jobs_per_1000"
+      ]
+    ],
+    "soc_legal_wage_us_relative": [
+      "regional",
+      [
+        "soc_legal_wage_us_relative"
+      ]
+    ],
+    "soc_office_admin_jobs_per_1000": [
+      "regional",
+      [
+        "soc_office_admin_jobs_per_1000"
+      ]
+    ],
+    "soc_office_admin_wage_us_relative": [
+      "regional",
+      [
+        "soc_office_admin_wage_us_relative"
+      ]
+    ],
+    "cbp_management_employment_share_2023": [
+      "regional",
+      [
+        "cbp_management_employment_share_2023"
+      ]
+    ],
+    "bds_establishment_entry_rate_2023": [
+      "regional",
+      [
+        "bds_establishment_entry_rate_2023"
+      ]
+    ],
+    "bds_establishment_exit_rate_2023": [
+      "regional",
+      [
+        "bds_establishment_exit_rate_2023"
+      ]
+    ],
+    "log_company_revenue": [
+      "company",
+      [
+        "log_company_revenue"
+      ]
+    ],
+    "log_company_workforce": [
+      "company",
+      [
+        "log_company_workforce"
+      ]
+    ],
+    "company_broad_industry": [
+      "company",
+      [
+        "company_broad_industry"
+      ]
+    ],
+    "ownership_listing_type_2025": [
+      "company",
+      [
+        "ownership_listing_type_2025"
+      ]
+    ],
+    "GROUP_regional_scale": [
+      "regional",
+      [
+        "log_msa_private_employment",
+        "log_msa_population",
+        "log_msa_gdp"
+      ]
+    ],
+    "GROUP_occupations": [
+      "regional",
+      [
+        "soc_management_jobs_per_1000",
+        "soc_management_wage_us_relative",
+        "soc_business_financial_jobs_per_1000",
+        "soc_business_financial_wage_us_relative",
+        "soc_computer_math_jobs_per_1000",
+        "soc_computer_math_wage_us_relative",
+        "soc_architecture_engineering_jobs_per_1000",
+        "soc_architecture_engineering_wage_us_relative",
+        "soc_legal_jobs_per_1000",
+        "soc_legal_wage_us_relative",
+        "soc_office_admin_jobs_per_1000",
+        "soc_office_admin_wage_us_relative"
+      ]
+    ],
+    "GROUP_industry_structure": [
+      "regional",
+      [
+        "cbp_manufacturing_share_2023",
+        "cbp_retail_share_2023",
+        "cbp_transport_warehousing_share_2023",
+        "cbp_information_share_2023",
+        "cbp_finance_insurance_share_2023",
+        "cbp_professional_technical_share_2023",
+        "cbp_health_social_share_2023",
+        "cbp_management_employment_share_2023"
+      ]
+    ],
+    "GROUP_business_dynamics": [
+      "regional",
+      [
+        "bds_establishment_entry_rate_2023",
+        "bds_establishment_exit_rate_2023"
+      ]
+    ],
+    "GROUP_company_scale": [
+      "company",
+      [
+        "log_company_revenue",
+        "log_company_workforce"
+      ]
+    ]
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "populations": {
+    "original_49_matched": 20261128,
+    "all_99": 20261129
+  },
+  "input_hashes": {
+    "expanded_approach/tables/expanded_company_metro.csv": "ea614fb28f30cf9b0a87084c043f61bef43699b13e4d2096839058aa4d1d9fc4",
+    "expanded_approach/reports/oof_company_probabilities.csv": "0f191caee659655524363f112a921cbe27cb7588c1372f47cb21eb0c312aebd2",
+    "expanded_approach/reports/permutation_metro_changes.csv": "3935e187ffd06d893185e04840df4fb71bda7ba8f92612415ccfa15f83dd050c",
+    "expanded_approach/reports/permutation_importance.csv": "f8d6f308b2d23d44811857fef926c41505ba14dac7c9ff2c4f95a33c95819426",
+    "expanded_approach/config/selection_frozen.json": "5410ba9bc3b0f569389c374c7ae770f136008375a700bf18c7f432756bfbdea4",
+    "study_1/feature_refinement/tables/training_company_hq_development_2025.csv": "097ca94d84549913aa1c43636e7c96b1a1b30b1c81bb3a428d7059da8aae8591",
+    "expanded_approach/models/EXPANDED_100/final.joblib": "198b864eb96bf4a36dd14ebca704c74663cc41c56b892f39e4641cd56db7ccf2",
+    "expanded_approach/models/EXPANDED_100/outer_0.joblib": "c220c4044fd2f60cadd9be7d59d670d6b6eb917a255efc7121fbb82c223806b3",
+    "expanded_approach/models/EXPANDED_100/outer_1.joblib": "997f33549e6a1655e741109e8419e7d2430883ad2af0f6338ae98d3795cc6c2f",
+    "expanded_approach/models/EXPANDED_100/outer_2.joblib": "016a97becf5f4d02f4b5b7a06388ed9aad9acaba1f683f1a5e6c001d0355ebf0",
+    "expanded_approach/models/EXPANDED_100/outer_3.joblib": "e4c5fba411857cfd6140321f67719a8ad8f090948fae5a3e3d21509dc1b92f32",
+    "expanded_approach/models/EXPANDED_100/outer_4.joblib": "b46f183c0d3e9ef7247819bb7e03fa40dadac1fb7e96fba6edb88d79aa38a559"
+  },
+  "comparisons": "Original-49 importance differences use identical permutations and whole-metro paired bootstrap; all-99 is a distinct diagnostic population."
+}

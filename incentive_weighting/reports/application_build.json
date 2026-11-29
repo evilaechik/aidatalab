@@ -1,0 +1,18 @@
+{
+  "pathways": 23,
+  "local_pathways": 19,
+  "external_references": 4,
+  "evidence_records": 16,
+  "empirical_numerical_weights": 0,
+  "numerical_planning_scenarios": 1,
+  "recommendation_counts": {
+    "Conditional direction": 13,
+    "Insufficient evidence": 4,
+    "External reference": 4,
+    "Ineligible/currently unavailable": 2
+  },
+  "scenario_grid_rows": 243,
+  "independent_reviewers": 1,
+  "protocol_sha256": "3212856b877ba0bd63903e2ef3ce01dcb7759b641b3239274e42b47a4e7b0edb",
+  "built_utc": "2026-11-28T22:21:55.011324+00:00"
+}

@@ -1,0 +1,84 @@
+{
+  "created_utc": "2026-11-28T20:07:24.795426+00:00",
+  "protocol_sha256": "4c09ed2680ff49728859814cd1904ddea24d7079eb687c358e7fcc7cc690992f",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "partitions": [
+    {
+      "name": "provided",
+      "kind": "repeat",
+      "seed": null,
+      "folds": 5
+    },
+    {
+      "name": "random_1",
+      "kind": "repeat",
+      "seed": 20261129,
+      "folds": 5
+    },
+    {
+      "name": "random_2",
+      "kind": "repeat",
+      "seed": 20261130,
+      "folds": 5
+    },
+    {
+      "name": "random_3",
+      "kind": "repeat",
+      "seed": 20261131,
+      "folds": 5
+    },
+    {
+      "name": "random_4",
+      "kind": "repeat",
+      "seed": 20261132,
+      "folds": 5
+    },
+    {
+      "name": "random_5",
+      "kind": "repeat",
+      "seed": 20261133,
+      "folds": 5
+    },
+    {
+      "name": "region_block",
+      "kind": "geographic_stress",
+      "seed": null,
+      "folds": 4
+    }
+  ],
+  "removals": {
+    "FULL": [],
+    "NO_RATES": [
+      "bds_establishment_entry_rate_2023",
+      "bds_establishment_exit_rate_2023"
+    ],
+    "NO_MANAGEMENT": [
+      "cbp_management_employment_share_2023"
+    ]
+  },
+  "calibration_modes": [
+    "RAW",
+    "SIGMOID",
+    "SIZE"
+  ],
+  "seeds": [
+    20261129,
+    20261130,
+    20261131,
+    20261132,
+    20261133
+  ],
+  "data_sha256": "ea614fb28f30cf9b0a87084c043f61bef43699b13e4d2096839058aa4d1d9fc4",
+  "code_hashes": {
+    "run.py": "6c02f654bde3399213ceeac2e84f6df82ced9d099bdb12fe31e044823c6a6970",
+    "helpers.py": "bead8f2f48a5ebb667896fda39150a83f9748711d285a655262da7598b4f1c9d"
+  }
+}

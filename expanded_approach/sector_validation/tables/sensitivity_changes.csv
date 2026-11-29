@@ -1,0 +1,7 @@
+scenario,company_id,field,before,after
+EXCLUDE_BLOCK,f2025_179,candidate_roster,included,excluded all metros
+QVC_LATER_2025,f2025_416,publisher_hq_cbsa,19740,37980
+GUIDEWELL_HEALTH_SECTOR,f2025_136,company_broad_industry,Financials,Health Care
+JOINT,f2025_179,candidate_roster,included,excluded all metros
+JOINT,f2025_416,publisher_hq_cbsa,19740,37980
+JOINT,f2025_136,company_broad_industry,Financials,Health Care

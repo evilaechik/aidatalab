@@ -1,0 +1,12 @@
+{
+  "selected": "FULL_RAW",
+  "frozen_at_utc": "2026-11-28T20:11:22.763517+00:00",
+  "Atlanta_predictions_examined": false,
+  "conditional_development_recommendation": true,
+  "final_C": {
+    "FULL": 0.01,
+    "NO_RATES": 0.01,
+    "NO_MANAGEMENT": 0.01
+  },
+  "settings_frozen_utc": "2026-11-28T20:11:34.221471+00:00"
+}

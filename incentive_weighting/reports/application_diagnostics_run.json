@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "signal_count": 48,
+  "outer_models_replayed": 34,
+  "permutations": 48960,
+  "elapsed_seconds": 715.2708815829974,
+  "protocol_sha256": "3212856b877ba0bd63903e2ef3ce01dcb7759b641b3239274e42b47a4e7b0edb",
+  "fitted_models": 0,
+  "interval": "Descriptive fixed-prediction bootstrap of shuffle/partition-averaged metro losses; spatial/source/selection uncertainty omitted."
+}

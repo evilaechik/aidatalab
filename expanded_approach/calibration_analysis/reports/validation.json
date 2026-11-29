@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checks": 1470,
+  "upstream_preserved": true,
+  "calibration_OOF_fixture": true,
+  "final_calibrators_reproduced": true,
+  "outer_predictions_reproduced": true
+}
