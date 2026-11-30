@@ -6,6 +6,8 @@ This folder holds the current review-ready outputs and will house future tables 
 | --- | --- | --- | --- |
 | 1 | [Evidence-informed incentive direction recommendations](deliverable_1_incentive_direction_recommendations.html) | Searchable/filterable HTML table with expandable details and source links | Assessment completed 28 November 2026; copied here 29 November 2026 |
 | 1 | [Complete recommendation data](deliverable_1_incentive_direction_recommendations.csv) | CSV containing all detailed fields | Same assessment; byte-for-byte copy of the original CSV |
+| 2 | [Poster conclusions](../POSTER_CONCLUSIONS.md) | Poster-ready interpretation and claim guardrails | Prepared 30 November 2026 from the current benchmark and incentive-screen outputs |
+| 2 | `figures/` | Seven static Matplotlib PNG/SVG figures: validation, Atlanta benchmark, sector context, incentive status, U.S. prediction map, residual violin plot, and policy-evidence matrix | Rebuild with `python3 findings/scripts/make_poster_figures.py` |
 
 Deliverable 1 contains 23 program-to-factor pathways: 13 conditional directions, four with insufficient evidence, two ineligible/unavailable cases and four external references. No pathway earns Supported direction under the frozen rules. One numerical net-effect planning scenario is labeled as assumption-based; empirical local feasibility weights and cross-program ranking stability remain unresolved. U/blank values retain unknown or not-applicable status as defined in the source dictionary.
 
