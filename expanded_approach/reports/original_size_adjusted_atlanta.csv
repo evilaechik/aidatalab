@@ -1,0 +1,3 @@
+cbsa,metro_name,observed,expected,model,fold,track,method,residual,band90_lower,band90_upper,feature_set,private_jobs_2024,observed_per_100k_jobs,expected_per_100k_jobs,residual_per_100k_jobs,size_band
+12060,"Atlanta–Sandy Springs–Roswell, GA",15,14.3833290026808,A_employment,atlanta,A,employment,0.6166709973192006,4.760833261357712,24.00582474400389,R1,2530648.999881673,0.5927333265380289,0.5683652297633267,0.024368096774702242,over_1_5m
+12060,"Atlanta–Sandy Springs–Roswell, GA",15,9.17332965437582,B_logistic,atlanta,B,logistic,5.82667034562418,1.3243553296078403,17.0223039791438,R1,2530648.999881673,0.5927333265380289,0.36248921343120843,0.23024411310682044,over_1_5m

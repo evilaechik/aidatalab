@@ -1,0 +1,68 @@
+industry,candidate_firms,observed,expected,sectors
+"Advertising, marketing",2,0,0.03867339555709437,Business Services
+Aerospace & Defense,11,0,0.2386998967260172,Aerospace & Defense
+Airlines,6,1,0.11475014572759201,Transportation
+Apparel,4,0,0.07571649316597553,Apparel
+"Automotive Retailing, Services",11,1,0.21606964031009415,Retailing
+Beverages,5,1,0.09573297719890916,"Food, Beverages & Tobacco"
+"Building Materials, Glass",3,0,0.06265801489622057,Materials
+Chemicals,12,0,0.2543557004736476,Chemicals
+Commercial Banks,20,0,0.47321246681476853,Financials
+Computer Software,7,0,0.22529594168880945,Technology
+"Computers, Office Equipment",6,0,0.19416805944914564,Technology
+Construction and Farm Machinery,4,1,0.08314044971605003,Industrials
+Diversified Financials,15,0,0.3530054888120825,Financials
+Diversified Outsourcing Services,6,0,0.11614912133312327,Business Services
+"Electronics, Electrical Equip.",4,0,0.08236834296224552,Industrials
+Energy,6,0,0.12069646336757095,Energy
+Engineering & Construction,6,0,0.11492947760709434,Engineering & Construction
+Entertainment,9,0,0.17340412367424274,Media
+Financial Data Services,8,1,0.15526635401339972,Business Services
+Food & Drug Stores,5,0,0.09667729243206302,Food & Drug Stores
+Food Consumer Products,12,0,0.23030413086300264,"Food, Beverages & Tobacco"
+Food Production,7,0,0.13475689431602,"Food, Beverages & Tobacco"
+Food Services,6,0,0.11566424679628622,"Hotels, Restaurants & Leisure"
+General Merchandisers,7,0,0.13970214822181568,Retailing
+Health Care: Insurance and Managed Care,7,0,0.15839902926968205,Financials;Health Care
+Health Care: Medical Facilities,5,0,0.11052337624763896,Health Care
+Health Care: Pharmacy and Other Services,6,0,0.13339678364943594,Health Care
+"Home Equipment, Furnishings",3,1,0.05594036624730265,Household Products
+Homebuilders,6,1,0.11458110292632084,Engineering & Construction
+"Hotels, Casinos, Resorts",5,0,0.09628529668172311,"Hotels, Restaurants & Leisure"
+Household and Personal Products,5,0,0.09435401944576845,Household Products
+Industrial Machinery,11,0,0.22764564206690802,Industrials
+Information Technology Services,12,0,0.38316956976095207,Technology
+"Insurance: Life, Health (Mutual)",8,0,0.18047376324203057,Financials
+"Insurance: Life, Health (stock)",10,0,0.23500950297178824,Financials
+Insurance: Property and Casualty (Mutual),5,0,0.1130779828344311,Financials
+Insurance: Property and Casualty (Stock),18,1,0.4243816838939603,Financials
+Internet Services and Retailing,13,0,0.35652228081498427,Retailing;Technology
+"Mail, Package, and Freight Delivery",2,1,0.03881755006766496,Transportation
+Medical Products and Equipment,10,0,0.2202174423972883,Health Care
+Metals,7,0,0.1467272294224657,Materials
+"Mining, Crude-Oil Production",10,0,0.2001641120284519,Energy
+Motor Vehicles & Parts,9,0,0.19187265685080296,Motor Vehicles & Parts
+Network and Other Communications Equipment,4,0,0.12792481805856637,Technology
+"Oil and Gas Equipment, Services",3,0,0.060217151044903716,Energy
+"Packaging, Containers",7,1,0.14625851897342118,Materials
+Petroleum Refining,9,0,0.18281083489614258,Energy
+Pharmaceuticals,13,0,0.28794725272434757,Health Care
+Pipelines,8,0,0.1608014375183756,Energy
+"Publishing, Printing",1,0,0.01910794619823482,Media
+Railroads,3,1,0.05694320525305439,Transportation
+Real estate,6,0,0.14013685614835747,Financials
+"Scientific,Photographic and  Control Equipment",1,0,0.03235875759473724,Technology
+Securities,10,1,0.2342429519142155,Financials
+Semiconductors and Other Electronic Components,14,0,0.4492039778207846,Technology
+Specialty Retailers: Apparel,5,0,0.09839110788947965,Retailing
+Specialty Retailers: Other,16,1,0.3153406886325262,Retailing
+Telecommunications,7,0,0.13377032420798554,Telecommunications
+Tobacco,2,0,0.038579573289166905,"Food, Beverages & Tobacco"
+Transportation and Logistics,5,0,0.09462075515481132,Transportation
+"Trucking, Truck Leasing",1,0,0.018927663096098713,Transportation
+Utilities: Gas and Electric,21,1,0.4198822920822587,Energy
+Waste Management,2,0,0.03882028958028826,Business Services
+Wholesalers: Diversified,12,1,0.23113034123096635,Wholesalers
+Wholesalers: Electronics and Office Equipment,4,0,0.07791505406013985,Wholesalers
+Wholesalers: Food and Grocery,5,0,0.09737229837864303,Wholesalers
+Wholesalers: Health Care,5,0,0.11199676407511665,Health Care

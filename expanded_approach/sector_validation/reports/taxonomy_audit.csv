@@ -1,0 +1,501 @@
+company_id,company,fortune_slug,company_broad_industry,industry,ranking_name,ranking_sector,ranking_industry,sector_agrees,industry_agrees
+f2025_001,Walmart,walmart,Retailing,General Merchandisers,Walmart,Retailing,General Merchandisers,True,True
+f2025_002,Amazon,amazon-com,Retailing,Internet Services and Retailing,Amazon,Retailing,Internet Services and Retailing,True,True
+f2025_003,UnitedHealth Group,unitedhealth-group,Health Care,Health Care: Insurance and Managed Care,UnitedHealth Group,Health Care,Health Care: Insurance and Managed Care,True,True
+f2025_004,Apple,apple,Technology,"Computers, Office Equipment",Apple,Technology,"Computers, Office Equipment",True,True
+f2025_005,CVS Health,cvs-health,Health Care,Health Care: Pharmacy and Other Services,CVS Health,Health Care,Health Care: Pharmacy and Other Services,True,True
+f2025_006,Berkshire Hathaway,berkshire-hathaway,Financials,Insurance: Property and Casualty (Stock),Berkshire Hathaway,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_007,Alphabet,alphabet,Technology,Internet Services and Retailing,Alphabet,Technology,Internet Services and Retailing,True,True
+f2025_008,Exxon Mobil Holdings,exxon-mobil,Energy,Petroleum Refining,Exxon Mobil Holdings,Energy,Petroleum Refining,True,True
+f2025_009,McKesson,mckesson,Health Care,Wholesalers: Health Care,McKesson,Health Care,Wholesalers: Health Care,True,True
+f2025_010,Cencora,amerisourcebergen,Health Care,Wholesalers: Health Care,Cencora,Health Care,Wholesalers: Health Care,True,True
+f2025_011,JPMorgan Chase,jpmorgan-chase,Financials,Commercial Banks,JPMorgan Chase,Financials,Commercial Banks,True,True
+f2025_012,Costco Wholesale,costco,Retailing,General Merchandisers,Costco Wholesale,Retailing,General Merchandisers,True,True
+f2025_013,Cigna Group,cigna,Health Care,Health Care: Pharmacy and Other Services,Cigna Group,Health Care,Health Care: Pharmacy and Other Services,True,True
+f2025_014,Microsoft,microsoft,Technology,Computer Software,Microsoft,Technology,Computer Software,True,True
+f2025_015,Cardinal Health,cardinal-health,Health Care,Wholesalers: Health Care,Cardinal Health,Health Care,Wholesalers: Health Care,True,True
+f2025_016,Chevron,chevron,Energy,Petroleum Refining,Chevron,Energy,Petroleum Refining,True,True
+f2025_017,Bank of America,bank-of-america-corp,Financials,Commercial Banks,Bank of America,Financials,Commercial Banks,True,True
+f2025_018,General Motors,general-motors,Motor Vehicles & Parts,Motor Vehicles & Parts,General Motors,Motor Vehicles & Parts,Motor Vehicles & Parts,True,True
+f2025_019,Ford Motor,ford-motor,Motor Vehicles & Parts,Motor Vehicles & Parts,Ford Motor,Motor Vehicles & Parts,Motor Vehicles & Parts,True,True
+f2025_020,Elevance Health,elevance-health,Health Care,Health Care: Insurance and Managed Care,Elevance Health,Health Care,Health Care: Insurance and Managed Care,True,True
+f2025_021,Citigroup,citigroup,Financials,Commercial Banks,Citigroup,Financials,Commercial Banks,True,True
+f2025_022,Meta Platforms,facebook,Technology,Internet Services and Retailing,Meta Platforms,Technology,Internet Services and Retailing,True,True
+f2025_023,Centene,centene,Health Care,Health Care: Insurance and Managed Care,Centene,Health Care,Health Care: Insurance and Managed Care,True,True
+f2025_024,Home Depot,home-depot,Retailing,Specialty Retailers: Other,Home Depot,Retailing,Specialty Retailers: Other,True,True
+f2025_025,Fannie Mae,fannie-mae,Financials,Diversified Financials,Fannie Mae,Financials,Diversified Financials,True,True
+f2025_026,Walgreens Boots Alliance,walgreens-boots-alliance,Food & Drug Stores,Food & Drug Stores,Walgreens Boots Alliance,Food & Drug Stores,Food & Drug Stores,True,True
+f2025_027,Kroger,kroger,Food & Drug Stores,Food & Drug Stores,Kroger,Food & Drug Stores,Food & Drug Stores,True,True
+f2025_028,Phillips 66,phillips,Energy,Petroleum Refining,Phillips 66,Energy,Petroleum Refining,True,True
+f2025_029,Marathon Petroleum,marathon-petroleum,Energy,Petroleum Refining,Marathon Petroleum,Energy,Petroleum Refining,True,True
+f2025_030,Verizon Communications,verizon,Telecommunications,Telecommunications,Verizon Communications,Telecommunications,Telecommunications,True,True
+f2025_031,Nvidia,nvidia,Technology,Semiconductors and Other Electronic Components,Nvidia,Technology,Semiconductors and Other Electronic Components,True,True
+f2025_032,Goldman Sachs Group,goldman-sachs-group,Financials,Commercial Banks,Goldman Sachs Group,Financials,Commercial Banks,True,True
+f2025_033,Wells Fargo,wells-fargo,Financials,Commercial Banks,Wells Fargo,Financials,Commercial Banks,True,True
+f2025_034,Valero Energy,valero-energy,Energy,Petroleum Refining,Valero Energy,Energy,Petroleum Refining,True,True
+f2025_035,Comcast,comcast,Telecommunications,Telecommunications,Comcast,Telecommunications,Telecommunications,True,True
+f2025_036,State Farm Insurance,state-farm-insurance-cos,Financials,Insurance: Property and Casualty (Mutual),State Farm Insurance,Financials,Insurance: Property and Casualty (Mutual),True,True
+f2025_037,AT&T,att,Telecommunications,Telecommunications,AT&T,Telecommunications,Telecommunications,True,True
+f2025_038,Freddie Mac,freddie-mac,Financials,Diversified Financials,Freddie Mac,Financials,Diversified Financials,True,True
+f2025_039,Humana,humana,Health Care,Health Care: Insurance and Managed Care,Humana,Health Care,Health Care: Insurance and Managed Care,True,True
+f2025_040,Morgan Stanley,morgan-stanley,Financials,Commercial Banks,Morgan Stanley,Financials,Commercial Banks,True,True
+f2025_041,Target,target,Retailing,General Merchandisers,Target,Retailing,General Merchandisers,True,True
+f2025_042,StoneX Group,stonex-group,Financials,Diversified Financials,StoneX Group,Financials,Diversified Financials,True,True
+f2025_043,Tesla,tesla,Motor Vehicles & Parts,Motor Vehicles & Parts,Tesla,Motor Vehicles & Parts,Motor Vehicles & Parts,True,True
+f2025_044,Dell Technologies,dell-technologies,Technology,"Computers, Office Equipment",Dell Technologies,Technology,"Computers, Office Equipment",True,True
+f2025_045,PepsiCo,pepsico,"Food, Beverages & Tobacco",Food Consumer Products,PepsiCo,"Food, Beverages & Tobacco",Food Consumer Products,True,True
+f2025_046,Walt Disney,disney,Media,Entertainment,Walt Disney,Media,Entertainment,True,True
+f2025_047,UPS,ups,Transportation,"Mail, Package, and Freight Delivery",UPS,Transportation,"Mail, Package, and Freight Delivery",True,True
+f2025_048,Johnson & Johnson,johnson-johnson,Health Care,Pharmaceuticals,Johnson & Johnson,Health Care,Pharmaceuticals,True,True
+f2025_049,FedEx,fedex,Transportation,"Mail, Package, and Freight Delivery",FedEx,Transportation,"Mail, Package, and Freight Delivery",True,True
+f2025_050,Archer Daniels Midland,archer-daniels-midland,"Food, Beverages & Tobacco",Food Production,Archer Daniels Midland,"Food, Beverages & Tobacco",Food Production,True,True
+f2025_051,Procter & Gamble,procter-gamble,Household Products,Household and Personal Products,Procter & Gamble,Household Products,Household and Personal Products,True,True
+f2025_052,Lowe's,lowes,Retailing,Specialty Retailers: Other,Lowe's,Retailing,Specialty Retailers: Other,True,True
+f2025_053,Energy Transfer,energy-transfer-equity,Energy,Pipelines,Energy Transfer,Energy,Pipelines,True,True
+f2025_054,RTX,raytheon-technologies,Aerospace & Defense,Aerospace & Defense,RTX,Aerospace & Defense,Aerospace & Defense,True,True
+f2025_055,Albertsons,albertsons-cos,Food & Drug Stores,Food & Drug Stores,Albertsons,Food & Drug Stores,Food & Drug Stores,True,True
+f2025_056,Sysco,sysco,Wholesalers,Wholesalers: Food and Grocery,Sysco,Wholesalers,Wholesalers: Food and Grocery,True,True
+f2025_057,Progressive,progressive,Financials,Insurance: Property and Casualty (Stock),Progressive,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_058,American Express,american-express,Financials,Diversified Financials,American Express,Financials,Diversified Financials,True,True
+f2025_059,Lockheed Martin,lockheed-martin,Aerospace & Defense,Aerospace & Defense,Lockheed Martin,Aerospace & Defense,Aerospace & Defense,True,True
+f2025_060,MetLife,metlife,Financials,"Insurance: Life, Health (stock)",MetLife,Financials,"Insurance: Life, Health (stock)",True,True
+f2025_061,HCA Healthcare,hca-holdings,Health Care,Health Care: Medical Facilities,HCA Healthcare,Health Care,Health Care: Medical Facilities,True,True
+f2025_062,Prudential Financial,prudential-financial,Financials,"Insurance: Life, Health (stock)",Prudential Financial,Financials,"Insurance: Life, Health (stock)",True,True
+f2025_063,Boeing,boeing,Aerospace & Defense,Aerospace & Defense,Boeing,Aerospace & Defense,Aerospace & Defense,True,True
+f2025_064,Caterpillar,caterpillar,Industrials,Construction and Farm Machinery,Caterpillar,Industrials,Construction and Farm Machinery,True,True
+f2025_065,Merck,merck,Health Care,Pharmaceuticals,Merck,Health Care,Pharmaceuticals,True,True
+f2025_066,Allstate,allstate,Financials,Insurance: Property and Casualty (Stock),Allstate,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_067,Pfizer,pfizer,Health Care,Pharmaceuticals,Pfizer,Health Care,Pharmaceuticals,True,True
+f2025_068,International Business Machines,ibm,Technology,Information Technology Services,International Business Machines,Technology,Information Technology Services,True,True
+f2025_069,New York Life Insurance,new-york-life-insurance,Financials,"Insurance: Life, Health (Mutual)",New York Life Insurance,Financials,"Insurance: Life, Health (Mutual)",True,True
+f2025_070,Delta Air Lines,delta-air-lines,Transportation,Airlines,Delta Air Lines,Transportation,Airlines,True,True
+f2025_071,Publix Super Markets,publix-super-markets,Food & Drug Stores,Food & Drug Stores,Publix Super Markets,Food & Drug Stores,Food & Drug Stores,True,True
+f2025_072,Nationwide,nationwide,Financials,Insurance: Property and Casualty (Mutual),Nationwide,Financials,Insurance: Property and Casualty (Mutual),True,True
+f2025_073,TD Synnex,synnex,Wholesalers,Wholesalers: Electronics and Office Equipment,TD Synnex,Wholesalers,Wholesalers: Electronics and Office Equipment,True,True
+f2025_074,United Airlines Holdings,united-continental-holdings,Transportation,Airlines,United Airlines Holdings,Transportation,Airlines,True,True
+f2025_075,ConocoPhillips,conocophillips,Energy,"Mining, Crude-Oil Production",ConocoPhillips,Energy,"Mining, Crude-Oil Production",True,True
+f2025_076,TJX,tjx,Retailing,Specialty Retailers: Apparel,TJX,Retailing,Specialty Retailers: Apparel,True,True
+f2025_077,AbbVie,abbvie,Health Care,Pharmaceuticals,AbbVie,Health Care,Pharmaceuticals,True,True
+f2025_078,Enterprise Products Partners,enterprise-products-partners,Energy,Pipelines,Enterprise Products Partners,Energy,Pipelines,True,True
+f2025_079,Charter Communications,charter-communications,Telecommunications,Telecommunications,Charter Communications,Telecommunications,Telecommunications,True,True
+f2025_080,Performance Food Group,performance-food-group,Wholesalers,Wholesalers: Food and Grocery,Performance Food Group,Wholesalers,Wholesalers: Food and Grocery,True,True
+f2025_081,American Airlines Group,american-airlines-group,Transportation,Airlines,American Airlines Group,Transportation,Airlines,True,True
+f2025_082,Capital One Financial,capital-one-financial,Financials,Commercial Banks,Capital One Financial,Financials,Commercial Banks,True,True
+f2025_083,Cisco Systems,cisco-systems-inc,Technology,Network and Other Communications Equipment,Cisco Systems,Technology,Network and Other Communications Equipment,True,True
+f2025_084,HP,hp,Technology,"Computers, Office Equipment",HP,Technology,"Computers, Office Equipment",True,True
+f2025_085,Tyson Foods,tyson-foods,"Food, Beverages & Tobacco",Food Production,Tyson Foods,"Food, Beverages & Tobacco",Food Production,True,True
+f2025_086,Intel,intel,Technology,Semiconductors and Other Electronic Components,Intel,Technology,Semiconductors and Other Electronic Components,True,True
+f2025_087,Oracle,oracle,Technology,Computer Software,Oracle,Technology,Computer Software,True,True
+f2025_088,Broadcom,broadcom,Technology,Semiconductors and Other Electronic Components,Broadcom,Technology,Semiconductors and Other Electronic Components,True,True
+f2025_089,Deere,deere,Industrials,Construction and Farm Machinery,Deere,Industrials,Construction and Farm Machinery,True,True
+f2025_090,Nike,nike,Apparel,Apparel,Nike,Apparel,Apparel,True,True
+f2025_091,Liberty Mutual Insurance Group,liberty-mutual-insurance-group,Financials,Insurance: Property and Casualty (Stock),Liberty Mutual Insurance Group,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_092,Plains GP Holdings,plains-gp-holdings,Energy,Pipelines,Plains GP Holdings,Energy,Pipelines,True,True
+f2025_093,United Services Automobile Assn.,usaa,Financials,Insurance: Property and Casualty (Stock),United Services Automobile Assn.,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_094,Bristol-Myers Squibb,bristol-myers-squibb,Health Care,Pharmaceuticals,Bristol-Myers Squibb,Health Care,Pharmaceuticals,True,True
+f2025_095,Ingram Micro Holding,ingram-micro,Wholesalers,Wholesalers: Electronics and Office Equipment,Ingram Micro Holding,Wholesalers,Wholesalers: Electronics and Office Equipment,True,True
+f2025_096,General Dynamics,general-dynamics,Aerospace & Defense,Aerospace & Defense,General Dynamics,Aerospace & Defense,Aerospace & Defense,True,True
+f2025_097,Coca-Cola,coca-cola,"Food, Beverages & Tobacco",Beverages,Coca-Cola,"Food, Beverages & Tobacco",Beverages,True,True
+f2025_098,TIAA,tiaa,Financials,"Insurance: Life, Health (Mutual)",TIAA,Financials,"Insurance: Life, Health (Mutual)",True,True
+f2025_099,Travelers,travelers-cos,Financials,Insurance: Property and Casualty (Stock),Travelers,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_100,Eli Lilly,eli-lilly,Health Care,Pharmaceuticals,Eli Lilly,Health Care,Pharmaceuticals,True,True
+f2025_101,Uber Technologies,uber-technologies,Technology,Internet Services and Retailing,Uber Technologies,Technology,Internet Services and Retailing,True,True
+f2025_102,Massachusetts Mutual Life Insurance,massachusetts-mutual-life-insurance,Financials,"Insurance: Life, Health (Mutual)",Massachusetts Mutual Life Insurance,Financials,"Insurance: Life, Health (Mutual)",True,True
+f2025_103,Dow,dow,Chemicals,Chemicals,Dow,Chemicals,Chemicals,True,True
+f2025_104,Thermo Fisher Scientific,thermo-fisher-scientific,Technology,"Scientific,Photographic and  Control Equipment",Thermo Fisher Scientific,Technology,"Scientific,Photographic and  Control Equipment",True,True
+f2025_105,U.S. Bancorp,u-s-bancorp,Financials,Commercial Banks,U.S. Bancorp,Financials,Commercial Banks,True,True
+f2025_106,World Kinect,world-fuel-services,Energy,Energy,World Kinect,Energy,Energy,True,True
+f2025_107,Abbott Laboratories,abbott-laboratories,Health Care,Medical Products and Equipment,Abbott Laboratories,Health Care,Medical Products and Equipment,True,True
+f2025_108,Best Buy,best-buy,Retailing,Specialty Retailers: Other,Best Buy,Retailing,Specialty Retailers: Other,True,True
+f2025_109,Northwestern Mutual,northwestern-mutual,Financials,"Insurance: Life, Health (Mutual)",Northwestern Mutual,Financials,"Insurance: Life, Health (Mutual)",True,True
+f2025_110,Northrop Grumman,northrop-grumman,Aerospace & Defense,Aerospace & Defense,Northrop Grumman,Aerospace & Defense,Aerospace & Defense,True,True
+f2025_111,Molina Healthcare,molina-healthcare,Health Care,Health Care: Insurance and Managed Care,Molina Healthcare,Health Care,Health Care: Insurance and Managed Care,True,True
+f2025_112,Dollar General,dollar-general,Retailing,Specialty Retailers: Other,Dollar General,Retailing,Specialty Retailers: Other,True,True
+f2025_113,Bank of New York (BNY),bank-of-new-york-mellon-corp,Financials,Commercial Banks,Bank of New York (BNY),Financials,Commercial Banks,True,True
+f2025_114,Warner Bros. Discovery,discovery,Media,Entertainment,Warner Bros. Discovery,Media,Entertainment,True,True
+f2025_115,CHS,chs,"Food, Beverages & Tobacco",Food Production,CHS,"Food, Beverages & Tobacco",Food Production,True,True
+f2025_116,Netflix,netflix,Media,Entertainment,Netflix,Media,Entertainment,True,True
+f2025_117,Qualcomm,qualcomm,Technology,Semiconductors and Other Electronic Components,Qualcomm,Technology,Semiconductors and Other Electronic Components,True,True
+f2025_118,GE Aerospace,general-electric,Aerospace & Defense,Aerospace & Defense,GE Aerospace,Aerospace & Defense,Aerospace & Defense,True,True
+f2025_119,Honeywell Technologies,honeywell-international,Industrials,Industrial Machinery,Honeywell Technologies,Industrials,Industrial Machinery,True,True
+f2025_120,Salesforce,salesforce-com,Technology,Computer Software,Salesforce,Technology,Computer Software,True,True
+f2025_121,Philip Morris International,philip-morris-international,"Food, Beverages & Tobacco",Tobacco,Philip Morris International,"Food, Beverages & Tobacco",Tobacco,True,True
+f2025_122,US Foods Holding,us-foods-holding,Wholesalers,Wholesalers: Food and Grocery,US Foods Holding,Wholesalers,Wholesalers: Food and Grocery,True,True
+f2025_123,D.R. Horton,d-r-horton,Engineering & Construction,Homebuilders,D.R. Horton,Engineering & Construction,Homebuilders,True,True
+f2025_124,Lithia Motors,lithia-motors,Retailing,"Automotive Retailing, Services",Lithia Motors,Retailing,"Automotive Retailing, Services",True,True
+f2025_125,Mondelēz International,mondelez-international,"Food, Beverages & Tobacco",Food Consumer Products,Mondelēz International,"Food, Beverages & Tobacco",Food Consumer Products,True,True
+f2025_126,Starbucks,starbucks,"Hotels, Restaurants & Leisure",Food Services,Starbucks,"Hotels, Restaurants & Leisure",Food Services,True,True
+f2025_127,Visa,visa,Business Services,Financial Data Services,Visa,Business Services,Financial Data Services,True,True
+f2025_128,CBRE Group,cbre-group,Financials,Real estate,CBRE Group,Financials,Real estate,True,True
+f2025_129,Lennar Corporation,lennar,Engineering & Construction,Homebuilders,Lennar Corporation,Engineering & Construction,Homebuilders,True,True
+f2025_130,GE Vernova,gevernova,Energy,Energy,GE Vernova,Energy,Energy,True,True
+f2025_131,PNC Financial Services Group,pnc-financial-services,Financials,Commercial Banks,PNC Financial Services Group,Financials,Commercial Banks,True,True
+f2025_132,Cummins,cummins,Industrials,Industrial Machinery,Cummins,Industrials,Industrial Machinery,True,True
+f2025_133,Paccar,paccar,Motor Vehicles & Parts,Motor Vehicles & Parts,Paccar,Motor Vehicles & Parts,Motor Vehicles & Parts,True,True
+f2025_134,Amgen,amgen,Health Care,Pharmaceuticals,Amgen,Health Care,Pharmaceuticals,True,True
+f2025_135,PBF Energy,pbf-energy,Energy,Petroleum Refining,PBF Energy,Energy,Petroleum Refining,True,True
+f2025_136,GuideWell Mutual Holding,guidewell-mutual-holding,Financials,Health Care: Insurance and Managed Care,GuideWell Mutual Holding,Financials,Health Care: Insurance and Managed Care,True,True
+f2025_137,PayPal Holdings,paypal-holdings,Business Services,Financial Data Services,PayPal Holdings,Business Services,Financial Data Services,True,True
+f2025_138,United Natural Foods,united-natural-foods,Wholesalers,Wholesalers: Food and Grocery,United Natural Foods,Wholesalers,Wholesalers: Food and Grocery,True,True
+f2025_139,Dollar Tree,dollar-tree,Retailing,Specialty Retailers: Other,Dollar Tree,Retailing,Specialty Retailers: Other,True,True
+f2025_140,Nucor,nucor,Materials,Metals,Nucor,Materials,Metals,True,True
+f2025_141,Penske Automotive Group,penske-automotive-group,Retailing,"Automotive Retailing, Services",Penske Automotive Group,Retailing,"Automotive Retailing, Services",True,True
+f2025_142,Coupang,coupang,Retailing,Internet Services and Retailing,Coupang,Retailing,Internet Services and Retailing,True,True
+f2025_143,Hewlett Packard Enterprise,hewlett-packard-enterprise,Technology,"Computers, Office Equipment",Hewlett Packard Enterprise,Technology,"Computers, Office Equipment",True,True
+f2025_144,Duke Energy,duke-energy,Energy,Utilities: Gas and Electric,Duke Energy,Energy,Utilities: Gas and Electric,True,True
+f2025_145,KKR,kkr,Financials,Securities,KKR,Financials,Securities,True,True
+f2025_146,Ferguson Enterprises,ferguson,Wholesalers,Wholesalers: Diversified,Ferguson Enterprises,Wholesalers,Wholesalers: Diversified,True,True
+f2025_147,Paramount Skydance,cbs,Media,Entertainment,Paramount Skydance,Media,Entertainment,True,True
+f2025_148,Jabil,jabil-circuit,Technology,Semiconductors and Other Electronic Components,Jabil,Technology,Semiconductors and Other Electronic Components,True,True
+f2025_149,Gilead Sciences,gilead-sciences,Health Care,Pharmaceuticals,Gilead Sciences,Health Care,Pharmaceuticals,True,True
+f2025_150,HF Sinclair,hollyfrontier,Energy,Petroleum Refining,HF Sinclair,Energy,Petroleum Refining,True,True
+f2025_151,CarMax,carmax,Retailing,"Automotive Retailing, Services",CarMax,Retailing,"Automotive Retailing, Services",True,True
+f2025_152,Mastercard,mastercard,Business Services,Financial Data Services,Mastercard,Business Services,Financial Data Services,True,True
+f2025_153,NRG Energy,nrg-energy,Energy,Energy,NRG Energy,Energy,Energy,True,True
+f2025_154,Arrow Electronics,arrow-electronics,Wholesalers,Wholesalers: Electronics and Office Equipment,Arrow Electronics,Wholesalers,Wholesalers: Electronics and Office Equipment,True,True
+f2025_155,Baker Hughes,baker-hughes,Energy,"Oil and Gas Equipment, Services",Baker Hughes,Energy,"Oil and Gas Equipment, Services",True,True
+f2025_156,Southwest Airlines,southwest-airlines,Transportation,Airlines,Southwest Airlines,Transportation,Airlines,True,True
+f2025_157,AIG,aig,Financials,Insurance: Property and Casualty (Stock),AIG,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_158,Applied Materials,applied-materials,Technology,Semiconductors and Other Electronic Components,Applied Materials,Technology,Semiconductors and Other Electronic Components,True,True
+f2025_159,Occidental Petroleum,occidental-petroleum,Energy,"Mining, Crude-Oil Production",Occidental Petroleum,Energy,"Mining, Crude-Oil Production",True,True
+f2025_160,AutoNation,auto-nation,Retailing,"Automotive Retailing, Services",AutoNation,Retailing,"Automotive Retailing, Services",True,True
+f2025_161,Southern,southern,Energy,Utilities: Gas and Electric,Southern,Energy,Utilities: Gas and Electric,True,True
+f2025_162,Hartford Insurance Group,hartford-financial-services,Financials,Insurance: Property and Casualty (Stock),Hartford Insurance Group,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_163,Apollo Global Management,apollo-global-management,Financials,Securities,Apollo Global Management,Financials,Securities,True,True
+f2025_164,Charles Schwab,charles-schwab,Financials,Securities,Charles Schwab,Financials,Securities,True,True
+f2025_165,McDonald's,mcdonalds,"Hotels, Restaurants & Leisure",Food Services,McDonald's,"Hotels, Restaurants & Leisure",Food Services,True,True
+f2025_166,Kraft Heinz,kraft-heinz,"Food, Beverages & Tobacco",Food Consumer Products,Kraft Heinz,"Food, Beverages & Tobacco",Food Consumer Products,True,True
+f2025_167,Advanced Micro Devices,advanced-micro-devices,Technology,Semiconductors and Other Electronic Components,Advanced Micro Devices,Technology,Semiconductors and Other Electronic Components,True,True
+f2025_168,Truist Financial,bbt-corp,Financials,Commercial Banks,Truist Financial,Financials,Commercial Banks,True,True
+f2025_169,Freeport-McMoRan,freeport-mcmoran,Energy,"Mining, Crude-Oil Production",Freeport-McMoRan,Energy,"Mining, Crude-Oil Production",True,True
+f2025_170,Micron Technology,micron-technology,Technology,Semiconductors and Other Electronic Components,Micron Technology,Technology,Semiconductors and Other Electronic Components,True,True
+f2025_171,Marriott International,marriott-international,"Hotels, Restaurants & Leisure","Hotels, Casinos, Resorts",Marriott International,"Hotels, Restaurants & Leisure","Hotels, Casinos, Resorts",True,True
+f2025_172,Carrier Global,carrier-global,Industrials,Industrial Machinery,Carrier Global,Industrials,Industrial Machinery,True,True
+f2025_173,NextEra Energy,nextera-energy,Energy,Utilities: Gas and Electric,NextEra Energy,Energy,Utilities: Gas and Electric,True,True
+f2025_174,3M,3m,Chemicals,Chemicals,3M,Chemicals,Chemicals,True,True
+f2025_175,Marsh & McLennan,marsh-mclennan,Financials,Diversified Financials,Marsh & McLennan,Financials,Diversified Financials,True,True
+f2025_176,PG&E,pge-corp,Energy,Utilities: Gas and Electric,PG&E,Energy,Utilities: Gas and Electric,True,True
+f2025_177,Union Pacific,union-pacific,Transportation,Railroads,Union Pacific,Transportation,Railroads,True,True
+f2025_178,Synchrony,synchrony-financial,Financials,Diversified Financials,Synchrony,Financials,Diversified Financials,True,True
+f2025_179,Block,square,Business Services,Financial Data Services,Block,Business Services,Financial Data Services,True,True
+f2025_180,Danaher,danaher,Health Care,Medical Products and Equipment,Danaher,Health Care,Medical Products and Equipment,True,True
+f2025_181,Avnet,avnet,Wholesalers,Wholesalers: Electronics and Office Equipment,Avnet,Wholesalers,Wholesalers: Electronics and Office Equipment,True,True
+f2025_182,Booking Holdings,booking-holdings,Technology,Internet Services and Retailing,Booking Holdings,Technology,Internet Services and Retailing,True,True
+f2025_183,EOG Resources,eog-resources,Energy,"Mining, Crude-Oil Production",EOG Resources,Energy,"Mining, Crude-Oil Production",True,True
+f2025_184,Quanta Services,quanta-services,Engineering & Construction,Engineering & Construction,Quanta Services,Engineering & Construction,Engineering & Construction,True,True
+f2025_185,Discover,discover-financial-services,Financials,Diversified Financials,Discover,Financials,Diversified Financials,True,True
+f2025_186,Constellation Energy,constellation-energy,Energy,Energy,Constellation Energy,Energy,Energy,True,True
+f2025_187,Genuine Parts,genuine-parts,Wholesalers,Wholesalers: Diversified,Genuine Parts,Wholesalers,Wholesalers: Diversified,True,True
+f2025_188,Jones Lang LaSalle,jones-lang-lasalle,Financials,Real estate,Jones Lang LaSalle,Financials,Real estate,True,True
+f2025_189,Lear,lear,Motor Vehicles & Parts,Motor Vehicles & Parts,Lear,Motor Vehicles & Parts,Motor Vehicles & Parts,True,True
+f2025_190,Live Nation Entertainment,live-nation-entertainment,Media,Entertainment,Live Nation Entertainment,Media,Entertainment,True,True
+f2025_191,Sherwin-Williams,sherwin-williams,Chemicals,Chemicals,Sherwin-Williams,Chemicals,Chemicals,True,True
+f2025_192,Exelon,exelon,Energy,Utilities: Gas and Electric,Exelon,Energy,Utilities: Gas and Electric,True,True
+f2025_193,Macy's,macys,Retailing,General Merchandisers,Macy's,Retailing,General Merchandisers,True,True
+f2025_194,Halliburton,halliburton,Energy,"Oil and Gas Equipment, Services",Halliburton,Energy,"Oil and Gas Equipment, Services",True,True
+f2025_195,Stryker,stryker,Health Care,Medical Products and Equipment,Stryker,Health Care,Medical Products and Equipment,True,True
+f2025_196,Reinsurance Group of America,reinsurance-group-of-america,Financials,"Insurance: Life, Health (stock)",Reinsurance Group of America,Financials,"Insurance: Life, Health (stock)",True,True
+f2025_197,Waste Management,waste-management,Business Services,Waste Management,Waste Management,Business Services,Waste Management,True,True
+f2025_198,State Street,state-street-corp,Financials,Commercial Banks,State Street,Financials,Commercial Banks,True,True
+f2025_199,WESCO International,wesco-international,Wholesalers,Wholesalers: Diversified,WESCO International,Wholesalers,Wholesalers: Diversified,True,True
+f2025_200,Oneok,oneok,Energy,Pipelines,Oneok,Energy,Pipelines,True,True
+f2025_201,Adobe,adobe-systems,Technology,Computer Software,Adobe,Technology,Computer Software,True,True
+f2025_202,American Family Insurance Group,american-family-insurance-group,Financials,Insurance: Property and Casualty (Stock),American Family Insurance Group,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_203,L3Harris Technologies,harris,Aerospace & Defense,Aerospace & Defense,L3Harris Technologies,Aerospace & Defense,Aerospace & Defense,True,True
+f2025_204,Ross Stores,ross-stores,Retailing,Specialty Retailers: Apparel,Ross Stores,Retailing,Specialty Retailers: Apparel,True,True
+f2025_205,CDW,cdw,Technology,Information Technology Services,CDW,Technology,Information Technology Services,True,True
+f2025_206,Tenet Healthcare,tenet-healthcare,Health Care,Health Care: Medical Facilities,Tenet Healthcare,Health Care,Health Care: Medical Facilities,True,True
+f2025_207,BJ's Wholesale Club,bjs-wholesale-club,Retailing,General Merchandisers,BJ's Wholesale Club,Retailing,General Merchandisers,True,True
+f2025_208,Fiserv,fiserv,Business Services,Financial Data Services,Fiserv,Business Services,Financial Data Services,True,True
+f2025_209,Altria Group,altria-group,"Food, Beverages & Tobacco",Tobacco,Altria Group,"Food, Beverages & Tobacco",Tobacco,True,True
+f2025_210,BlackRock,blackrock,Financials,Securities,BlackRock,Financials,Securities,True,True
+f2025_211,Becton Dickinson,becton-dickinson,Health Care,Medical Products and Equipment,Becton Dickinson,Health Care,Medical Products and Equipment,True,True
+f2025_212,Colgate-Palmolive,colgate-palmolive,Household Products,Household and Personal Products,Colgate-Palmolive,Household Products,Household and Personal Products,True,True
+f2025_213,Kimberly-Clark,kimberly-clark,Household Products,Household and Personal Products,Kimberly-Clark,Household Products,Household and Personal Products,True,True
+f2025_214,Group 1 Automotive,group-1-automotive,Retailing,"Automotive Retailing, Services",Group 1 Automotive,Retailing,"Automotive Retailing, Services",True,True
+f2025_215,Parker-Hannifin,parker-hannifin,Industrials,Industrial Machinery,Parker-Hannifin,Industrials,Industrial Machinery,True,True
+f2025_216,General Mills,general-mills,"Food, Beverages & Tobacco",Food Consumer Products,General Mills,"Food, Beverages & Tobacco",Food Consumer Products,True,True
+f2025_217,Cognizant Technology Solutions,cognizant-technology-solutions,Technology,Information Technology Services,Cognizant Technology Solutions,Technology,Information Technology Services,True,True
+f2025_218,American Electric Power,american-electric-power,Energy,Utilities: Gas and Electric,American Electric Power,Energy,Utilities: Gas and Electric,True,True
+f2025_219,GE HealthCare,ge-healthcare-technologies,Health Care,Medical Products and Equipment,GE HealthCare,Health Care,Medical Products and Equipment,True,True
+f2025_220,Automatic Data Processing,adp,Business Services,Diversified Outsourcing Services,Automatic Data Processing,Business Services,Diversified Outsourcing Services,True,True
+f2025_221,Cleveland-Cliffs,cleveland-cliffs,Materials,Metals,Cleveland-Cliffs,Materials,Metals,True,True
+f2025_222,Aflac,aflac,Financials,"Insurance: Life, Health (stock)",Aflac,Financials,"Insurance: Life, Health (stock)",True,True
+f2025_223,Goodyear Tire & Rubber,goodyear-tire-rubber,Motor Vehicles & Parts,Motor Vehicles & Parts,Goodyear Tire & Rubber,Motor Vehicles & Parts,Motor Vehicles & Parts,True,True
+f2025_224,Corebridge Financial,corebridge-financial,Financials,Diversified Financials,Corebridge Financial,Financials,Diversified Financials,True,True
+f2025_225,Newmont,newmont-mining,Energy,"Mining, Crude-Oil Production",Newmont,Energy,"Mining, Crude-Oil Production",True,True
+f2025_226,International Paper,international-paper,Materials,"Packaging, Containers",International Paper,Materials,"Packaging, Containers",True,True
+f2025_227,AutoZone,autozone,Retailing,Specialty Retailers: Other,AutoZone,Retailing,Specialty Retailers: Other,True,True
+f2025_228,Lincoln National,lincoln-national,Financials,"Insurance: Life, Health (stock)",Lincoln National,Financials,"Insurance: Life, Health (stock)",True,True
+f2025_229,PulteGroup,pultegroup,Engineering & Construction,Homebuilders,PulteGroup,Engineering & Construction,Homebuilders,True,True
+f2025_230,Ameriprise Financial,ameriprise-financial,Financials,Diversified Financials,Ameriprise Financial,Financials,Diversified Financials,True,True
+f2025_231,Murphy USA,murphy-usa,Retailing,Specialty Retailers: Other,Murphy USA,Retailing,Specialty Retailers: Other,True,True
+f2025_232,ManpowerGroup,manpowergroup,Business Services,Diversified Outsourcing Services,ManpowerGroup,Business Services,Diversified Outsourcing Services,True,True
+f2025_233,C.H. Robinson Worldwide,c-h-robinson-worldwide,Transportation,Transportation and Logistics,C.H. Robinson Worldwide,Transportation,Transportation and Logistics,True,True
+f2025_234,PPG Industries,ppg-industries,Chemicals,Chemicals,PPG Industries,Chemicals,Chemicals,True,True
+f2025_235,Edison International,edison-international,Energy,Utilities: Gas and Electric,Edison International,Energy,Utilities: Gas and Electric,True,True
+f2025_236,Steel Dynamics,steel-dynamics,Materials,Metals,Steel Dynamics,Materials,Metals,True,True
+f2025_237,Loews,loews,Financials,Insurance: Property and Casualty (Stock),Loews,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_238,Emerson Electric,emerson-electric,Industrials,Industrial Machinery,Emerson Electric,Industrials,Industrial Machinery,True,True
+f2025_239,Aramark,aramark,Business Services,Diversified Outsourcing Services,Aramark,Business Services,Diversified Outsourcing Services,True,True
+f2025_240,MGM Resorts International,mgm-resorts-international,"Hotels, Restaurants & Leisure","Hotels, Casinos, Resorts",MGM Resorts International,"Hotels, Restaurants & Leisure","Hotels, Casinos, Resorts",True,True
+f2025_241,Vistra,vistra-energy,Energy,Energy,Vistra,Energy,Energy,True,True
+f2025_242,Asbury Automotive Group,asbury-automotive-group,Retailing,"Automotive Retailing, Services",Asbury Automotive Group,Retailing,"Automotive Retailing, Services",True,True
+f2025_243,W.W. Grainger,w-w-grainger,Wholesalers,Wholesalers: Diversified,W.W. Grainger,Wholesalers,Wholesalers: Diversified,True,True
+f2025_244,Global Partners,global-partners,Energy,Energy,Global Partners,Energy,Energy,True,True
+f2025_245,Jacobs Solutions,jacobs-engineering-group,Business Services,Diversified Outsourcing Services,Jacobs Solutions,Business Services,Diversified Outsourcing Services,True,True
+f2025_246,Corteva,corteva,"Food, Beverages & Tobacco",Food Production,Corteva,"Food, Beverages & Tobacco",Food Production,True,True
+f2025_247,Peter Kiewit Sons',peter-kiewit-sons,Engineering & Construction,Engineering & Construction,Peter Kiewit Sons',Engineering & Construction,Engineering & Construction,True,True
+f2025_248,Boston Scientific,boston-scientific,Health Care,Medical Products and Equipment,Boston Scientific,Health Care,Medical Products and Equipment,True,True
+f2025_249,O'Reilly Automotive,oreilly-automotive,Retailing,Specialty Retailers: Other,O'Reilly Automotive,Retailing,Specialty Retailers: Other,True,True
+f2025_250,Leidos Holdings,leidos-holdings,Technology,Information Technology Services,Leidos Holdings,Technology,Information Technology Services,True,True
+f2025_251,Markel Group,markel,Financials,Insurance: Property and Casualty (Stock),Markel Group,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_252,Whirlpool,whirlpool,Industrials,"Electronics, Electrical Equip.",Whirlpool,Industrials,"Electronics, Electrical Equip.",True,True
+f2025_253,Guardian Life Ins. Co. of America,guardian-life-ins-co-of-america,Financials,"Insurance: Life, Health (Mutual)",Guardian Life Ins. Co. of America,Financials,"Insurance: Life, Health (Mutual)",True,True
+f2025_254,Builders FirstSource,builders-firstsource,Materials,"Building Materials, Glass",Builders FirstSource,Materials,"Building Materials, Glass",True,True
+f2025_255,Ally Financial,ally-financial,Financials,Diversified Financials,Ally Financial,Financials,Diversified Financials,True,True
+f2025_256,Targa Resources,targa-resources,Energy,Pipelines,Targa Resources,Energy,Pipelines,True,True
+f2025_257,Fluor,fluor,Engineering & Construction,Engineering & Construction,Fluor,Engineering & Construction,Engineering & Construction,True,True
+f2025_258,Intuit,intuit,Technology,Computer Software,Intuit,Technology,Computer Software,True,True
+f2025_259,AECOM,aecom,Engineering & Construction,Engineering & Construction,AECOM,Engineering & Construction,Engineering & Construction,True,True
+f2025_260,Jones Financial (Edward Jones),edward-jones,Financials,Securities,Jones Financial (Edward Jones),Financials,Securities,True,True
+f2025_261,Kohl's,kohls,Retailing,General Merchandisers,Kohl's,Retailing,General Merchandisers,True,True
+f2025_262,Land O'Lakes,land-olakes,"Food, Beverages & Tobacco",Food Consumer Products,Land O'Lakes,"Food, Beverages & Tobacco",Food Consumer Products,True,True
+f2025_263,Principal Financial,principal-financial,Financials,"Insurance: Life, Health (stock)",Principal Financial,Financials,"Insurance: Life, Health (stock)",True,True
+f2025_264,Dominion Energy,dominion-resources,Energy,Utilities: Gas and Electric,Dominion Energy,Energy,Utilities: Gas and Electric,True,True
+f2025_265,Kyndryl Holdings,kyndryl-holdings,Technology,Information Technology Services,Kyndryl Holdings,Technology,Information Technology Services,True,True
+f2025_266,Republic Services,republic-services,Business Services,Waste Management,Republic Services,Business Services,Waste Management,True,True
+f2025_267,Devon Energy,devon-energy,Energy,"Mining, Crude-Oil Production",Devon Energy,Energy,"Mining, Crude-Oil Production",True,True
+f2025_268,Illinois Tool Works,illinois-tool-works,Industrials,Industrial Machinery,Illinois Tool Works,Industrials,Industrial Machinery,True,True
+f2025_269,Northern Trust,northern-trust,Financials,Commercial Banks,Northern Trust,Financials,Commercial Banks,True,True
+f2025_270,Auto-Owners Insurance,auto-owners-insurance,Financials,Insurance: Property and Casualty (Mutual),Auto-Owners Insurance,Financials,Insurance: Property and Casualty (Mutual),True,True
+f2025_271,Universal Health Services,universal-health-services,Health Care,Health Care: Medical Facilities,Universal Health Services,Health Care,Health Care: Medical Facilities,True,True
+f2025_272,Pacific Life,pacific-life,Financials,"Insurance: Life, Health (stock)",Pacific Life,Financials,"Insurance: Life, Health (stock)",True,True
+f2025_273,EchoStar,echostar,Telecommunications,Telecommunications,EchoStar,Telecommunications,Telecommunications,True,True
+f2025_274,Ecolab,ecolab,Chemicals,Chemicals,Ecolab,Chemicals,Chemicals,True,True
+f2025_275,Cheniere Energy,cheniere-energy,Energy,Pipelines,Cheniere Energy,Energy,Pipelines,True,True
+f2025_276,Omnicom Group,omnicom-group,Business Services,"Advertising, marketing",Omnicom Group,Business Services,"Advertising, marketing",True,True
+f2025_277,Texas Instruments,texas-instruments,Technology,Semiconductors and Other Electronic Components,Texas Instruments,Technology,Semiconductors and Other Electronic Components,True,True
+f2025_278,United States Steel,united-states-steel,Materials,Metals,United States Steel,Materials,Metals,True,True
+f2025_279,Estée Lauder,estee-lauder,Household Products,Household and Personal Products,Estée Lauder,Household Products,Household and Personal Products,True,True
+f2025_280,Farmers Insurance Exchange,farmers-insurance-exchange,Financials,Insurance: Property and Casualty (Mutual),Farmers Insurance Exchange,Financials,Insurance: Property and Casualty (Mutual),True,True
+f2025_281,Kenvue,kenvue,Household Products,Household and Personal Products,Kenvue,Household Products,Household and Personal Products,True,True
+f2025_282,IQVIA Holdings,quintiles-ims-holdings,Health Care,Health Care: Pharmacy and Other Services,IQVIA Holdings,Health Care,Health Care: Pharmacy and Other Services,True,True
+f2025_283,Stanley Black & Decker,stanley-black-decker,Industrials,Industrial Machinery,Stanley Black & Decker,Industrials,Industrial Machinery,True,True
+f2025_284,Keurig Dr Pepper,dr-pepper-snapple-group,"Food, Beverages & Tobacco",Beverages,Keurig Dr Pepper,"Food, Beverages & Tobacco",Beverages,True,True
+f2025_285,United Rentals,united-rentals,Retailing,Specialty Retailers: Other,United Rentals,Retailing,Specialty Retailers: Other,True,True
+f2025_286,Consolidated Edison,consolidated-edison,Energy,Utilities: Gas and Electric,Consolidated Edison,Energy,Utilities: Gas and Electric,True,True
+f2025_287,Amphenol,amphenol,Technology,Network and Other Communications Equipment,Amphenol,Technology,Network and Other Communications Equipment,True,True
+f2025_288,Baxter International,baxter-international,Health Care,Medical Products and Equipment,Baxter International,Health Care,Medical Products and Equipment,True,True
+f2025_289,Kinder Morgan,kinder-morgan,Energy,Pipelines,Kinder Morgan,Energy,Pipelines,True,True
+f2025_290,Gap,gap,Retailing,Specialty Retailers: Apparel,Gap,Retailing,Specialty Retailers: Apparel,True,True
+f2025_291,Nordstrom,nordstrom,Retailing,General Merchandisers,Nordstrom,Retailing,General Merchandisers,True,True
+f2025_292,Super Micro Computer,super-micro-computer,Technology,"Computers, Office Equipment",Super Micro Computer,Technology,"Computers, Office Equipment",True,True
+f2025_293,First Citizens BancShares,first-citizens-bancshares,Financials,Commercial Banks,First Citizens BancShares,Financials,Commercial Banks,True,True
+f2025_294,Raymond James Financial,raymond-james-financial,Financials,Securities,Raymond James Financial,Financials,Securities,True,True
+f2025_295,Lam Research,lam-research,Technology,Semiconductors and Other Electronic Components,Lam Research,Technology,Semiconductors and Other Electronic Components,True,True
+f2025_296,Tractor Supply,tractor-supply,Retailing,Specialty Retailers: Other,Tractor Supply,Retailing,Specialty Retailers: Other,True,True
+f2025_297,Casey's General Stores,caseys-general-stores,Retailing,Specialty Retailers: Other,Casey's General Stores,Retailing,Specialty Retailers: Other,True,True
+f2025_298,Viatris,viatris,Health Care,Pharmaceuticals,Viatris,Health Care,Pharmaceuticals,True,True
+f2025_299,Mutual of Omaha,mutual-of-omaha-insurance,Financials,"Insurance: Life, Health (Mutual)",Mutual of Omaha,Financials,"Insurance: Life, Health (Mutual)",True,True
+f2025_300,Emcor Group,emcor-group,Engineering & Construction,Engineering & Construction,Emcor Group,Engineering & Construction,Engineering & Construction,True,True
+f2025_301,CSX,csx,Transportation,Railroads,CSX,Transportation,Railroads,True,True
+f2025_302,LKQ,lkq,Wholesalers,Wholesalers: Diversified,LKQ,Wholesalers,Wholesalers: Diversified,True,True
+f2025_303,Otis Worldwide,otis-worldwide,Industrials,Industrial Machinery,Otis Worldwide,Industrials,Industrial Machinery,True,True
+f2025_304,Sonic Automotive,sonic-automotive,Retailing,"Automotive Retailing, Services",Sonic Automotive,Retailing,"Automotive Retailing, Services",True,True
+f2025_305,S&P Global,sp-global,Business Services,Financial Data Services,S&P Global,Business Services,Financial Data Services,True,True
+f2025_306,Regeneron Pharmaceuticals,regeneron-pharmaceuticals,Health Care,Pharmaceuticals,Regeneron Pharmaceuticals,Health Care,Pharmaceuticals,True,True
+f2025_307,BorgWarner,borgwarner,Motor Vehicles & Parts,Motor Vehicles & Parts,BorgWarner,Motor Vehicles & Parts,Motor Vehicles & Parts,True,True
+f2025_308,Fox,fox,Media,Entertainment,Fox,Media,Entertainment,True,True
+f2025_309,Reliance,reliance-steel-aluminum,Materials,Metals,Reliance,Materials,Metals,True,True
+f2025_310,Western & Southern Financial Group,western-southern-financial,Financials,"Insurance: Life, Health (Mutual)",Western & Southern Financial Group,Financials,"Insurance: Life, Health (Mutual)",True,True
+f2025_311,Textron,textron,Aerospace & Defense,Aerospace & Defense,Textron,Aerospace & Defense,Aerospace & Defense,True,True
+f2025_312,Expedia Group,expedia-group,Technology,Internet Services and Retailing,Expedia Group,Technology,Internet Services and Retailing,True,True
+f2025_313,Fidelity National Financial,fidelity-national-financial,Financials,Insurance: Property and Casualty (Stock),Fidelity National Financial,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_314,Carvana,carvana,Retailing,"Automotive Retailing, Services",Carvana,Retailing,"Automotive Retailing, Services",True,True
+f2025_315,DXC Technology,dxc-technology,Technology,Information Technology Services,DXC Technology,Technology,Information Technology Services,True,True
+f2025_316,W.R. Berkley,w-r-berkley,Financials,Insurance: Property and Casualty (Stock),W.R. Berkley,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_317,M&T Bank,mt-bank-corp,Financials,Commercial Banks,M&T Bank,Financials,Commercial Banks,True,True
+f2025_318,Dick's Sporting Goods,dicks-sporting-goods,Retailing,Specialty Retailers: Other,Dick's Sporting Goods,Retailing,Specialty Retailers: Other,True,True
+f2025_319,Xcel Energy,xcel-energy,Energy,Utilities: Gas and Electric,Xcel Energy,Energy,Utilities: Gas and Electric,True,True
+f2025_320,Fifth Third Bancorp,fifth-third-bancorp,Financials,Commercial Banks,Fifth Third Bancorp,Financials,Commercial Banks,True,True
+f2025_321,Blackstone,blackstone-group,Financials,Diversified Financials,Blackstone,Financials,Diversified Financials,True,True
+f2025_322,Sempra,sempra-energy,Energy,Utilities: Gas and Electric,Sempra,Energy,Utilities: Gas and Electric,True,True
+f2025_323,Erie Insurance Group,erie-insurance-group,Financials,Insurance: Property and Casualty (Mutual),Erie Insurance Group,Financials,Insurance: Property and Casualty (Mutual),True,True
+f2025_324,Corning,corning,Industrials,"Electronics, Electrical Equip.",Corning,Industrials,"Electronics, Electrical Equip.",True,True
+f2025_325,Lumen Technologies,centurylink,Telecommunications,Telecommunications,Lumen Technologies,Telecommunications,Telecommunications,True,True
+f2025_326,FirstEnergy,firstenergy,Energy,Utilities: Gas and Electric,FirstEnergy,Energy,Utilities: Gas and Electric,True,True
+f2025_327,Hess,hess,Energy,"Mining, Crude-Oil Production",Hess,Energy,"Mining, Crude-Oil Production",True,True
+f2025_328,Labcorp Holdings,laboratory-corp-of-america,Health Care,Health Care: Pharmacy and Other Services,Labcorp Holdings,Health Care,Health Care: Pharmacy and Other Services,True,True
+f2025_329,Western Digital,western-digital,Technology,"Computers, Office Equipment",Western Digital,Technology,"Computers, Office Equipment",True,True
+f2025_330,Unum Group,unum-group,Financials,"Insurance: Life, Health (stock)",Unum Group,Financials,"Insurance: Life, Health (stock)",True,True
+f2025_331,DaVita,davita,Health Care,Health Care: Medical Facilities,DaVita,Health Care,Health Care: Medical Facilities,True,True
+f2025_332,Kellanova,kellogg,"Food, Beverages & Tobacco",Food Consumer Products,Kellanova,"Food, Beverages & Tobacco",Food Consumer Products,True,True
+f2025_333,Henry Schein,henry-schein,Health Care,Wholesalers: Health Care,Henry Schein,Health Care,Wholesalers: Health Care,True,True
+f2025_334,Ryder System,ryder-system,Transportation,Transportation and Logistics,Ryder System,Transportation,Transportation and Logistics,True,True
+f2025_335,Community Health Systems,community-health-systems,Health Care,Health Care: Medical Facilities,Community Health Systems,Health Care,Health Care: Medical Facilities,True,True
+f2025_336,Delek US Holdings,delek-us-holdings,Energy,Petroleum Refining,Delek US Holdings,Energy,Petroleum Refining,True,True
+f2025_337,DTE Energy,dte-energy,Energy,Utilities: Gas and Electric,DTE Energy,Energy,Utilities: Gas and Electric,True,True
+f2025_338,Equitable Holdings,equitable-holdings,Financials,"Insurance: Life, Health (stock)",Equitable Holdings,Financials,"Insurance: Life, Health (stock)",True,True
+f2025_339,DuPont,dow-chemical,Chemicals,Chemicals,DuPont,Chemicals,Chemicals,True,True
+f2025_340,LPL Financial Holdings,lpl-financial-holdings,Financials,Securities,LPL Financial Holdings,Financials,Securities,True,True
+f2025_341,Citizens Financial Group,citizens-financial-group,Financials,Commercial Banks,Citizens Financial Group,Financials,Commercial Banks,True,True
+f2025_342,MasTec,mastec,Engineering & Construction,Engineering & Construction,MasTec,Engineering & Construction,Engineering & Construction,True,True
+f2025_343,AES,aes,Energy,Utilities: Gas and Electric,AES,Energy,Utilities: Gas and Electric,True,True
+f2025_344,Berry Global Group,berry-global-group,Materials,"Packaging, Containers",Berry Global Group,Materials,"Packaging, Containers",True,True
+f2025_345,Westlake,westlake-chemical,Chemicals,Chemicals,Westlake,Chemicals,Chemicals,True,True
+f2025_346,Norfolk Southern,norfolk-southern,Transportation,Railroads,Norfolk Southern,Transportation,Railroads,True,True
+f2025_347,Air Products & Chemicals,air-products-chemicals,Chemicals,Chemicals,Air Products & Chemicals,Chemicals,Chemicals,True,True
+f2025_348,J.B. Hunt Transport Services,j-b-hunt-transport-services,Transportation,"Trucking, Truck Leasing",J.B. Hunt Transport Services,Transportation,"Trucking, Truck Leasing",True,True
+f2025_349,Ball,ball,Materials,"Packaging, Containers",Ball,Materials,"Packaging, Containers",True,True
+f2025_350,Conagra Brands,conagra-brands,"Food, Beverages & Tobacco",Food Consumer Products,Conagra Brands,"Food, Beverages & Tobacco",Food Consumer Products,True,True
+f2025_351,Huntington Bancshares,huntington-bancshares,Financials,Commercial Banks,Huntington Bancshares,Financials,Commercial Banks,True,True
+f2025_352,Hormel Foods,hormel-foods,"Food, Beverages & Tobacco",Food Consumer Products,Hormel Foods,"Food, Beverages & Tobacco",Food Consumer Products,True,True
+f2025_353,Eversource Energy,eversource-energy,Energy,Utilities: Gas and Electric,Eversource Energy,Energy,Utilities: Gas and Electric,True,True
+f2025_354,Alcoa,alcoa,Materials,Metals,Alcoa,Materials,Metals,True,True
+f2025_355,Entergy,entergy,Energy,Utilities: Gas and Electric,Entergy,Energy,Utilities: Gas and Electric,True,True
+f2025_356,Assurant,assurant,Financials,Insurance: Property and Casualty (Stock),Assurant,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_357,Chewy,chewy,Retailing,Internet Services and Retailing,Chewy,Retailing,Internet Services and Retailing,True,True
+f2025_358,Wayfair,wayfair,Retailing,Internet Services and Retailing,Wayfair,Retailing,Internet Services and Retailing,True,True
+f2025_359,Crown Holdings,crown-holdings,Materials,"Packaging, Containers",Crown Holdings,Materials,"Packaging, Containers",True,True
+f2025_360,Avis Budget Group,avis-budget-group,Retailing,"Automotive Retailing, Services",Avis Budget Group,Retailing,"Automotive Retailing, Services",True,True
+f2025_361,Intercontinental Exchange,intercontinental-exchange,Financials,Securities,Intercontinental Exchange,Financials,Securities,True,True
+f2025_362,Alaska Air Group,alaska-air-group,Transportation,Airlines,Alaska Air Group,Transportation,Airlines,True,True
+f2025_363,GXO Logistics,gxo-logistics,Transportation,Transportation and Logistics,GXO Logistics,Transportation,Transportation and Logistics,True,True
+f2025_364,AGCO,agco,Industrials,Construction and Farm Machinery,AGCO,Industrials,Construction and Farm Machinery,True,True
+f2025_365,Graybar Electric,graybar-electric,Wholesalers,Wholesalers: Diversified,Graybar Electric,Wholesalers,Wholesalers: Diversified,True,True
+f2025_366,Molson Coors Beverage,molson-coors-brewing,"Food, Beverages & Tobacco",Beverages,Molson Coors Beverage,"Food, Beverages & Tobacco",Beverages,True,True
+f2025_367,Arthur J. Gallagher,arthur-j-gallagher,Financials,Diversified Financials,Arthur J. Gallagher,Financials,Diversified Financials,True,True
+f2025_368,Huntington Ingalls Industries,huntington-ingalls-industries,Aerospace & Defense,Aerospace & Defense,Huntington Ingalls Industries,Aerospace & Defense,Aerospace & Defense,True,True
+f2025_369,International Flavors & Fragrances,international-flavors-fragrances,Chemicals,Chemicals,International Flavors & Fragrances,Chemicals,Chemicals,True,True
+f2025_370,Darden Restaurants,darden-restaurants,"Hotels, Restaurants & Leisure",Food Services,Darden Restaurants,"Hotels, Restaurants & Leisure",Food Services,True,True
+f2025_371,Cincinnati Financial,cincinnati-financial,Financials,Insurance: Property and Casualty (Stock),Cincinnati Financial,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_372,Chipotle Mexican Grill,chipotle-mexican-grill,"Hotels, Restaurants & Leisure",Food Services,Chipotle Mexican Grill,"Hotels, Restaurants & Leisure",Food Services,True,True
+f2025_373,Yum China Holdings,yum-china-holdings,"Hotels, Restaurants & Leisure",Food Services,Yum China Holdings,"Hotels, Restaurants & Leisure",Food Services,True,True
+f2025_374,Las Vegas Sands,las-vegas-sands,"Hotels, Restaurants & Leisure","Hotels, Casinos, Resorts",Las Vegas Sands,"Hotels, Restaurants & Leisure","Hotels, Casinos, Resorts",True,True
+f2025_375,Ulta Beauty,ulta-beauty,Retailing,Specialty Retailers: Other,Ulta Beauty,Retailing,Specialty Retailers: Other,True,True
+f2025_376,Caesars Entertainment,eldorado-resorts,"Hotels, Restaurants & Leisure","Hotels, Casinos, Resorts",Caesars Entertainment,"Hotels, Restaurants & Leisure","Hotels, Casinos, Resorts",True,True
+f2025_377,BrightSpring Health Services,brightspring-health-services,Health Care,Health Care: Pharmacy and Other Services,BrightSpring Health Services,Health Care,Health Care: Pharmacy and Other Services,True,True
+f2025_378,Andersons,andersons,"Food, Beverages & Tobacco",Food Production,Andersons,"Food, Beverages & Tobacco",Food Production,True,True
+f2025_379,Hershey,hershey,"Food, Beverages & Tobacco",Food Consumer Products,Hershey,"Food, Beverages & Tobacco",Food Consumer Products,True,True
+f2025_380,Hilton Worldwide Holdings,hilton-worldwide-holdings,"Hotels, Restaurants & Leisure","Hotels, Casinos, Resorts",Hilton Worldwide Holdings,"Hotels, Restaurants & Leisure","Hotels, Casinos, Resorts",True,True
+f2025_381,Mosaic,mosaic,Chemicals,Chemicals,Mosaic,Chemicals,Chemicals,True,True
+f2025_382,Airbnb,airbnb,Technology,Internet Services and Retailing,Airbnb,Technology,Internet Services and Retailing,True,True
+f2025_383,Diamondback Energy,diamondback-energy,Energy,"Mining, Crude-Oil Production",Diamondback Energy,Energy,"Mining, Crude-Oil Production",True,True
+f2025_384,American Tower,american-tower,Financials,Real estate,American Tower,Financials,Real estate,True,True
+f2025_385,Vertex Pharmaceuticals,vertex-pharmaceuticals,Health Care,Pharmaceuticals,Vertex Pharmaceuticals,Health Care,Pharmaceuticals,True,True
+f2025_386,ServiceNow,servicenow,Technology,Computer Software,ServiceNow,Technology,Computer Software,True,True
+f2025_387,Owens Corning,owens-corning,Materials,"Building Materials, Glass",Owens Corning,Materials,"Building Materials, Glass",True,True
+f2025_388,Thrivent Financial,thrivent-financial-for-lutherans,Financials,"Insurance: Life, Health (Mutual)",Thrivent Financial,Financials,"Insurance: Life, Health (Mutual)",True,True
+f2025_389,Advance Auto Parts,advance-auto-parts,Retailing,Specialty Retailers: Other,Advance Auto Parts,Retailing,Specialty Retailers: Other,True,True
+f2025_390,Toll Brothers,toll-brothers,Engineering & Construction,Homebuilders,Toll Brothers,Engineering & Construction,Homebuilders,True,True
+f2025_391,Mohawk Industries,mohawk-industries,Household Products,"Home Equipment, Furnishings",Mohawk Industries,Household Products,"Home Equipment, Furnishings",True,True
+f2025_392,Motorola Solutions,motorola-solutions,Technology,Network and Other Communications Equipment,Motorola Solutions,Technology,Network and Other Communications Equipment,True,True
+f2025_393,Oshkosh,oshkosh,Industrials,Construction and Farm Machinery,Oshkosh,Industrials,Construction and Farm Machinery,True,True
+f2025_394,DoorDash,doordash,Technology,Internet Services and Retailing,DoorDash,Technology,Internet Services and Retailing,True,True
+f2025_395,Accendra Health,owens-minor,Health Care,Wholesalers: Health Care,Accendra Health,Health Care,Wholesalers: Health Care,True,True
+f2025_396,NVR,nvr,Engineering & Construction,Homebuilders,NVR,Engineering & Construction,Homebuilders,True,True
+f2025_397,Interpublic Group,interpublic-group,Business Services,"Advertising, marketing",Interpublic Group,Business Services,"Advertising, marketing",True,True
+f2025_398,Booz Allen Hamilton Holding,booz-allen-hamilton,Technology,Information Technology Services,Booz Allen Hamilton Holding,Technology,Information Technology Services,True,True
+f2025_399,Burlington Stores,burlington-stores,Retailing,Specialty Retailers: Apparel,Burlington Stores,Retailing,Specialty Retailers: Apparel,True,True
+f2025_400,Expeditors Intl. of Washington,expeditors-intl-of-washington,Transportation,Transportation and Logistics,Expeditors Intl. of Washington,Transportation,Transportation and Logistics,True,True
+f2025_401,Lululemon athletica,lululemon-athletica,Retailing,Specialty Retailers: Apparel,Lululemon athletica,Retailing,Specialty Retailers: Apparel,True,True
+f2025_402,Fidelity National Information (FIS),fidelity-national-information-services,Business Services,Financial Data Services,Fidelity National Information (FIS),Business Services,Financial Data Services,True,True
+f2025_403,Jefferies Financial Group,leucadia-national,Financials,Diversified Financials,Jefferies Financial Group,Financials,Diversified Financials,True,True
+f2025_404,Williams,williams,Energy,Pipelines,Williams,Energy,Pipelines,True,True
+f2025_405,VF,vf,Apparel,Apparel,VF,Apparel,Apparel,True,True
+f2025_406,FM,fm-global,Financials,Insurance: Property and Casualty (Stock),FM,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_407,Autoliv,autoliv,Motor Vehicles & Parts,Motor Vehicles & Parts,Autoliv,Motor Vehicles & Parts,Motor Vehicles & Parts,True,True
+f2025_408,Westinghouse Air Brake,westinghouse-air-brake,Industrials,Industrial Machinery,Westinghouse Air Brake,Industrials,Industrial Machinery,True,True
+f2025_409,Public Service Enterprise Group,public-service-enterprise-group,Energy,Utilities: Gas and Electric,Public Service Enterprise Group,Energy,Utilities: Gas and Electric,True,True
+f2025_410,Dana,dana,Motor Vehicles & Parts,Motor Vehicles & Parts,Dana,Motor Vehicles & Parts,Motor Vehicles & Parts,True,True
+f2025_411,Ebay,ebay,Technology,Internet Services and Retailing,Ebay,Technology,Internet Services and Retailing,True,True
+f2025_412,Celanese,celanese,Chemicals,Chemicals,Celanese,Chemicals,Chemicals,True,True
+f2025_413,Global Payments,global-payments,Business Services,Financial Data Services,Global Payments,Business Services,Financial Data Services,True,True
+f2025_414,News Corp.,news-corp,Media,"Publishing, Printing",News Corp.,Media,"Publishing, Printing",True,True
+f2025_415,Thor Industries,thor-industries,Motor Vehicles & Parts,Motor Vehicles & Parts,Thor Industries,Motor Vehicles & Parts,Motor Vehicles & Parts,True,True
+f2025_416,QVC Group,qurate-retail,Retailing,Internet Services and Retailing,QVC Group,Retailing,Internet Services and Retailing,True,True
+f2025_417,Icahn Enterprises,icahn-enterprises,Financials,Diversified Financials,Icahn Enterprises,Financials,Diversified Financials,True,True
+f2025_418,Constellation Brands,constellation-brands,"Food, Beverages & Tobacco",Beverages,Constellation Brands,"Food, Beverages & Tobacco",Beverages,True,True
+f2025_419,Quest Diagnostics,quest-diagnostics,Health Care,Health Care: Pharmacy and Other Services,Quest Diagnostics,Health Care,Health Care: Pharmacy and Other Services,True,True
+f2025_420,KLA,kla-tencor,Technology,Semiconductors and Other Electronic Components,KLA,Technology,Semiconductors and Other Electronic Components,True,True
+f2025_421,QXO Building Products,qxo-building-products,Wholesalers,Wholesalers: Diversified,QXO Building Products,Wholesalers,Wholesalers: Diversified,True,True
+f2025_422,APA,apache,Energy,"Mining, Crude-Oil Production",APA,Energy,"Mining, Crude-Oil Production",True,True
+f2025_423,Gold.com,a-mark-precious-metals,Wholesalers,Wholesalers: Diversified,Gold.com,Wholesalers,Wholesalers: Diversified,True,True
+f2025_424,Biogen,biogen,Health Care,Pharmaceuticals,Biogen,Health Care,Pharmaceuticals,True,True
+f2025_425,Campbell's,campbell-soup,"Food, Beverages & Tobacco",Food Consumer Products,Campbell's,"Food, Beverages & Tobacco",Food Consumer Products,True,True
+f2025_426,Concentrix,concentrix,Technology,Information Technology Services,Concentrix,Technology,Information Technology Services,True,True
+f2025_427,Cintas,cintas,Business Services,Diversified Outsourcing Services,Cintas,Business Services,Diversified Outsourcing Services,True,True
+f2025_428,SpartanNash,spartannash,Wholesalers,Wholesalers: Food and Grocery,SpartanNash,Wholesalers,Wholesalers: Food and Grocery,True,True
+f2025_429,Ace Hardware,ace-hardware-corporation,Wholesalers,Wholesalers: Diversified,Ace Hardware,Wholesalers,Wholesalers: Diversified,True,True
+f2025_430,Analog Devices,analog-devices,Technology,Semiconductors and Other Electronic Components,Analog Devices,Technology,Semiconductors and Other Electronic Components,True,True
+f2025_431,Eastman Chemical,eastman-chemical,Chemicals,Chemicals,Eastman Chemical,Chemicals,Chemicals,True,True
+f2025_432,Interactive Brokers Group,interactive-brokers-group,Financials,Securities,Interactive Brokers Group,Financials,Securities,True,True
+f2025_433,Regions Financial,regions-financial,Financials,Commercial Banks,Regions Financial,Financials,Commercial Banks,True,True
+f2025_434,JetBlue Airways,jetblue-airways,Transportation,Airlines,JetBlue Airways,Transportation,Airlines,True,True
+f2025_435,Zoetis,zoetis,Health Care,Pharmaceuticals,Zoetis,Health Care,Pharmaceuticals,True,True
+f2025_436,KeyCorp,keycorp,Financials,Commercial Banks,KeyCorp,Financials,Commercial Banks,True,True
+f2025_437,Oscar Health,oscar-health,Health Care,Health Care: Insurance and Managed Care,Oscar Health,Health Care,Health Care: Insurance and Managed Care,True,True
+f2025_438,Ovintiv,ovintiv,Energy,"Mining, Crude-Oil Production",Ovintiv,Energy,"Mining, Crude-Oil Production",True,True
+f2025_439,Seaboard,seaboard,"Food, Beverages & Tobacco",Food Production,Seaboard,"Food, Beverages & Tobacco",Food Production,True,True
+f2025_440,Hertz Global Holdings,hertz-global-holdings,Retailing,"Automotive Retailing, Services",Hertz Global Holdings,Retailing,"Automotive Retailing, Services",True,True
+f2025_441,Skechers U.S.A.,skechers-u-s-a,Apparel,Apparel,Skechers U.S.A.,Apparel,Apparel,True,True
+f2025_442,Optimum Communications,altice-usa,Telecommunications,Telecommunications,Optimum Communications,Telecommunications,Telecommunications,True,True
+f2025_443,NOV,national-oilwell-varco,Energy,"Oil and Gas Equipment, Services",NOV,Energy,"Oil and Gas Equipment, Services",True,True
+f2025_444,Graphic Packaging Holding,graphic-packaging-holding,Materials,"Packaging, Containers",Graphic Packaging Holding,Materials,"Packaging, Containers",True,True
+f2025_445,Avery Dennison,avery-dennison,Materials,"Packaging, Containers",Avery Dennison,Materials,"Packaging, Containers",True,True
+f2025_446,Equinix,equinix,Financials,Real estate,Equinix,Financials,Real estate,True,True
+f2025_447,Insight Enterprises,insight-enterprises,Technology,Information Technology Services,Insight Enterprises,Technology,Information Technology Services,True,True
+f2025_448,Sirius XM Holdings,sirius-xm-holdings,Media,Entertainment,Sirius XM Holdings,Media,Entertainment,True,True
+f2025_449,PVH,pvh,Apparel,Apparel,PVH,Apparel,Apparel,True,True
+f2025_450,CenterPoint Energy,centerpoint-energy,Energy,Utilities: Gas and Electric,CenterPoint Energy,Energy,Utilities: Gas and Electric,True,True
+f2025_451,WEC Energy Group,wec-energy-group,Energy,Utilities: Gas and Electric,WEC Energy Group,Energy,Utilities: Gas and Electric,True,True
+f2025_452,Xylem,xylem,Industrials,Industrial Machinery,Xylem,Industrials,Industrial Machinery,True,True
+f2025_453,Franklin Templeton,franklin-resources,Financials,Securities,Franklin Templeton,Financials,Securities,True,True
+f2025_454,PPL,ppl,Energy,Utilities: Gas and Electric,PPL,Energy,Utilities: Gas and Electric,True,True
+f2025_455,Workday,workday,Technology,Computer Software,Workday,Technology,Computer Software,True,True
+f2025_456,Dover,dover,Industrials,Industrial Machinery,Dover,Industrials,Industrial Machinery,True,True
+f2025_457,Packaging Corp. of America,packaging-corp-of-america,Materials,"Packaging, Containers",Packaging Corp. of America,Materials,"Packaging, Containers",True,True
+f2025_458,ABM Industries,abm-industries,Business Services,Diversified Outsourcing Services,ABM Industries,Business Services,Diversified Outsourcing Services,True,True
+f2025_459,Intuitive Surgical,intuitive-surgical,Health Care,Medical Products and Equipment,Intuitive Surgical,Health Care,Medical Products and Equipment,True,True
+f2025_460,American Financial Group,american-financial-group,Financials,Insurance: Property and Casualty (Stock),American Financial Group,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_461,Rockwell Automation,rockwell-automation,Industrials,"Electronics, Electrical Equip.",Rockwell Automation,Industrials,"Electronics, Electrical Equip.",True,True
+f2025_462,Solventum,solventum,Health Care,Medical Products and Equipment,Solventum,Health Care,Medical Products and Equipment,True,True
+f2025_463,Old Republic International,old-republic-international,Financials,Insurance: Property and Casualty (Stock),Old Republic International,Financials,Insurance: Property and Casualty (Stock),True,True
+f2025_464,Securian Financial Group,securian-financial-group,Financials,"Insurance: Life, Health (stock)",Securian Financial Group,Financials,"Insurance: Life, Health (stock)",True,True
+f2025_465,Prologis,prologis,Financials,Real estate,Prologis,Financials,Real estate,True,True
+f2025_466,J.M. Smucker,j-m-smucker,"Food, Beverages & Tobacco",Food Consumer Products,J.M. Smucker,"Food, Beverages & Tobacco",Food Consumer Products,True,True
+f2025_467,Taylor Morrison Home,taylor-morrison-home,Engineering & Construction,Homebuilders,Taylor Morrison Home,Engineering & Construction,Homebuilders,True,True
+f2025_468,XPO,xpo-logistics,Transportation,Transportation and Logistics,XPO,Transportation,Transportation and Logistics,True,True
+f2025_469,Voya Financial,voya-financial,Financials,Diversified Financials,Voya Financial,Financials,Diversified Financials,True,True
+f2025_470,Palo Alto Networks,palo-alto-networks,Technology,Network and Other Communications Equipment,Palo Alto Networks,Technology,Network and Other Communications Equipment,True,True
+f2025_471,Vertiv Holdings,vertiv-holdings,Industrials,"Electronics, Electrical Equip.",Vertiv Holdings,Industrials,"Electronics, Electrical Equip.",True,True
+f2025_472,Welltower,welltower,Financials,Real estate,Welltower,Financials,Real estate,True,True
+f2025_473,Foot Locker,foot-locker,Retailing,Specialty Retailers: Apparel,Foot Locker,Retailing,Specialty Retailers: Apparel,True,True
+f2025_474,Par Pacific Holdings,par-pacific-holdings,Energy,Petroleum Refining,Par Pacific Holdings,Energy,Petroleum Refining,True,True
+f2025_475,TransDigm Group,transdigm-group,Aerospace & Defense,Aerospace & Defense,TransDigm Group,Aerospace & Defense,Aerospace & Defense,True,True
+f2025_476,Commercial Metals,commercial-metals,Materials,Metals,Commercial Metals,Materials,Metals,True,True
+f2025_477,Post Holdings,post-holdings,"Food, Beverages & Tobacco",Food Consumer Products,Post Holdings,"Food, Beverages & Tobacco",Food Consumer Products,True,True
+f2025_478,Masco,masco,Household Products,"Home Equipment, Furnishings",Masco,Household Products,"Home Equipment, Furnishings",True,True
+f2025_479,Rush Enterprises,rush-enterprises,Retailing,"Automotive Retailing, Services",Rush Enterprises,Retailing,"Automotive Retailing, Services",True,True
+f2025_480,KBR,kbr,Technology,Information Technology Services,KBR,Technology,Information Technology Services,True,True
+f2025_481,Sprouts Farmers Market,sprouts-farmers-market,Food & Drug Stores,Food & Drug Stores,Sprouts Farmers Market,Food & Drug Stores,Food & Drug Stores,True,True
+f2025_482,Williams-Sonoma,williams-sonoma,Retailing,Specialty Retailers: Other,Williams-Sonoma,Retailing,Specialty Retailers: Other,True,True
+f2025_483,Zimmer Biomet Holdings,zimmer-biomet-holdings-3,Health Care,Medical Products and Equipment,Zimmer Biomet Holdings,Health Care,Medical Products and Equipment,True,True
+f2025_484,CACI International,caci-international,Technology,Information Technology Services,CACI International,Technology,Information Technology Services,True,True
+f2025_485,Microchip Technology,microchip-technology,Technology,Semiconductors and Other Electronic Components,Microchip Technology,Technology,Semiconductors and Other Electronic Components,True,True
+f2025_486,Watsco,watsco,Wholesalers,Wholesalers: Diversified,Watsco,Wholesalers,Wholesalers: Diversified,True,True
+f2025_487,Newell Brands,newell-brands,Household Products,"Home Equipment, Furnishings",Newell Brands,Household Products,"Home Equipment, Furnishings",True,True
+f2025_488,ARKO,arko,Retailing,Specialty Retailers: Other,ARKO,Retailing,Specialty Retailers: Other,True,True
+f2025_489,Sanmina,sanmina,Technology,Semiconductors and Other Electronic Components,Sanmina,Technology,Semiconductors and Other Electronic Components,True,True
+f2025_490,Electronic Arts,electronic-arts,Media,Entertainment,Electronic Arts,Media,Entertainment,True,True
+f2025_491,Yum Brands,yum-brands,"Hotels, Restaurants & Leisure",Food Services,Yum Brands,"Hotels, Restaurants & Leisure",Food Services,True,True
+f2025_492,Fastenal,fastenal,Wholesalers,Wholesalers: Diversified,Fastenal,Wholesalers,Wholesalers: Diversified,True,True
+f2025_493,CMS Energy,cms-energy,Energy,Utilities: Gas and Electric,CMS Energy,Energy,Utilities: Gas and Electric,True,True
+f2025_494,Monster Beverage,monster-beverage,"Food, Beverages & Tobacco",Beverages,Monster Beverage,"Food, Beverages & Tobacco",Beverages,True,True
+f2025_495,Endeavor Group Holdings,endeavor-group-holdings,Media,Entertainment,Endeavor Group Holdings,Media,Entertainment,True,True
+f2025_496,Science Applications International,science-applications-international,Technology,Information Technology Services,Science Applications International,Technology,Information Technology Services,True,True
+f2025_497,Core & Main,core-main,Wholesalers,Wholesalers: Diversified,Core & Main,Wholesalers,Wholesalers: Diversified,True,True
+f2025_498,Howmet Aerospace,arconic,Aerospace & Defense,Aerospace & Defense,Howmet Aerospace,Aerospace & Defense,Aerospace & Defense,True,True
+f2025_499,Ingredion,ingredion,"Food, Beverages & Tobacco",Food Production,Ingredion,"Food, Beverages & Tobacco",Food Production,True,True
+f2025_500,Vulcan Materials,vulcan-materials,Materials,"Building Materials, Glass",Vulcan Materials,Materials,"Building Materials, Glass",True,True

@@ -1,0 +1,74 @@
+field,meaning,missing
+pathway_id,pathway id; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+program_id,program id; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+program,program; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+factor,factor; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+target,target; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+scope,scope; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+mechanism,mechanism; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+eligibility,eligibility; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+eligibility_gate,eligibility gate; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+recommendation_status,recommendation status; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+recommendation,recommendation; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+effect_gap,effect gap; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+cost_detail,cost detail; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+horizon_years,horizon years; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+timing_detail,timing detail; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+evidence_ids,evidence ids; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+sources,sources; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+design_grade,design grade; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+alignment,alignment; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+authority,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
+metric_fit,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
+reach,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
+additionality,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
+delivery,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
+cost_capacity,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
+timing_persistence,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
+transferability,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
+estimate_status,estimate status; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+factor_in_r1,factor in r1; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+comparison_budget,comparison budget; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+source_block,source block; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+group_signal_id,group signal id; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+predictive_signal_population,predictive signal population; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+predictive_signal,predictive signal; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+signal_low,signal low; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+signal_high,signal high; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+signal_split_min,signal split min; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+signal_split_max,signal split max; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+positive_partitions,positive partitions; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+regional_stress_signal,regional stress signal; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+group_signal,group signal; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+group_low,group low; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+group_high,group high; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+raw_baseline,raw baseline; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+reference_sd,reference sd; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+delta_raw_low,"Signed original-unit net change; low/base/high are declared scenarios, not confidence limits",Blank means unestimated/not applicable; U is explicit qualitative unknown
+delta_raw_base,"Signed original-unit net change; low/base/high are declared scenarios, not confidence limits",Blank means unestimated/not applicable; U is explicit qualitative unknown
+delta_raw_high,"Signed original-unit net change; low/base/high are declared scenarios, not confidence limits",Blank means unestimated/not applicable; U is explicit qualitative unknown
+delta_transformed_low,delta transformed low; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+delta_transformed_base,delta transformed base; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+delta_transformed_high,delta transformed high; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+feasibility_low,Attainable transformed move / 99-development-metro population SD; only numerically populated for labeled assumption scenario,Blank means unestimated/not applicable; U is explicit qualitative unknown
+feasibility_base,Attainable transformed move / 99-development-metro population SD; only numerically populated for labeled assumption scenario,Blank means unestimated/not applicable; U is explicit qualitative unknown
+feasibility_high,Attainable transformed move / 99-development-metro population SD; only numerically populated for labeled assumption scenario,Blank means unestimated/not applicable; U is explicit qualitative unknown
+score_low,Research heuristic: positive held-out signal times standardized movement; conservative uses signal interval lower bound,Blank means unestimated/not applicable; U is explicit qualitative unknown
+score_base,Research heuristic: positive held-out signal times standardized movement; conservative uses signal interval lower bound,Blank means unestimated/not applicable; U is explicit qualitative unknown
+score_high,Research heuristic: positive held-out signal times standardized movement; conservative uses signal interval lower bound,Blank means unestimated/not applicable; U is explicit qualitative unknown
+conservative_score_base,Research heuristic: positive held-out signal times standardized movement; conservative uses signal interval lower bound,Blank means unestimated/not applicable; U is explicit qualitative unknown
+public_cost_pv_2026_usd,public cost pv 2026 usd; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+credited_job_capacity,credited job capacity; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+attainable_change_units,attainable change units; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+capacity_ceiling_note,capacity ceiling note; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+comparison_set,comparison set; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+rank_min,Blank when cross-program ranking unidentified; no rank assigned to unknown effects or singleton comparison,Blank means unestimated/not applicable; U is explicit qualitative unknown
+rank_max,Blank when cross-program ranking unidentified; no rank assigned to unknown effects or singleton comparison,Blank means unestimated/not applicable; U is explicit qualitative unknown
+top_three_frequency,Blank when cross-program ranking unidentified; no rank assigned to unknown effects or singleton comparison,Blank means unestimated/not applicable; U is explicit qualitative unknown
+ranking_stability,ranking stability; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+beneficial_direction,beneficial direction; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+announced_opportunities,announced opportunities; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+announced_award_nominal_usd,announced award nominal usd; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+award_price_year,award price year; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+capacity_soc,capacity soc; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+announced_participants,announced participants; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown

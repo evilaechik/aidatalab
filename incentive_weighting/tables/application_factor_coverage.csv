@@ -1,0 +1,43 @@
+feature,source_block,policy_role,linked_pathways,treatment
+log_msa_private_employment,Scale and growth,predictive_context,L01;L12;L15;L16;L19;R01;R03,Program-specific assessment in final table
+log_msa_population,Scale and growth,predictive_context,R04,Program-specific assessment in final table
+log_msa_gdp,Scale and growth,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
+msa_private_employment_growth_q4_2023_2024,Scale and growth,indirect_outcome_proxy,,Retained predictive/segmentation context; no independently established policy effect
+msa_population_growth_2023_2024,Scale and growth,indirect_outcome_proxy,,Retained predictive/segmentation context; no independently established policy effect
+bachelors_plus_share_2024,Education,proxy_mismatch,L11,Program-specific assessment in final table
+log_median_household_income,Household costs and access,indirect_outcome_proxy,,Retained predictive/segmentation context; no independently established policy effect
+log_median_gross_rent,Household costs and access,proxy_mismatch,L03,Program-specific assessment in final table
+transit_commute_share_2024,Household costs and access,indirect_outcome_proxy,L06,Program-specific assessment in final table
+regional_price_parity_2024,Household costs and access,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
+log_msa_private_average_pay,Pay levels and relative wages,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
+private_establishments_per_1000_jobs,Employer establishment density,conditional_mechanism_proxy,L05;L07;L08,Program-specific assessment in final table
+cbp_manufacturing_share_2023,Industry structure,conditional_mechanism_proxy,L04,Program-specific assessment in final table
+cbp_retail_share_2023,Industry structure,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
+cbp_transport_warehousing_share_2023,Industry structure,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
+cbp_information_share_2023,Industry structure,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
+cbp_finance_insurance_share_2023,Industry structure,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
+cbp_professional_technical_share_2023,Industry structure,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
+cbp_health_social_share_2023,Industry structure,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
+soc_management_jobs_per_1000,Occupational job composition,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
+soc_management_wage_us_relative,Pay levels and relative wages,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
+soc_business_financial_jobs_per_1000,Occupational job composition,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
+soc_business_financial_wage_us_relative,Pay levels and relative wages,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
+soc_computer_math_jobs_per_1000,Occupational job composition,conditional_mechanism_proxy,L10;L13;L14,Program-specific assessment in final table
+soc_computer_math_wage_us_relative,Pay levels and relative wages,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
+soc_architecture_engineering_jobs_per_1000,Occupational job composition,conditional_mechanism_proxy,L09,Program-specific assessment in final table
+soc_architecture_engineering_wage_us_relative,Pay levels and relative wages,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
+soc_legal_jobs_per_1000,Occupational job composition,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
+soc_legal_wage_us_relative,Pay levels and relative wages,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
+soc_office_admin_jobs_per_1000,Occupational job composition,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
+soc_office_admin_wage_us_relative,Pay levels and relative wages,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
+log_company_revenue,Company context,segmentation_or_control,,Retained predictive/segmentation context; no independently established policy effect
+log_company_workforce,Company context,segmentation_or_control,,Retained predictive/segmentation context; no independently established policy effect
+company_broad_industry,Company context,segmentation_or_control,,Retained predictive/segmentation context; no independently established policy effect
+ownership_listing_type_2025,Company context,segmentation_or_control,,Retained predictive/segmentation context; no independently established policy effect
+tech_x_computer_math_intensity,Derived interactions,inherit_underlying_pathway,,Dependent interaction; no independent weight
+financials_x_finance_share,Derived interactions,inherit_underlying_pathway,,Dependent interaction; no independent weight
+health_care_x_health_share,Derived interactions,inherit_underlying_pathway,,Dependent interaction; no independent weight
+industrial_x_manufacturing_share,Derived interactions,inherit_underlying_pathway,,Dependent interaction; no independent weight
+cbp_management_employment_share_2023,Management-company industry,conditional_mechanism_proxy,L18,Program-specific assessment in final table
+bds_establishment_entry_rate_2023,Business dynamics,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
+bds_establishment_exit_rate_2023,Business dynamics,conditional_mechanism_proxy,L17,Program-specific assessment in final table

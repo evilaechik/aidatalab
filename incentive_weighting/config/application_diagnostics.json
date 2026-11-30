@@ -1,0 +1,487 @@
+{
+  "protocol_sha256": "3212856b877ba0bd63903e2ef3ce01dcb7759b641b3239274e42b47a4e7b0edb",
+  "specs": [
+    {
+      "signal_id": "G01",
+      "signal_type": "domain",
+      "name": "Business dynamics",
+      "entity": "regional",
+      "fields": [
+        "bds_establishment_entry_rate_2023",
+        "bds_establishment_exit_rate_2023"
+      ]
+    },
+    {
+      "signal_id": "G02",
+      "signal_type": "domain",
+      "name": "Company context",
+      "entity": "company",
+      "fields": [
+        "log_company_revenue",
+        "log_company_workforce",
+        "company_broad_industry",
+        "ownership_listing_type_2025"
+      ]
+    },
+    {
+      "signal_id": "G03",
+      "signal_type": "domain",
+      "name": "Education",
+      "entity": "regional",
+      "fields": [
+        "bachelors_plus_share_2024"
+      ]
+    },
+    {
+      "signal_id": "G04",
+      "signal_type": "domain",
+      "name": "Employer establishment density",
+      "entity": "regional",
+      "fields": [
+        "private_establishments_per_1000_jobs"
+      ]
+    },
+    {
+      "signal_id": "G05",
+      "signal_type": "domain",
+      "name": "Household costs and access",
+      "entity": "regional",
+      "fields": [
+        "log_median_household_income",
+        "log_median_gross_rent",
+        "transit_commute_share_2024",
+        "regional_price_parity_2024"
+      ]
+    },
+    {
+      "signal_id": "G06",
+      "signal_type": "domain",
+      "name": "Industry structure",
+      "entity": "regional",
+      "fields": [
+        "cbp_manufacturing_share_2023",
+        "cbp_retail_share_2023",
+        "cbp_transport_warehousing_share_2023",
+        "cbp_information_share_2023",
+        "cbp_finance_insurance_share_2023",
+        "cbp_professional_technical_share_2023",
+        "cbp_health_social_share_2023"
+      ]
+    },
+    {
+      "signal_id": "G07",
+      "signal_type": "domain",
+      "name": "Management-company industry",
+      "entity": "regional",
+      "fields": [
+        "cbp_management_employment_share_2023"
+      ]
+    },
+    {
+      "signal_id": "G08",
+      "signal_type": "domain",
+      "name": "Occupational job composition",
+      "entity": "regional",
+      "fields": [
+        "soc_management_jobs_per_1000",
+        "soc_business_financial_jobs_per_1000",
+        "soc_computer_math_jobs_per_1000",
+        "soc_architecture_engineering_jobs_per_1000",
+        "soc_legal_jobs_per_1000",
+        "soc_office_admin_jobs_per_1000"
+      ]
+    },
+    {
+      "signal_id": "G09",
+      "signal_type": "domain",
+      "name": "Pay levels and relative wages",
+      "entity": "regional",
+      "fields": [
+        "log_msa_private_average_pay",
+        "soc_management_wage_us_relative",
+        "soc_business_financial_wage_us_relative",
+        "soc_computer_math_wage_us_relative",
+        "soc_architecture_engineering_wage_us_relative",
+        "soc_legal_wage_us_relative",
+        "soc_office_admin_wage_us_relative"
+      ]
+    },
+    {
+      "signal_id": "G10",
+      "signal_type": "domain",
+      "name": "Scale and growth",
+      "entity": "regional",
+      "fields": [
+        "log_msa_private_employment",
+        "log_msa_population",
+        "log_msa_gdp",
+        "msa_private_employment_growth_q4_2023_2024",
+        "msa_population_growth_2023_2024"
+      ]
+    },
+    {
+      "signal_id": "log_msa_private_employment",
+      "signal_type": "factor",
+      "name": "log_msa_private_employment",
+      "entity": "regional",
+      "fields": [
+        "log_msa_private_employment"
+      ]
+    },
+    {
+      "signal_id": "log_msa_population",
+      "signal_type": "factor",
+      "name": "log_msa_population",
+      "entity": "regional",
+      "fields": [
+        "log_msa_population"
+      ]
+    },
+    {
+      "signal_id": "log_msa_gdp",
+      "signal_type": "factor",
+      "name": "log_msa_gdp",
+      "entity": "regional",
+      "fields": [
+        "log_msa_gdp"
+      ]
+    },
+    {
+      "signal_id": "msa_private_employment_growth_q4_2023_2024",
+      "signal_type": "factor",
+      "name": "msa_private_employment_growth_q4_2023_2024",
+      "entity": "regional",
+      "fields": [
+        "msa_private_employment_growth_q4_2023_2024"
+      ]
+    },
+    {
+      "signal_id": "msa_population_growth_2023_2024",
+      "signal_type": "factor",
+      "name": "msa_population_growth_2023_2024",
+      "entity": "regional",
+      "fields": [
+        "msa_population_growth_2023_2024"
+      ]
+    },
+    {
+      "signal_id": "bachelors_plus_share_2024",
+      "signal_type": "factor",
+      "name": "bachelors_plus_share_2024",
+      "entity": "regional",
+      "fields": [
+        "bachelors_plus_share_2024"
+      ]
+    },
+    {
+      "signal_id": "log_median_household_income",
+      "signal_type": "factor",
+      "name": "log_median_household_income",
+      "entity": "regional",
+      "fields": [
+        "log_median_household_income"
+      ]
+    },
+    {
+      "signal_id": "log_median_gross_rent",
+      "signal_type": "factor",
+      "name": "log_median_gross_rent",
+      "entity": "regional",
+      "fields": [
+        "log_median_gross_rent"
+      ]
+    },
+    {
+      "signal_id": "transit_commute_share_2024",
+      "signal_type": "factor",
+      "name": "transit_commute_share_2024",
+      "entity": "regional",
+      "fields": [
+        "transit_commute_share_2024"
+      ]
+    },
+    {
+      "signal_id": "regional_price_parity_2024",
+      "signal_type": "factor",
+      "name": "regional_price_parity_2024",
+      "entity": "regional",
+      "fields": [
+        "regional_price_parity_2024"
+      ]
+    },
+    {
+      "signal_id": "log_msa_private_average_pay",
+      "signal_type": "factor",
+      "name": "log_msa_private_average_pay",
+      "entity": "regional",
+      "fields": [
+        "log_msa_private_average_pay"
+      ]
+    },
+    {
+      "signal_id": "private_establishments_per_1000_jobs",
+      "signal_type": "factor",
+      "name": "private_establishments_per_1000_jobs",
+      "entity": "regional",
+      "fields": [
+        "private_establishments_per_1000_jobs"
+      ]
+    },
+    {
+      "signal_id": "cbp_manufacturing_share_2023",
+      "signal_type": "factor",
+      "name": "cbp_manufacturing_share_2023",
+      "entity": "regional",
+      "fields": [
+        "cbp_manufacturing_share_2023"
+      ]
+    },
+    {
+      "signal_id": "cbp_retail_share_2023",
+      "signal_type": "factor",
+      "name": "cbp_retail_share_2023",
+      "entity": "regional",
+      "fields": [
+        "cbp_retail_share_2023"
+      ]
+    },
+    {
+      "signal_id": "cbp_transport_warehousing_share_2023",
+      "signal_type": "factor",
+      "name": "cbp_transport_warehousing_share_2023",
+      "entity": "regional",
+      "fields": [
+        "cbp_transport_warehousing_share_2023"
+      ]
+    },
+    {
+      "signal_id": "cbp_information_share_2023",
+      "signal_type": "factor",
+      "name": "cbp_information_share_2023",
+      "entity": "regional",
+      "fields": [
+        "cbp_information_share_2023"
+      ]
+    },
+    {
+      "signal_id": "cbp_finance_insurance_share_2023",
+      "signal_type": "factor",
+      "name": "cbp_finance_insurance_share_2023",
+      "entity": "regional",
+      "fields": [
+        "cbp_finance_insurance_share_2023"
+      ]
+    },
+    {
+      "signal_id": "cbp_professional_technical_share_2023",
+      "signal_type": "factor",
+      "name": "cbp_professional_technical_share_2023",
+      "entity": "regional",
+      "fields": [
+        "cbp_professional_technical_share_2023"
+      ]
+    },
+    {
+      "signal_id": "cbp_health_social_share_2023",
+      "signal_type": "factor",
+      "name": "cbp_health_social_share_2023",
+      "entity": "regional",
+      "fields": [
+        "cbp_health_social_share_2023"
+      ]
+    },
+    {
+      "signal_id": "soc_management_jobs_per_1000",
+      "signal_type": "factor",
+      "name": "soc_management_jobs_per_1000",
+      "entity": "regional",
+      "fields": [
+        "soc_management_jobs_per_1000"
+      ]
+    },
+    {
+      "signal_id": "soc_management_wage_us_relative",
+      "signal_type": "factor",
+      "name": "soc_management_wage_us_relative",
+      "entity": "regional",
+      "fields": [
+        "soc_management_wage_us_relative"
+      ]
+    },
+    {
+      "signal_id": "soc_business_financial_jobs_per_1000",
+      "signal_type": "factor",
+      "name": "soc_business_financial_jobs_per_1000",
+      "entity": "regional",
+      "fields": [
+        "soc_business_financial_jobs_per_1000"
+      ]
+    },
+    {
+      "signal_id": "soc_business_financial_wage_us_relative",
+      "signal_type": "factor",
+      "name": "soc_business_financial_wage_us_relative",
+      "entity": "regional",
+      "fields": [
+        "soc_business_financial_wage_us_relative"
+      ]
+    },
+    {
+      "signal_id": "soc_computer_math_jobs_per_1000",
+      "signal_type": "factor",
+      "name": "soc_computer_math_jobs_per_1000",
+      "entity": "regional",
+      "fields": [
+        "soc_computer_math_jobs_per_1000"
+      ]
+    },
+    {
+      "signal_id": "soc_computer_math_wage_us_relative",
+      "signal_type": "factor",
+      "name": "soc_computer_math_wage_us_relative",
+      "entity": "regional",
+      "fields": [
+        "soc_computer_math_wage_us_relative"
+      ]
+    },
+    {
+      "signal_id": "soc_architecture_engineering_jobs_per_1000",
+      "signal_type": "factor",
+      "name": "soc_architecture_engineering_jobs_per_1000",
+      "entity": "regional",
+      "fields": [
+        "soc_architecture_engineering_jobs_per_1000"
+      ]
+    },
+    {
+      "signal_id": "soc_architecture_engineering_wage_us_relative",
+      "signal_type": "factor",
+      "name": "soc_architecture_engineering_wage_us_relative",
+      "entity": "regional",
+      "fields": [
+        "soc_architecture_engineering_wage_us_relative"
+      ]
+    },
+    {
+      "signal_id": "soc_legal_jobs_per_1000",
+      "signal_type": "factor",
+      "name": "soc_legal_jobs_per_1000",
+      "entity": "regional",
+      "fields": [
+        "soc_legal_jobs_per_1000"
+      ]
+    },
+    {
+      "signal_id": "soc_legal_wage_us_relative",
+      "signal_type": "factor",
+      "name": "soc_legal_wage_us_relative",
+      "entity": "regional",
+      "fields": [
+        "soc_legal_wage_us_relative"
+      ]
+    },
+    {
+      "signal_id": "soc_office_admin_jobs_per_1000",
+      "signal_type": "factor",
+      "name": "soc_office_admin_jobs_per_1000",
+      "entity": "regional",
+      "fields": [
+        "soc_office_admin_jobs_per_1000"
+      ]
+    },
+    {
+      "signal_id": "soc_office_admin_wage_us_relative",
+      "signal_type": "factor",
+      "name": "soc_office_admin_wage_us_relative",
+      "entity": "regional",
+      "fields": [
+        "soc_office_admin_wage_us_relative"
+      ]
+    },
+    {
+      "signal_id": "log_company_revenue",
+      "signal_type": "factor",
+      "name": "log_company_revenue",
+      "entity": "company",
+      "fields": [
+        "log_company_revenue"
+      ]
+    },
+    {
+      "signal_id": "log_company_workforce",
+      "signal_type": "factor",
+      "name": "log_company_workforce",
+      "entity": "company",
+      "fields": [
+        "log_company_workforce"
+      ]
+    },
+    {
+      "signal_id": "company_broad_industry",
+      "signal_type": "factor",
+      "name": "company_broad_industry",
+      "entity": "company",
+      "fields": [
+        "company_broad_industry"
+      ]
+    },
+    {
+      "signal_id": "ownership_listing_type_2025",
+      "signal_type": "factor",
+      "name": "ownership_listing_type_2025",
+      "entity": "company",
+      "fields": [
+        "ownership_listing_type_2025"
+      ]
+    },
+    {
+      "signal_id": "cbp_management_employment_share_2023",
+      "signal_type": "factor",
+      "name": "cbp_management_employment_share_2023",
+      "entity": "regional",
+      "fields": [
+        "cbp_management_employment_share_2023"
+      ]
+    },
+    {
+      "signal_id": "bds_establishment_entry_rate_2023",
+      "signal_type": "factor",
+      "name": "bds_establishment_entry_rate_2023",
+      "entity": "regional",
+      "fields": [
+        "bds_establishment_entry_rate_2023"
+      ]
+    },
+    {
+      "signal_id": "bds_establishment_exit_rate_2023",
+      "signal_type": "factor",
+      "name": "bds_establishment_exit_rate_2023",
+      "entity": "regional",
+      "fields": [
+        "bds_establishment_exit_rate_2023"
+      ]
+    }
+  ],
+  "permutations_per_fold": 30,
+  "partitions": [
+    "provided",
+    "random_1",
+    "random_2",
+    "random_3",
+    "random_4",
+    "random_5",
+    "region_block"
+  ],
+  "seed": 20261128,
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "baseline": "FULL_RAW",
+  "retrained_models": 0
+}

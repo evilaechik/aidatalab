@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checks": 758,
+  "failed": [],
+  "existing_artifacts_checked": 244,
+  "new_fits": 0,
+  "scope": "Computational/source integrity, not causal effectiveness or independent expert review"
+}

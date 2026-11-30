@@ -1,0 +1,9 @@
+method,eligible,practical_improvement,negative_paired_interval,four_partition_wins,log_loss_not_worse,geographic_stress_not_much_worse
+FULL_SIGMOID,False,False,False,False,False,True
+FULL_SIZE,False,False,False,False,False,True
+NO_MANAGEMENT_RAW,False,False,False,False,False,True
+NO_MANAGEMENT_SIGMOID,False,False,False,False,False,False
+NO_MANAGEMENT_SIZE,False,False,False,False,False,False
+NO_RATES_RAW,False,False,True,True,True,True
+NO_RATES_SIGMOID,False,False,False,False,True,True
+NO_RATES_SIZE,False,False,False,False,False,True

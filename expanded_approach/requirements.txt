@@ -1,0 +1,2 @@
+-r ../study_1/requirements-training.txt
+openpyxl==3.1.5

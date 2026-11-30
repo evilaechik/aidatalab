@@ -1,0 +1,34 @@
+company_id,company,industry,company_broad_industry,publisher_reported_location,publisher_hq_cbsa,atlanta_observed_review,top10_expected_review,special_role_or_taxonomy_review,hq_primary_source_reviewed,taxonomy_review
+f2025_001,Walmart,General Merchandisers,Retailing,"Bentonville, Ark.",22220,False,True,False,False,Matched retained Fortune 2025 sector and detailed industry
+f2025_002,Amazon,Internet Services and Retailing,Retailing,Seattle,42660,False,True,True,False,Matched retained Fortune 2025 sector and detailed industry
+f2025_003,UnitedHealth Group,Health Care: Insurance and Managed Care,Health Care,"Eden Prairie, Minn.",33460,False,True,False,False,Matched retained Fortune 2025 sector and detailed industry
+f2025_004,Apple,"Computers, Office Equipment",Technology,"Cupertino, Calif.",41940,False,True,False,False,Matched retained Fortune 2025 sector and detailed industry
+f2025_005,CVS Health,Health Care: Pharmacy and Other Services,Health Care,"Woonsocket, R.I.",39300,False,True,False,False,Matched retained Fortune 2025 sector and detailed industry
+f2025_006,Berkshire Hathaway,Insurance: Property and Casualty (Stock),Financials,Omaha,36540,False,True,False,False,Matched retained Fortune 2025 sector and detailed industry
+f2025_007,Alphabet,Internet Services and Retailing,Technology,"Mountain View, Calif.",41940,False,True,False,False,Matched retained Fortune 2025 sector and detailed industry
+f2025_008,Exxon Mobil Holdings,Petroleum Refining,Energy,"Spring, Texas",26420,False,True,False,False,Matched retained Fortune 2025 sector and detailed industry
+f2025_009,McKesson,Wholesalers: Health Care,Health Care,"Irving, Texas",19100,False,True,False,False,Matched retained Fortune 2025 sector and detailed industry
+f2025_010,Cencora,Wholesalers: Health Care,Health Care,"Conshohocken, Pa.",37980,False,True,False,False,Matched retained Fortune 2025 sector and detailed industry
+f2025_024,Home Depot,Specialty Retailers: Other,Retailing,Atlanta,12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_047,UPS,"Mail, Package, and Freight Delivery",Transportation,Atlanta,12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_070,Delta Air Lines,Airlines,Transportation,Atlanta,12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_097,Coca-Cola,Beverages,"Food, Beverages & Tobacco",Atlanta,12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_101,Uber Technologies,Internet Services and Retailing,Technology,San Francisco,41860,False,False,True,False,Matched retained Fortune 2025 sector and detailed industry
+f2025_104,Thermo Fisher Scientific,"Scientific,Photographic and  Control Equipment",Technology,"Waltham, Mass.",14460,False,False,True,False,Matched retained Fortune 2025 sector and detailed industry
+f2025_136,GuideWell Mutual Holding,Health Care: Insurance and Managed Care,Financials,Jacksonville,27260,False,False,True,False,Matched retained Fortune 2025 sector and detailed industry
+f2025_161,Southern,Utilities: Gas and Electric,Energy,Atlanta,12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_166,Kraft Heinz,Food Consumer Products,"Food, Beverages & Tobacco",Chicago,16980,False,False,True,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_179,Block,Financial Data Services,Business Services,Oakland,41860,False,False,True,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_187,Genuine Parts,Wholesalers: Diversified,Wholesalers,Atlanta,12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_229,PulteGroup,Homebuilders,Engineering & Construction,Atlanta,12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_242,Asbury Automotive Group,"Automotive Retailing, Services",Retailing,"Duluth, Ga.",12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_346,Norfolk Southern,Railroads,Transportation,Atlanta,12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_356,Assurant,Insurance: Property and Casualty (Stock),Financials,Atlanta,12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_361,Intercontinental Exchange,Securities,Financials,Atlanta,12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_364,AGCO,Construction and Farm Machinery,Industrials,"Duluth, Ga.",12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_401,Lululemon athletica,Specialty Retailers: Apparel,Retailing,"Sumner, Wash.",42660,False,False,True,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_407,Autoliv,Motor Vehicles & Parts,Motor Vehicles & Parts,"Auburn Hills, Mich.",19820,False,False,True,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_413,Global Payments,Financial Data Services,Business Services,Atlanta,12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_416,QVC Group,Internet Services and Retailing,Retailing,"Englewood, Colo.",19740,False,False,True,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_444,Graphic Packaging Holding,"Packaging, Containers",Materials,Atlanta,12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
+f2025_487,Newell Brands,"Home Equipment, Furnishings",Household Products,Atlanta,12060,True,False,False,True,Matched retained Fortune 2025 sector and detailed industry
