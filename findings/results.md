@@ -1,12 +1,12 @@
 # Results and application
 
-Compiled 29 November 2026. Analytical results and program-source reviews are the completed 28 November 2026 snapshot; this document does not represent a new data collection or model run. See [process.md](process.md) for the study sequence and [Deliverable 1](deliverables/deliverable_1_incentive_direction_recommendations.html) for the detailed recommendation table.
+Updated 30 November 2026. Metro benchmarking, sector validation and saved predictive diagnostics remain the completed November 28 snapshot. The program-scoring overlay and official-source review were revised on November 30. See [process.md](process.md) and the [two-deliverable catalog](deliverables/README.md).
 
 ## Overall conclusion
 
 The study provides an evidence-informed framework for prioritizing incentive directions by combining predictive relevance with program mechanisms, eligibility and practical constraints. It can help Invest Atlanta focus program development, staff attention and evaluation on plausible pathways.
 
-Expanded R1 FULL_RAW is the preferred HQ benchmark. It improves prediction across comparison metros and does not establish an overall Atlanta HQ shortage. The program assessment produces conditional incentive directions, but the reviewed evidence does not yet support empirical numerical Atlanta feasibility weights, a reliable cross-program ranking, or a spending allocation. Predictive relevance and a plausible mechanism are useful prioritization evidence; neither establishes an incentive's causal return.
+Expanded R1 FULL_RAW is the preferred HQ benchmark. It improves prediction across comparison metros and does not establish an overall Atlanta HQ shortage. The updated program assessment produces normalized quantitative priorities using documented qualitative feasibility scores. These support conditional relative incentive directions under an explicit rubric; they remain analyst indices, rather than empirical success rates, causal effect estimates or spending allocations. Predictive relevance and a feasible mechanism do not establish an incentive's causal return.
 
 ## Research question and measurement
 
@@ -16,7 +16,7 @@ The broader question is: **Where is Atlanta lagging in attracting and retaining 
 | --- | --- | --- |
 | Atlanta's comparative position | A validated spatial benchmark of selected Fortune HQ locations, including sector uncertainty | Assess apparent gaps relative to prediction error before treating them as targets |
 | Conditions associated with HQ presence | Held-out predictive diagnostics identify useful regional information | Use this information to screen policy mechanisms while establishing manipulability separately |
-| Feasible incentive directions | Named program-to-factor pathways, evidence assessments and eligibility/cost conditions | Develop and evaluate a qualitative shortlist; obtain program effects before assigning precise ranks or budgets |
+| Feasible incentive directions | Source-traceable feasibility indices and normalized practical priorities | Use conditional index rankings and sensitivity to guide incentive directions; obtain empirical effects and full costs before causal spending claims |
 
 The final dataset contains **498 eligible companies across 100 metros**, including Atlanta: 49,800 company–metro rows and 42 raw inputs (34 regional indicators, four company characteristics and four derived interactions). Development excludes Atlanta and comprises 99 metros, 49,302 rows and 447 selected HQ positives. The enlarged frame contains 462 positives including Atlanta's 15. Firms with selected HQs outside the frame retain within-frame zeros; Lululemon and Autoliv remain excluded from supervised comparison throughout.
 
@@ -97,67 +97,105 @@ The scored population above is original49, while shuffles draw from all metros i
 
 ## Incentive feasibility and program connections
 
-The assessment unit is **program × exact measured factor × target business function/population × geography × public cost × horizon**. The same factor can have different feasibility under different programs. The eight dimensions are authority, metric fit, reach, additionality, delivery, cost/capacity, timing/persistence and transferability. Ordinal 0–3/U judgments organize the evidence; they are not averaged into success probabilities. Design quality and relevance to the local measurement remain separate.
+Version 2 implements the revised quantitative approach: **predictive strength → program-to-factor feasibility → relative practical incentive priority**. Metro outcomes, model selection, fits and probabilities remain unchanged. The earlier empirical-effect-only application is archived with original paths and hashes.
 
-The initial research covered all 42 inputs, 11 program pathways and 27 primary-source references. The application registered 16 additional source records, including refreshed/overlapping references, and populated 16 extraction records; these are not 16 independent new studies. One analyst performed extraction and a consistency pass. No independent second reviewer is claimed.
+The unit is program × exact factor × eligible population/function × geography × public cost × horizon. The base scenario includes City delivery and named state/workforce partners, a five-year horizon and a $1m-PV planning envelope. That envelope is a scoring convention, not a purchased dose or actual appropriation. City-led alternatives are reported separately; full contractual liabilities and partner costs still need project records.
 
-Where an effect can be defensibly translated, feasibility is the absolute transformed change divided by the observed standard deviation across the 99 development metros. Signed original-unit change stays visible. The proposed investigation index is:
+### Scoring method
 
-`max(0, held-out predictive importance) × attainable standardized change`
+Eight dimensions—authority, metric fit, reach, additionality, delivery, cost/capacity, timing/persistence and transferability—receive documented 0–3 ratings. Each has equal base weight, with four alternative weight vectors tested. The source set is standardized: Invest Atlanta official toolkit/rules and related award notices; TCSG training rules; DCA/DOR credit rules and a government JTC evaluation. There are ten program/evaluation source records plus one methodological reference. They supply facts, not percentages.
 
-This is a prioritization heuristic, not a marginal HQ response, success probability or return per dollar. Missing evidence stays unknown; only a specific failed eligibility gate receives zero. No PCA, coefficient modification, feature multiplier, class/sample weighting or model refitting was used for the incentive application. [Assessment protocol](../incentive_weighting/APPLICATION_PROTOCOL.md), [evidence and limits](../incentive_weighting/APPLICATION_EVIDENCE.md)
+For the 38 original source factors:
 
-### Final recommendation table
+`P_j = 100 * max(I_j,0) / sum_k max(I_k,0)`
 
-Deliverable 1 contains **23 program-to-factor pathways covering 17 program IDs**: 19 local/scoped cases and four external references. Some programs have multiple rows for different factors or populations.
+`F_jp = 100 * G_jp * sum_d a_d*(s_jpd/3)`
 
-| Recommendation label | Rows | Meaning |
-| --- | ---: | --- |
-| Conditional direction | 13 | Plausible intervention route with explicit evidence, eligibility or implementation conditions |
-| Insufficient evidence | 4 | The proposed program-to-measurement link cannot yet support a recommendation |
-| Ineligible/currently unavailable | 2 | Specific recipient or current-availability gate fails |
-| External reference | 4 | Useful evaluation/design example outside Atlanta's delivery authority |
-| Supported direction | 0 | No local pathway meets all frozen requirements for this stronger label |
+`F_j = highest complete eligible program-pathway index in the declared scope`
 
-Each row details the program/factor mechanism, predictive signal and interval, attainable low/base/high changes, evidence strength/alignment, all eight dimensions, eligibility, cost/horizon, investigation index, recommendation conditions and ranking stability. The table's practical contribution is a transparent qualitative shortlist, with unsupported connections and remaining evidence needs exposed.
+`A_j = P_j * F_j / 100`
 
-Conditional directions include employer-linked technical training and placements, direct site/property-cost support, eligible employer/site creation, and documented at-risk-employer retention. The startup waiver can be considered for qualifying small employers but does not fit Fortune parents directly. A legacy HQ credit is excluded for new forward awards under the reviewed availability notice. Austin, NYCIDA and Tulsa are external design/evaluation references.
+`W_j = 100 * A_j / sum_k A_k`
 
-Program inputs must match the measurement. Training certificates are not bachelor's degrees; placements need not be new occupied regional jobs; commercial occupancy relief is not residential median rent; and a suburb-to-City relocation may leave the MSA total unchanged. Site costs can be evaluated directly alongside R1 where the existing macro inputs do not represent the mechanism.
+P is the normalized predictive-strength share; F is a qualitative feasibility index; A is the unnormalized combined score; W is the normalized practical-priority share. P and W each total 100%. F does not need to total 100 and is not a probability or fraction of the factor moved. Raw negative importance and uncertainty remain visible. Numerical dust <=1e-12 receives no positive share. The four derived interactions inherit their parents rather than receiving independent percentages.
 
-### Numerical scenario and ranking limits
+Specific mechanism/availability/recipient failures have zero gates. Legal authority to award funds does not imply direct control over a metro factor. A measured or contracted intermediate with an explicit denominator equation can earn fit 2, without claiming its net additional effect is known. A plausible indirect connection earns 1; a different measurement or unidentified mechanism earns 0. Additionality 1 remains weak: the counterfactual is unresolved. Unknown dimensions cannot be dropped and remaining weights renormalized. Low/base/high criterion values are assessment scenarios, not effect intervals.
 
-No reviewed local pathway met every requirement for an **empirical numerical feasibility estimate**. One separately labeled Georgia state-Opportunity-Zone job-credit scenario uses assumptions from a published government appraisal and explicit planning conventions:
+All tied highest-scoring programs are retained. Lowest-ID display tie-breaking is not evidence of superiority. Program scores are not added, and multiple factor links do not generate multiple independent budget allocations. These are factor-direction indices using correlated model information, not an optimal program portfolio.
 
-| Planning component | Value / assumption |
-| --- | --- |
-| Budget and cost convention | $1m present-value envelope in constant 2026 dollars; assumed $100,000 reserve and 3% real discount rate |
-| Credit dose | $3,500 annually per eligible job for five maintained years, modeled as a flat real dose |
-| Discrete credited-job capacity | 56 gross credited jobs; approximately $997,623 scenario public cost |
-| Additionality assumptions | 0% no-additionality stress; 5% base and 11.4% high from the government appraisal |
-| Low / base / high additional sustained MSA jobs | **0 / 2.8 / 6.384**, conditional on full MSA capture and persistence |
-| Low / base / high standardized factor change | Approximately **0 / 1.29e-6 / 2.93e-6** development-metro SD |
-| Sensitivity | 243 cases varying additionality, discounting, horizon, MSA capture and persistence |
+### Scope, evidence and coverage
 
-These are assumption-based scenario outcomes, not an observed Atlanta/OZ causal effect, confidence bounds or a count of HQs attracted. The reserve, timing, flat real dose and capture/persistence assumptions require actual project records before practical use. All five years of credit liabilities remain charged even for three-year outcome scenarios. Unquantified adverse, displacement and opportunity-cost effects remain unresolved.
+The updated register contains **100 candidate pathways across 13 programs**, including 67 passing conditional mechanism/availability gates and 33 excluded routes. It audits **800 dimension judgments** with source IDs and a rationale for each. Of the 38 source factors, 20 have a conditionally modeled route; all 42 raw inputs remain accounted for. Two additional direct project measures are evaluated outside R1.
 
-Atlanta training announcements provide real award and capacity anchors: TAG-ED and Techbridge each have a $300,000 nominal 2025 award tied to 150 opportunities over three years. Separate 2026 Goodwill/Urban League awards use different participant targets. Commitments and participants are not measured net additional jobs; the capacity illustrations never become empirical feasibility weights.
+The prior 27-source literature review and 16 application extraction records remain background; they are not relabeled independent validation of the new scores. Local empirical factor-effect coverage is still **0%**. One analyst performed the mapping and consistency review. No independent expert/agency validation, stakeholder swing-weight elicitation or formal Green Book-compliant MCDA is claimed. The methodological source explicitly distinguishes such full appraisal from simple scoring; this is a transparent prioritization heuristic.
 
-With only one compatible quantified net-effect planning scenario, **cross-program ranking stability is not identifiable**. Rank ranges and top-three frequencies remain blank. Unknown programs are not assigned zero effects or ranked last. The quantitative calculation demonstrates how evidence could enter the framework; it does not establish a preferred program. [Scenario and source details](../incentive_weighting/APPLICATION_EVIDENCE.md), [planning grid](../incentive_weighting/reports/planning_scenarios.csv)
+The base's original positive predictive mass with a modeled route is **44.32%**. The rest remains context, blocked mechanism or no currently modeled route. The absolute combined-score total is **19.04/100**, despite normalized W totaling 100%. This prevents a relative ranking from concealing limited actionability. Zero modeled feasibility is not a claim that every possible policy has zero effect.
+
+[Full rubric](../incentive_weighting/SCORING_FRAMEWORK.md), [concise source/score provenance](../incentive_weighting/SCORING_SOURCES.md), [all dimension judgments](../incentive_weighting/tables/scoring_dimension_audit.csv).
+
+### Final results: two deliverables
+
+**Deliverable 1: What helps predict HQ presence.** This table includes 38 source-factor strengths, descriptive intervals, positive-partition counts, normalized predictive shares and ranks, plus four dependent-input rows. The leading normalized factor shares are:
+
+| Factor | Predictive-strength share |
+| --- | ---: |
+| Resident population | 17.61% |
+| Private employment level | 16.36% |
+| Metro GDP | 16.34% |
+| Management-company industry share | 10.77% |
+| Average private pay | 8.43% |
+
+These are normalized model-reliance shares, not percentages of HQ presence causally explained. Whole domains and individual members are not combined into the same denominator. In particular, company-context bundle count invariance does not erase the separate individual-factor diagnostics.
+
+**Deliverable 2: Where practical incentive opportunities appear strongest.** This table adds program route, feasibility bounds, adjusted shares, rank movement, source/eligibility details, City-led alternatives and rank stability. It has 42 input rows, with no independent shares for interactions, plus two complementary project measures. Thirteen source factors have positive base practical-priority shares.
+
+| Direction / factor | Original predictive share | Feasibility index | Adjusted priority share | Highest-scoring modeled route |
+| --- | ---: | ---: | ---: | --- |
+| Private employment level | 16.36% | 45.83/100 | 39.38% | Georgia state Opportunity Zone Job Tax Credit |
+| Average private pay | 8.43% | 45.83/100 | 20.29% | WorkSource employer training |
+| Industry: retail share 2023 | 5.43% | 37.50/100 | 10.69% | Economic Opportunity Fund |
+| Occupational: management jobs per 1000 | 4.52% | 41.67/100 | 9.90% | WorkSource employer training |
+| Industry: finance insurance share 2023 | 4.44% | 37.50/100 | 8.75% | Economic Opportunity Fund |
+| Employer establishment density | 1.68% | 41.67/100 | 3.67% | New/Emerging Technology Tax Waiver |
+| Occupational: legal jobs per 1000 | 1.67% | 41.67/100 | 3.66% | WorkSource employer training |
+| Industry: transport warehousing share 2023 | 0.51% | 37.50/100 | 1.00% | Economic Opportunity Fund |
+
+These results recommend conditional emphasis on eligible net-job support, wage/job-quality pathways and selected employer/industry staffing mechanisms. They do not mean that the City should allocate those percentages of its budget or that these are sectors with established HQ shortages. For example, a retail employment-share score is a local economic-condition pathway, not a finding that Atlanta needs more Fortune Retailing HQs.
+
+Population, GDP and management-company industry share remain useful predictors but receive no independent practical share under the currently identified exact-factor routes. Their contextual value remains in R1. National-relative wages, residential rent and other measurement mismatches are not forced into convenient program labels.
+
+Average private pay's route through WorkSource is a conditional wage/skills mechanism, not a claim that participant pay equals the metro average. Management/legal occupation results have weaker proxy fit and qualification/demand conditions; they are prompts for review of employer staffing needs, not verified shortages or a directive to subsidize executive/lawyer hiring. Exact occupation, employee, employer and program eligibility must be established.
+
+Computer/math intensity has a negative base mean incremental signal, so technical training does not acquire a positive combined HQ-priority share through that factor. Training programs can still appear through pay or other supported mechanisms and may have valuable resident outcomes. A whole occupational-domain signal is never assigned to a convenient member. The same zero-share caveat applies to manufacturing and other nonpositive mean signals.
+
+Direct project property costs and usable sites each score **54.17/100** at their own project scale. They are complementary practical opportunities, with blank predictive and adjusted shares because R1 does not measure those inputs. They remain visible without fabricated model support.
+
+### Ranking stability and interpretation
+
+The declared grid has **240 cases**: five criterion-weight vectors × three assessment bounds × eight predictive cases (repeat mean, lower interval, six saved partitions) × two scopes. Only positive combined products are ranked. Ties have minimum/maximum ranks; top-three status requires the maximum tie rank to be at most three.
+
+- Private employment and average private pay remain in ranks **1–2 in every grid case**. Their 100% top-three grid frequency describes this set of assumptions, not statistical certainty or causal validation.
+- Retail share ranges **3–7** and appears unambiguously in the top three in **30.0%** of cases. Management occupations range **3–6**, with **36.7%** top-three frequency. Finance/insurance share ranges **3–7**, with **25.8%** frequency. Third-place ordering is therefore assumption-sensitive.
+- City-led scope reduces the employment direction's base share from **39.38% to 32.09%** and changes average private pay from **20.29% to 22.73%**. State-credit availability is part of the default employment route; it is not City-controlled funding.
+- Grid ranges are sensitivity diagnostics, not confidence intervals. The exercise does not capture every possible program, score structure, effect uncertainty or spatial dependency. Equal criterion spacing, compensating dimensions and best-pathway selection are analyst choices.
+
+Actual effect sizes, attainable original-unit changes and cost-benefit returns remain unestimated. The old 0/5/11.4% job-credit assumption illustration is archived and does not supply current feasibility percentages. Current 0–100 values are standardized rubric scores.
 
 ## Overall application for Invest Atlanta
 
-The strongest supported use is **direction-setting**: connect relevant regional conditions to actual agency tools, rule out mismatched pathways, and focus staff effort on a manageable set of program-development and evaluation opportunities. The study can prioritize what to investigate and develop while distinguishing predictive support from program-effect evidence. It does not establish that any conditional direction has the highest return, or that increasing its related factor causes HQ attraction.
+The study now offers two complementary views: **which conditions help predict HQ presence** and **which corresponding incentive pathways look most practical under a documented framework**. It supports quantitative, conditional relative investment directions and helps focus agency review, project development and evaluation. It preserves the earlier conclusion that Atlanta has no established overall HQ deficit and no sector passing the negative-gap screen.
 
-The next evidence-building phase should select a small number of concrete pathways, verify project addresses and delivery authority, and obtain all eligible/awarded/terminated cases with baseline and follow-up outcomes, complete public costs and a credible comparison group. Attraction and retention need separate cohorts. Outcomes should identify additional sustained jobs, recipient benefits or changed location decisions, with 12/36/60-month persistence and City-versus-MSA effects. These records can support empirical feasibility ranges, meaningful program comparisons and later spending appraisal. Benchmark labels and historical probabilities can remain fixed while the project evidence develops.
+The leading broad directions are eligible job support and wage/job-quality pathways, followed by more assumption-sensitive industry/staffing opportunities. New project proposals should identify actual City addresses, authority and partner commitments, full public cost, targeted occupations/industries, net additional outcomes and persistence. Attraction and retention need distinct cohorts. Distributional benefits, displacement and alternative uses of public funds remain part of any spending appraisal.
+
+The next improvement is independent review of the rating judgments and better project/recipient records, rather than another HQ model search. Those records can replace weak qualitative assumptions with measured scale, delivery, cost and additionality evidence. A future causal evaluation can then assess whether programs change decisions and benefits; the current indices cannot establish that response.
 
 ## Verification and deliverables
 
-Recorded checks include expansion **500**, earlier expanded permutation **22**, calibration/repeated validation **1,470**, sector/HQ review **251**, initial incentive research **15**, and incentive application **758**. Application verification checked **244 prior artifacts unchanged** and created no new fitted models. These counts concern computational consistency and provenance, not independent causal validation; they should not be summed as independent evidence.
+Historical benchmark checks remain recorded in the underlying studies: expansion 500; earlier expanded permutation 22; calibration/repeated validation 1,470; sector/HQ review 251. The former incentive application recorded 758 checks and 244 unchanged prior artifacts; those results belong to the archived version. Current version-2 numerical, source, link and frozen-input checks are in [application_validation.json](../incentive_weighting/reports/application_validation.json). Check counts do not establish policy effectiveness or independent validation.
 
-The findings-folder consolidation copied the final table and adjusted its local navigation only. Original analytical files remain in their source folders. The [deliverables catalog](deliverables/README.md) identifies the snapshot, source locations and the place for future tables/charts.
+The original metro files and saved diagnostic inputs are unchanged. The prior incentive approach and findings are preserved in [the version-1 archive](../incentive_weighting/archive/2026-11-28_application_v1.zip). Current table exports are generated together with their research-folder CSVs; the [deliverables catalog](deliverables/README.md) identifies the two outputs.
 
-- [Deliverable 1: searchable recommendation table](deliverables/deliverable_1_incentive_direction_recommendations.html)
-- [Deliverable 1: full table CSV](deliverables/deliverable_1_incentive_direction_recommendations.csv)
-- [Detailed application findings and reproduction](../incentive_weighting/DIRECTION_RECOMMENDATIONS.md)
-- [Cross-study decision history](../RESEARCH_HANDOFF.md) (historical pre-application handoff; use the completed application documents for later status)
+- [Deliverable 1: HQ predictive strength](deliverables/deliverable_1_hq_predictive_strength.html) · [CSV](deliverables/deliverable_1_hq_predictive_strength.csv)
+- [Deliverable 2: practical incentive priorities](deliverables/deliverable_2_practical_incentive_priorities.html) · [CSV](deliverables/deliverable_2_practical_incentive_priorities.csv)
+- [Current quantitative scoring results](../incentive_weighting/DIRECTION_RECOMMENDATIONS.md)
+- [Concise scoring sources](../incentive_weighting/SCORING_SOURCES.md)

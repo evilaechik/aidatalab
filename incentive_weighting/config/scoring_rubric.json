@@ -1,0 +1,36 @@
+{
+  "version": "2.0",
+  "frozen_on": "2026-11-30",
+  "purpose": "Evidence-informed qualitative feasibility index and normalized factor priorities; no change to the HQ benchmark",
+  "dimensions": ["authority", "metric_fit", "reach", "additionality", "delivery", "cost_capacity", "timing_persistence", "transferability"],
+  "base_weights": [1,1,1,1,1,1,1,1],
+  "weight_scenarios": {
+    "equal": [1,1,1,1,1,1,1,1],
+    "fit_reach": [1,3,3,1,1,2,1,1],
+    "delivery_cost": [1,1,1,1,3,3,2,1],
+    "evidence": [1,1,1,3,1,1,1,3],
+    "control_time": [3,1,1,1,1,1,3,1]
+  },
+  "scope": "City plus explicitly named Georgia/workforce partners",
+  "city_only_sensitivity": true,
+  "horizon_years": 5,
+  "planning_budget_pv_2026_usd": 1000000,
+  "budget_interpretation": "Common planning envelope for assessing affordability/readiness, not an actual appropriation, purchased dose or cost-effectiveness estimate. Full multi-year commitments count; financing principal is not subsidy cost.",
+  "missing_rule": "Program-to-factor effect sizes remain unestimated. Ordinal base scores are explicit analyst judgments from rules/mechanisms, with low/high assessment bounds. Truly unassessable dimensions have null base and cannot enter a complete base index; never drop and renormalize a missing criterion.",
+  "gate_rule": "Zero only for an excluded geography/program, unavailable program, explicit recipient mismatch, or no identified mechanism to the exact factor. Live program eligibility is conditional on an eligible future project; no actual address is certified.",
+  "predictive_units": "38 original source factors; four derived interactions inherit parents and are not independent shares. Do not mix domain and factor importance.",
+  "positive_tolerance": 1e-12,
+  "selection_rule": "Maximum complete feasible pathway score for each factor, same scope. Preserve all ties and use lowest program ID for a reproducible display; do not imply empirical superiority among tied programs. Complementary non-R1 outcomes cannot inherit model importance.",
+  "rank_rule": "Rank only positive adjusted products. No rank for zero/negative predictive signal, failed gates, missing score or all-zero normalization. Keep every factor in the table.",
+  "confidence_rule": "Rule/mechanism-based index, D local effect evidence unless independently supported. No score is a causal effect, success probability, fraction of a factor moved, HQ gain, budget share or validated Green Book MCDA utility.",
+  "anchors": {
+    "authority": ["No current authorized route", "Indirect influence over the measured metro condition", "Authorized influence over a relevant project or worker input", "Directly sets the exact measured operational input"],
+    "metric_fit": ["Different measurement or no identified pathway", "Plausible multi-step proxy", "Measured/contracted intermediate with explicit aggregation equation", "Exact factor measured at required geographic scale"],
+    "reach": ["No substantiated relevant-scale coverage or excluded target", "Narrow eligible City/district/worker pool; metro coverage unverified", "Eligible pool and comparable uptake measured", "Verified coverage meaningful to the exact factor denominator"],
+    "additionality": ["Credible no-effect/adverse evidence for this link or no usable mechanism", "Plausible job/investment mechanism or conditional target; counterfactual unresolved", "Controlled comparable effect evidence with remaining assumptions", "Replicated strong evidence for exact local factor"],
+    "delivery": ["No operational route", "Published route or award/commitment, without mature verified cohort", "Program-specific administrative implementation observed, with gaps", "Independently checked mature implementation and persistence"],
+    "cost_capacity": ["Infeasible specified dose or no financing route", "Case-specific/partial costs; no defensible full public unit cost", "Published subsidy/reimbursement schedule and plausible planning-envelope fit", "Observed full marginal public cost and deliverable capacity"],
+    "timing_persistence": ["Outside horizon or no viable timetable", "Mechanism within horizon, durability unknown", "Specified within-horizon schedule or maintenance condition", "Observed relevant follow-ups through horizon"],
+    "transferability": ["Material outcome/population mismatch", "Local route but exact metro-factor effect unmeasured", "Comparable measured first-stage population/outcome with remaining gaps", "Replicated local exact-factor evidence"]
+  }
+}

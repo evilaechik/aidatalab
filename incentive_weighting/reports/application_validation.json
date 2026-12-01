@@ -1,8 +1,10 @@
 {
+  "version": "2.0",
   "passed": true,
-  "checks": 758,
+  "checks": 1502,
   "failed": [],
-  "existing_artifacts_checked": 244,
-  "new_fits": 0,
-  "scope": "Computational/source integrity, not causal effectiveness or independent expert review"
+  "frozen_inputs_checked": 229,
+  "archived_files_verified": 59,
+  "model_fits": 0,
+  "limits": "Checks validate computation/source integrity, not empirical effects or expert certification"
 }

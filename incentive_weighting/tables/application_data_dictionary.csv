@@ -1,74 +1,68 @@
 field,meaning,missing
-pathway_id,pathway id; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-program_id,program id; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-program,program; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-factor,factor; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-target,target; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-scope,scope; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-mechanism,mechanism; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-eligibility,eligibility; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-eligibility_gate,eligibility gate; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-recommendation_status,recommendation status; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-recommendation,recommendation; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-effect_gap,effect gap; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-cost_detail,cost detail; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-horizon_years,horizon years; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-timing_detail,timing detail; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-evidence_ids,evidence ids; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-sources,sources; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-design_grade,design grade; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-alignment,alignment; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-authority,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
-metric_fit,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
-reach,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
-additionality,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
-delivery,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
-cost_capacity,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
-timing_persistence,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
-transferability,Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight,Blank means unestimated/not applicable; U is explicit qualitative unknown
-estimate_status,estimate status; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-factor_in_r1,factor in r1; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-comparison_budget,comparison budget; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-source_block,source block; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-group_signal_id,group signal id; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-predictive_signal_population,predictive signal population; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-predictive_signal,predictive signal; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-signal_low,signal low; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-signal_high,signal high; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-signal_split_min,signal split min; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-signal_split_max,signal split max; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-positive_partitions,positive partitions; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-regional_stress_signal,regional stress signal; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-group_signal,group signal; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-group_low,group low; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-group_high,group high; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-raw_baseline,raw baseline; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-reference_sd,reference sd; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-delta_raw_low,"Signed original-unit net change; low/base/high are declared scenarios, not confidence limits",Blank means unestimated/not applicable; U is explicit qualitative unknown
-delta_raw_base,"Signed original-unit net change; low/base/high are declared scenarios, not confidence limits",Blank means unestimated/not applicable; U is explicit qualitative unknown
-delta_raw_high,"Signed original-unit net change; low/base/high are declared scenarios, not confidence limits",Blank means unestimated/not applicable; U is explicit qualitative unknown
-delta_transformed_low,delta transformed low; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-delta_transformed_base,delta transformed base; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-delta_transformed_high,delta transformed high; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-feasibility_low,Attainable transformed move / 99-development-metro population SD; only numerically populated for labeled assumption scenario,Blank means unestimated/not applicable; U is explicit qualitative unknown
-feasibility_base,Attainable transformed move / 99-development-metro population SD; only numerically populated for labeled assumption scenario,Blank means unestimated/not applicable; U is explicit qualitative unknown
-feasibility_high,Attainable transformed move / 99-development-metro population SD; only numerically populated for labeled assumption scenario,Blank means unestimated/not applicable; U is explicit qualitative unknown
-score_low,Research heuristic: positive held-out signal times standardized movement; conservative uses signal interval lower bound,Blank means unestimated/not applicable; U is explicit qualitative unknown
-score_base,Research heuristic: positive held-out signal times standardized movement; conservative uses signal interval lower bound,Blank means unestimated/not applicable; U is explicit qualitative unknown
-score_high,Research heuristic: positive held-out signal times standardized movement; conservative uses signal interval lower bound,Blank means unestimated/not applicable; U is explicit qualitative unknown
-conservative_score_base,Research heuristic: positive held-out signal times standardized movement; conservative uses signal interval lower bound,Blank means unestimated/not applicable; U is explicit qualitative unknown
-public_cost_pv_2026_usd,public cost pv 2026 usd; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-credited_job_capacity,credited job capacity; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-attainable_change_units,attainable change units; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-capacity_ceiling_note,capacity ceiling note; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-comparison_set,comparison set; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-rank_min,Blank when cross-program ranking unidentified; no rank assigned to unknown effects or singleton comparison,Blank means unestimated/not applicable; U is explicit qualitative unknown
-rank_max,Blank when cross-program ranking unidentified; no rank assigned to unknown effects or singleton comparison,Blank means unestimated/not applicable; U is explicit qualitative unknown
-top_three_frequency,Blank when cross-program ranking unidentified; no rank assigned to unknown effects or singleton comparison,Blank means unestimated/not applicable; U is explicit qualitative unknown
-ranking_stability,ranking stability; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-beneficial_direction,beneficial direction; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-announced_opportunities,announced opportunities; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-announced_award_nominal_usd,announced award nominal usd; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-award_price_year,award price year; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-capacity_soc,capacity soc; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
-announced_participants,announced participants; see protocol and row-specific details,Blank means unestimated/not applicable; U is explicit qualitative unknown
+population,population; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+signal_id,signal id; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+signal_type,signal type; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+metros,metros; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+partitions,partitions; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+permutations_per_fold,permutations per fold; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+split_min,split min; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+split_max,split max; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+positive_partitions,positive partitions; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+log_loss,log loss; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+log_loss_low,log loss low; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+log_loss_high,log loss high; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+log_loss_region_stress,log loss region stress; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+brier,brier; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+brier_low,brier low; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+brier_high,brier high; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+brier_region_stress,brier region stress; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+count_mae,count mae; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+count_mae_low,count mae low; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+count_mae_high,count mae high; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+count_mae_region_stress,count mae region stress; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+rate_mae,rate mae; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+rate_mae_low,rate mae low; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+rate_mae_high,rate mae high; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+rate_mae_region_stress,rate mae region stress; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+factor,factor; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+factor_label,factor label; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+predictive_share_pct,"Normalized positive source-factor MAE importance; totals 100%, not additive explanation","Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+predictive_rank,predictive rank; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+source_block,source block; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+raw_importance_note,raw importance note; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+feasibility_pct,Highest complete eligible 0-3 rubric pathway index /100; not success probability or attainable fraction,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+best_pathway,best pathway; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+best_program,best program; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+tied_best_program_ids,All equal-scoring routes; displayed lowest-ID label does not imply superiority,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+feasibility_low_pct,feasibility low pct; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+feasibility_high_pct,feasibility high pct; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+city_only_feasibility_pct,city only feasibility pct; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+combined_score,Predictive share times feasibility/100 before normalization,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+adjusted_priority_pct,"Normalized positive combined score; relative incentive direction, not spending share","Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+adjusted_rank,adjusted rank; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+rank_change,rank change; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+city_only_priority_pct,city only priority pct; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+source_ids,References in sources/scoring_sources.json and SCORING_SOURCES.md,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+eligibility,eligibility; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+gate_reason,gate reason; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+confidence,confidence; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+authority,authority; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+metric_fit,metric fit; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+reach,reach; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+additionality,additionality; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+delivery,delivery; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+cost_capacity,cost capacity; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+timing_persistence,timing persistence; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+transferability,transferability; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+recommendation,recommendation; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+empirical_factor_effect,empirical factor effect; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+scope,scope; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+horizon_years,horizon years; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+planning_budget_pv_2026_usd,planning budget pv 2026 usd; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+rank_min,Best rank among positive modeled products in the grid; blank when never ranked,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+rank_max,Worst rank among positive modeled products in the grid; blank when never ranked,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+top_three_grid_fraction,Fraction of the declared 240 cases with maximum tied rank <=3; not statistical confidence,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+ranked_grid_cases,ranked grid cases; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+priority_min_pct,priority min pct; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+priority_max_pct,priority max pct; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"
+grid_cases,grid cases; see protocol and source audit,"Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect"

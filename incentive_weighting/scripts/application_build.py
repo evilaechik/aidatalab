@@ -1,270 +1,255 @@
-"""Join curated evidence to frozen diagnostics; build the direction table.
-
-Never infer a net factor effect from a program description or output target.
-The only quantified net-effect row is explicitly a government-assumption
-planning scenario, not an admitted empirical Atlanta feasibility estimate.
-"""
+"""V2: source-traceable qualitative indices; saved HQ diagnostics stay unchanged."""
 import html
 import itertools
-import math
-from datetime import datetime, timezone
+import json
+import hashlib
+from pathlib import Path
+import numpy as np
+import pandas as pd
 
-from application_common import *
+ROOT=Path(__file__).resolve().parents[1]
+REPO=ROOT.parent
+FINDINGS=REPO/'findings'
+DIMS=['authority','metric_fit','reach','additionality','delivery','cost_capacity','timing_persistence','transferability']
+PARENTS={'tech_x_computer_math_intensity':'soc_computer_math_jobs_per_1000',
+ 'financials_x_finance_share':'cbp_finance_insurance_share_2023','health_care_x_health_share':'cbp_health_social_share_2023',
+ 'industrial_x_manufacturing_share':'cbp_manufacturing_share_2023'}
+def read(p):return pd.read_csv(p,float_precision='round_trip')
+def load(p):return json.loads(p.read_text())
+def save(p,rows):
+    p.parent.mkdir(parents=True,exist_ok=True)
+    f=rows if isinstance(rows,pd.DataFrame) else pd.DataFrame(rows)
+    f.to_csv(p,index=False);return f
+def positive(x):return np.where(np.asarray(x)>1e-12,np.asarray(x),0.)
+def share(x):
+    x=np.asarray(x,float)
+    total=np.nansum(x)
+    return 100*x/total if total>0 else np.full(len(x),np.nan)
+def label(f):
+    names={'log_msa_private_employment':'Private employment level','log_msa_population':'Resident population','log_msa_gdp':'Metro GDP',
+      'log_msa_private_average_pay':'Average private pay','private_establishments_per_1000_jobs':'Employer establishment density',
+      'cbp_management_employment_share_2023':'Management-company industry share','project_property_carrying_cost_pv':'Project property carrying cost (outside R1)',
+      'usable_project_sites':'Usable project sites (outside R1)'}
+    return names.get(f,f.replace('_',' ').replace('soc ','Occupational: ').replace('cbp ','Industry: '))
 
-
-def jtc_scenario(params, discount, horizon, additionality, capture=1, persistence=1):
-    """Discrete dose within an envelope; count all five contractual payments."""
-    credit_pv = params['annual_credit_2026_usd']*sum((1+discount)**-year for year in range(1, params['credit_years']+1))
-    jobs = math.floor((params['budget_pv_2026_usd']-params['administration_reserve_pv_usd'])/credit_pv)
-    assert jobs >= 2
-    return dict(credited_job_capacity=jobs, annual_credit=3500, credit_pv_per_job=credit_pv,
-                public_cost_pv=jobs*credit_pv+params['administration_reserve_pv_usd'],
-                delta_jobs=jobs*additionality*capture*persistence, discount_rate=discount,
-                horizon_years=horizon, additionality=additionality, msa_capture=capture, persistence=persistence)
-
-
-def fmt(value, digits=3):
-    if value is None or (isinstance(value, (float, np.floating)) and not np.isfinite(value)):
-        return 'U'
-    if isinstance(value, (float, np.floating)):
-        if abs(value) < 1e-12:
-            return '0'
-        return f'{value:.{digits}g}'
-    return str(value)
-
-
-def build_tables():
-    cfg = json.loads((ROOT/'config/pathways.json').read_text())
-    evidence = json.loads((ROOT/'sources/application_evidence.json').read_text())
-    sources = evidence['sources']
-    prior = read(ROOT/'sources/source_registry.csv').fillna('').to_dict('records')
-    new_ids = {s['source_id'] for s in sources}
-    source_rows = [dict(source_id=s['source_id'], title=s['title'], url=s['url'], publication_date=s['date'],
-                        design=s['design'], locator=s['locator'], finding=s['finding'], limitation=s['limitation'],
-                        access=s['access'], reviewed_on=evidence['reviewed_on'], origin='application') for s in sources]
-    for s in prior:
-        if s['source_id'] not in new_ids:
-            source_rows.append(dict(source_id=s['source_id'], title=s['title'], url=s['url'],
-                                    publication_date=s['publication_date'], design=s['source_type'], locator='Earlier curated source review',
-                                    finding=s['finding'], limitation=s['limitation'], access=s['access_status'],
-                                    reviewed_on=s['accessed_on'], origin='preserved research'))
-    save('application_sources', source_rows, 'sources')
-    save('application_evidence_records', evidence['evidence_records'], 'tables')
-    signals = read(ROOT/'reports/predictive_signals.csv')
-    matched = signals[signals.population.eq('original49')].set_index('signal_id')
-    scales = read(ROOT/'tables/reference_scales.csv').set_index('factor')
-    params = cfg['scenario_parameters']
-    jobs_baseline = math.exp(scales.loc['log_msa_private_employment','transformed_atlanta_value'])
-    employment_sd = scales.loc['log_msa_private_employment','reference_sd']
-    register = read(ROOT/'tables/parameter_assessment.csv').set_index('feature')
-    domains = read(ROOT/'tables/application_domains.csv')
-    domain_ids = domains.set_index('name').signal_id.to_dict()
-    oews = read(EXPANDED/'tables/oews_inputs_2024.csv')
-    rows, capacity, scenario_rows = [], [], []
-    for original in cfg['pathways']:
-        row = original.copy()
-        dims = row.pop('dimensions')
-        row.update(dict(zip(cfg['dimension_order'], dims)))
-        row['estimate_status'] = row.get('estimate_status', 'unestimated')
-        factor = row['factor']
-        row['factor_in_r1'] = factor in FEATURES
-        row['comparison_budget'] = None
-        row['source_block'] = register.loc[factor,'source_block'] if factor in register.index else 'Complementary project measure'
-        row['group_signal_id'] = domain_ids.get(row['source_block'],'')
-        row['predictive_signal_population'] = 'original49; six partitions; raw FULL'
-        for key in ['predictive_signal','signal_low','signal_high','signal_split_min','signal_split_max','positive_partitions','regional_stress_signal','group_signal','group_low','group_high',
-                    'raw_baseline','reference_sd','delta_raw_low','delta_raw_base','delta_raw_high','delta_transformed_low','delta_transformed_base','delta_transformed_high',
-                    'feasibility_low','feasibility_base','feasibility_high','score_low','score_base','score_high','conservative_score_base','public_cost_pv_2026_usd','credited_job_capacity']:
-            row[key] = None
-        if factor in matched.index:
-            s = matched.loc[factor]
-            row.update(predictive_signal=s.count_mae, signal_low=s.count_mae_low, signal_high=s.count_mae_high,
-                       signal_split_min=s.split_min, signal_split_max=s.split_max, positive_partitions=int(s.positive_partitions),
-                       regional_stress_signal=s.count_mae_region_stress)
-        if row['group_signal_id'] in matched.index:
-            g = matched.loc[row['group_signal_id']]
-            row.update(group_signal=g.count_mae, group_low=g.count_mae_low, group_high=g.count_mae_high)
-        if factor in scales.index:
-            row['reference_sd'] = scales.loc[factor,'reference_sd']
-            row['raw_baseline'] = math.exp(scales.loc[factor,'transformed_atlanta_value']) if factor.startswith('log_') else scales.loc[factor,'transformed_atlanta_value']
-        row['attainable_change_units'] = 'Unknown net effect; source-specific units required'
-        row['capacity_ceiling_note'] = ''
-        row['comparison_set'] = 'Not admitted to numerical cross-program comparison'
-        row['rank_min'], row['rank_max'], row['top_three_frequency'] = None, None, None
-        row['ranking_stability'] = 'Not identifiable: supported net effect/cost comparison unavailable; unknown rows are not ranked last.'
-        row['beneficial_direction'] = 'Not identified by importance; intervention-to-public-benefit evidence required.'
-        if row['recommendation_status'] == 'Ineligible/currently unavailable':
-            row['ranking_stability'] = 'Excluded by specific eligibility/availability gate; no factor-effect zero inferred.'
-        if row['recommendation_status'] == 'External reference':
-            row['ranking_stability'] = 'Outside Atlanta recommendation comparison.'
-        if factor not in FEATURES:
-            row['ranking_stability'] = 'Outside R1; direct project outcomes require their own evaluation.'
-            row['beneficial_direction'] = 'Lower eligible project cost is mechanically relevant; location/public-benefit response unresolved.'
-        if row['pathway_id'] == 'L12':
-            row['comparison_budget'] = params['budget_pv_2026_usd']
-            row['comparison_set'] = 'Georgia JTC assumption scenario only; not comparable to unestimated local programs'
-            row['attainable_change_units'] = 'Additional sustained MSA private jobs; then natural-log employment and development-SD units'
-            row['beneficial_direction'] = 'Additional sustained private jobs is the declared immediate objective; HQ response and net welfare remain unestimated.'
-            for label in ['low','base','high']:
-                scenario = jtc_scenario(params, params['discount_rate'], 5, params['additionality_'+label])
-                delta = math.log1p(scenario['delta_jobs']/jobs_baseline)
-                f = abs(delta)/employment_sd
-                row['delta_raw_'+label] = scenario['delta_jobs']
-                row['delta_transformed_'+label] = delta
-                row['feasibility_'+label] = f
-                row['score_'+label] = max(0, row['predictive_signal'])*f
-                if label == 'base':
-                    row['credited_job_capacity'] = scenario['credited_job_capacity']
-                    row['public_cost_pv_2026_usd'] = scenario['public_cost_pv']
-            row['conservative_score_base'] = max(0, row['signal_low'])*row['feasibility_base']
-            row['ranking_stability'] = 'Not identifiable: only one quantified compatible program scenario; singleton rank is deliberately suppressed.'
-            for discount, horizon, add, capture, persist in itertools.product(params['scenario_discounts'],params['scenario_horizons'],
-                    [params['additionality_low'],params['additionality_base'],params['additionality_high']],
-                    params['scenario_msa_capture'],params['scenario_persistence']):
-                scenario = jtc_scenario(params, discount, horizon, add, capture, persist)
-                f = abs(math.log1p(scenario['delta_jobs']/jobs_baseline))/employment_sd
-                # Keep both importance split variation and the conservative interval screen visible.
-                scenario_rows.append(dict(pathway_id='L12', **scenario, feasibility=f,
-                                          score=max(0,row['predictive_signal'])*f,
-                                          conservative_score=max(0,row['signal_low'])*f,
-                                          rank_min=None, rank_max=None,
-                                          ranking_status='Not identifiable: no second comparable supported pathway',
-                                          estimate_status='government_assumption_scenario'))
-        if 'announced_opportunities' in row:
-            source = oews[oews.cbsa.eq(ATL) & oews.OCC_CODE.eq(row['capacity_soc'])].iloc[0]
-            occupied = float(source.TOT_EMP)
-            intensity = float(source.JOBS_1000)
-            implied_total = occupied/intensity*1000
-            n = row['announced_opportunities']
-            change = 1000*(occupied+n)/(implied_total+n)-intensity
-            within = 1000*n/implied_total
-            capacity.append(dict(pathway_id=row['pathway_id'], announced_opportunities=n,
-                                 announced_award_nominal_usd=row['announced_award_nominal_usd'], award_price_year=2025,
-                                 baseline_occupied_computer_jobs=occupied, published_jobs_per_1000=intensity,
-                                 approximate_source_implied_total_jobs=implied_total,
-                                 if_all_net_new_jobs_delta_intensity=change,
-                                 if_all_within_msa_occupation_switches_delta_intensity=within,
-                                 standardized_net_new_capacity=change/scales.loc[factor,'reference_sd'],
-                                 denominator_status='Approximate, inferred from rounded published TOT_EMP/JOBS_1000; not QCEW private jobs',
-                                 interpretation='Capacity-only illustration; all jobs assumed in MSA/SOC and simultaneous; not a net effect, confidence bound or year-five attainable change'))
-            row['capacity_ceiling_note'] = f'{n} announced opportunities; all-net-new simultaneous SOC/MSA illustration ~+{change:.5f} jobs/1000. Net low/base/high remain U/U/U.'
-        rows.append(row)
-    table = save('incentive_direction_recommendations', rows, 'tables')
-    save('capacity_illustrations', capacity)
-    save('planning_scenarios', scenario_rows)
-    save('application_evidence_gaps', [dict(pathway_id=r['pathway_id'], program=r['program'], factor=r['factor'],
-                                         gap=r['effect_gap'], required_records='Eligible addresses/recipients; all offers/awards/terminations; pre/post outcomes and comparator; paid/foregone tax and administration; SOC/NAICS identifiers; 12/36/60-month persistence; displacement',
-                                         no_external_contact_made=True)
-                                      for r in rows if r['pathway_id'].startswith('L') and r['eligibility_gate'] != 0])
-    field_rows = []
-    for field in table:
-        if field in cfg['dimension_order']:
-            meaning = 'Ordinal review judgment 0-3 or U using SCORING_FRAMEWORK anchors; not a probability or feasibility weight'
-        elif field.startswith('feasibility_'):
-            meaning = 'Attainable transformed move / 99-development-metro population SD; only numerically populated for labeled assumption scenario'
-        elif field.startswith('delta_raw_'):
-            meaning = 'Signed original-unit net change; low/base/high are declared scenarios, not confidence limits'
-        elif field.startswith('score_') or field == 'conservative_score_base':
-            meaning = 'Research heuristic: positive held-out signal times standardized movement; conservative uses signal interval lower bound'
-        elif field in ['rank_min','rank_max','top_three_frequency']:
-            meaning = 'Blank when cross-program ranking unidentified; no rank assigned to unknown effects or singleton comparison'
+def make_pathways(register,profiles):
+    """Pre-existing source register defines candidate mechanisms, not model ranks."""
+    pairs=[(r.feature,p) for r in register.itertuples() if pd.notna(r.program_ids) for p in r.program_ids.split(';')]
+    pairs += [(f,'P12') for f in ['log_msa_private_employment','msa_private_employment_growth_q4_2023_2024']]
+    pairs += [(f,p) for p in ['P13','P14'] for f in ['soc_computer_math_jobs_per_1000','log_msa_private_average_pay']]
+    pairs += [(f,p) for p in ['P15','P16'] for f in ['log_msa_private_employment','log_msa_private_average_pay']]
+    pairs += [('log_msa_private_employment','P17'),('project_property_carrying_cost_pv','P02'),('usable_project_sites','P04')]
+    result=[]; lookup=register.set_index('feature')
+    for i,(factor,pid) in enumerate(pairs,1):
+        program=profiles[pid]; scores=list(program['profile']); why={}
+        if factor in lookup.index:
+            item=lookup.loc[factor]
+            scores[0]=min(scores[0],int(item.authority_control_0_3));scores[1]=int(item.metric_proximity_0_3)
+            why['authority']='Factor control capped by the existing input assessment, rather than power to award money.'
+            why['metric_fit']='Existing exact-measurement assessment: '+item.rationale
+            if factor=='log_msa_private_employment' and pid in ['P01','P03','P12']:
+                scores[1]=2;why['metric_fit']='Contracted/credited private jobs are a measurable intermediate: log((J+delta_J)/J). Net additionality unresolved.'
+            if factor.startswith('cbp_') and not factor.startswith('cbp_management'):
+                scores[1]=2;why['metric_fit']='Target NAICS jobs translate through (N+delta_N)/(D+delta_D)-N/D. Coding, private-employer universe and net effects are conditions.'
+            if factor.startswith('soc_') and factor.endswith('jobs_per_1000') and pid in ['P06','P07','P13','P14']:
+                if any(x in factor for x in ['computer_math','architecture_engineering','business_financial','office_admin']):
+                    scores[1]=2;why['metric_fit']='Occupation-coded placements translate through 1000*((O+delta_O)/(T+delta_T)-O/T). SOC, demand, displacement and net positions require verification.'
+            if factor=='log_msa_private_average_pay' and pid in ['P06','P07','P13','P14']:
+                scores[1]=2;why['metric_fit']='Wage/upskilling intermediate translates through payroll/jobs and composition; participant pay is not regional mean pay.'
+            if factor=='transit_commute_share_2024':
+                scores[1]=0;why['metric_fit']='General streets/site financing does not specify a funded transit-service or commuter-mode intervention.'
+            scores[2]=0 if factor in ['log_msa_private_employment','msa_private_employment_growth_q4_2023_2024'] else 1
+            why['reach']=('No substantiated movement at the full MSA employment denominator.' if scores[2]==0 else
+                          'Narrow eligible City/district/worker scope; exact metro coverage unverified.')
         else:
-            meaning = field.replace('_',' ')+'; see protocol and row-specific details'
-        field_rows.append(dict(field=field, meaning=meaning, missing='Blank means unestimated/not applicable; U is explicit qualitative unknown'))
-    save('application_data_dictionary', field_rows, 'tables')
-    # The original 42-input register stays untouched; show application coverage separately.
-    save('application_factor_coverage', [dict(feature=r.feature, source_block=r.source_block, policy_role=r.policy_role,
-                                            linked_pathways=';'.join(t.pathway_id for t in table.itertuples() if t.factor == r.feature),
-                                            treatment='Dependent interaction; no independent weight' if r.feature in benchmark.INTERACTIONS else
-                                            ('Program-specific assessment in final table' if r.feature in set(table.factor) else 'Retained predictive/segmentation context; no independently established policy effect'))
-                                       for r in read(ROOT/'tables/parameter_assessment.csv').itertuples()], 'tables')
-    return table, source_rows, evidence, cfg
+            scores=[2,3,2,1,1,1,1,2]
+            why['authority']='Agency influence on eligible project inputs, conditional on agreement.'
+            why['metric_fit']='Direct property/site measure, outside R1; never assigned borrowed importance.'
+            why['reach']='Project-level eligible scope, not claimed metro coverage.'
+        gate=int(program['availability'] and scores[0]>0 and scores[1]>0)
+        reason=('Conditional on a qualifying future case; no actual address/award certified.' if gate else
+                'No identified exact-factor/current route for this scoped program; not a universal zero policy effect.')
+        if pid=='P17':reason='DOR status excludes new awards under the legacy credit.'
+        why.update(additionality='1 is a plausible conditional mechanism without an identified exact local counterfactual, not an empirical positive-effect finding.',
+                   delivery=program['basis'],cost_capacity='Published schedules support 2 where available; partial/case-specific full costs support 1. Full partner/admin liabilities remain conditions.',
+                   timing_persistence='2 denotes a specified within-horizon schedule/maintenance rule; 1 denotes plausible timing with durability unknown.',
+                   transferability='Local route but exact metro-factor effect unmeasured; no universal causal rate transferred.')
+        row=dict(pathway_id=f'Q{i:03}',program_id=pid,program=program['name'],factor=factor,factor_label=label(factor),gate=gate,gate_reason=reason,
+                 requires_state_partner=program['partner'],eligibility=program['eligibility'],source_ids=';'.join(program['sources']),horizon_years=5,
+                 planning_budget_pv_2026_usd=1000000,score_basis='Analyst judgment from official rules/mechanisms, not an empirical effect',
+                 local_effect_evidence='D / exact local causal effect unestimated',target_scope='Eligible City cases plus explicitly named partners',
+                 confidence='Provisional: source rules stronger than effect/reach/full-cost evidence')
+        for d,s in zip(DIMS,scores):
+            low=max(0,s-1);high=min(3,s+1)
+            if d in ['authority','metric_fit']:low=max(1,s-1) if s else 0
+            if d=='delivery':low=min(s,1)
+            if s==0 and d in ['authority','metric_fit']:high=0
+            row.update({d:s,d+'_low':low,d+'_high':high,d+'_rationale':why[d]})
+        result.append(row)
+    exclusion=next(r for r in result if r['factor']=='private_establishments_per_1000_jobs' and r['program_id']=='P05').copy()
+    exclusion.update(pathway_id='QX1',gate=0,gate_reason='Fortune parent fails young/small recipient conditions; subsidiary eligibility not inferred.',target_scope='Fortune parent as direct recipient',reach=0)
+    exclusion.update(reach_low=0,reach_high=0,reach_rationale='This explicitly scoped direct-parent recipient is excluded; separate small-employer ecosystem path remains.')
+    result.append(exclusion)
+    return pd.DataFrame(result)
 
+def feasible(paths,weights,case='base',city=False):
+    fields=[d+('' if case=='base' else '_'+case) for d in DIMS]
+    w=np.asarray(weights,float);w=w/w.sum()
+    values=100*(paths[fields].to_numpy(float)/3).dot(w)
+    gates=paths.gate.to_numpy(bool)
+    if city:gates &= ~paths.requires_state_partner.to_numpy(bool)
+    return np.where(gates,values,0.)
 
-def report(table, sources, evidence, cfg):
-    domain = read(ROOT/'reports/predictive_signals.csv')
-    domain = domain[domain.population.eq('original49') & domain.signal_type.eq('domain')].sort_values('count_mae',ascending=False)
-    names = read(ROOT/'tables/application_domains.csv').set_index('signal_id').name.to_dict()
-    scenario = table[table.pathway_id.eq('L12')].iloc[0]
-    headline = ('The five-step assessment workflow is implemented: scope/rubric, evidence extraction, exact-unit translation, '
-                'repeated predictive diagnostics, and the recommendation table with sensitivity. '
-                'No local pathway met every requirement for an empirical numerical feasibility estimate. '
-                'One government-assumption planning scenario is quantified separately; unsupported effects remain unknown. '
-                'Cross-program ranking stability is not identifiable with only one quantified scenario.')
-    md = ['# Evidence-informed incentive direction recommendations', '', '28 November 2026.', '', headline, '',
-          'The assessment covers 19 local/scoped pathways and four external references. Labels are conditional directions, insufficient evidence, specific ineligibility and external references. None earns Supported direction under the frozen evidence rules. This is a completed assessment with explicit evidence limits, not a claim that all programs are ineffective.', '',
-          'Start with [the detailed filterable table](reports/incentive_direction_recommendations.html), [the full CSV](tables/incentive_direction_recommendations.csv), [the protocol](APPLICATION_PROTOCOL.md), and [source/evidence notes](APPLICATION_EVIDENCE.md).', '',
-          '## What the application supports', '',
-          '- Technical training and employer-linked placements are conditional directions with concrete local award/capacity anchors. The occupational domain has predictive reliance, but computer/math intensity alone has uncertain incremental signal; it cannot inherit the whole domain score. Verify net positions, occupations, job locations and persistence before claiming a metro effect.',
-          '- Site/property support is a conditional project direction. Direct project cost is a useful complementary measure; commercial assistance does not establish a residential-rent effect.',
-          '- Job credits have a live eligible-address route, but the numerical employment illustration relies on published appraisal assumptions. It is not an evidence-established best program.',
-          '- Specific recipient/availability gates exclude the small-startup waiver for Fortune parents and the legacy repealed HQ credit for new forward awards. External cities remain design references.', '',
-          '## Quantified planning scenario', '',
-          f'The state-OZ job-credit illustration uses a $1m PV envelope with a $100k assumed administration reserve and 3% real discounting. It accommodates {int(scenario.credited_job_capacity)} discrete credited jobs over five years, at ${scenario.public_cost_pv_2026_usd:,.0f} total scenario cost. Government appraisal additionality assumptions give low/base/high {scenario.delta_raw_low:.3f} / {scenario.delta_raw_base:.3f} / {scenario.delta_raw_high:.3f} additional sustained private jobs, conditional on full MSA capture and persistence. These are fractional expected scenario outcomes, not fractional positions to fund.', '',
-          f'Using the frozen Atlanta employment baseline of {scenario.raw_baseline:,.0f} and the unique-development-metro reference SD, the resulting feasibility range is {fmt(scenario.feasibility_low)} / {fmt(scenario.feasibility_base)} / {fmt(scenario.feasibility_high)} SD. Its heuristic index is {fmt(scenario.score_low)} / {fmt(scenario.score_base)} / {fmt(scenario.score_high)}; the conservative base screen is {fmt(scenario.conservative_score_base)}. Full signed signal and intervals remain visible in the table.', '',
-          'The 0% low case is an analyst no-additionality stress, not an estimated lower confidence limit. The 5% base and 11.4% high are assumptions used by a published Georgia government appraisal, not an Atlanta/OZ estimate or a universal range. The flat $3,500 real dose and reserve are explicit planning conventions. The grid varies discounting, horizon, MSA capture and persistence; it retains all five years of credit liabilities even at a three-year outcome horizon. Unquantified adverse/displacement/opportunity-cost effects remain unresolved. See the source-specific evidence notes before using any number.', '',
-          '## Program-to-factor review table', '',
-          'U = unknown. Changes are net original-unit low/base/high followed by standardized feasibility when available. Full mechanisms, eight dimensions, evidence limits, sources, capacity notes and eligibility conditions are in the HTML/CSV.', '',
-          '| Pathway | Predictive signal: MAE increase [95% descriptive interval] | Attainable low/base/high | Evidence and eligibility | Cost/horizon | Recommendation / ranking stability |',
-          '| --- | --- | --- | --- | --- | --- |']
-    for r in table.to_dict('records'):
-        signal = 'Outside R1' if not r['factor_in_r1'] else f"{fmt(r['predictive_signal'])} [{fmt(r['signal_low'])}, {fmt(r['signal_high'])}]; {fmt(r['positive_partitions'])}/6 positive"
-        move = 'U / U / U'
-        if r['estimate_status'] == 'government_assumption_scenario':
-            move = ' / '.join(fmt(r['delta_raw_'+x]) for x in ['low','base','high'])+' jobs; scenario only'
-        md.append(f"| {r['pathway_id']} {r['program']} → `{r['factor']}` | {signal} | {move} | {r['design_grade']}; {r['alignment']}. Eligibility: {r['eligibility']} | {r['cost_detail']} Horizon: {r['horizon_years']} years. | **{r['recommendation_status']}**. {r['recommendation']} {r['ranking_stability']} |")
-    md += ['', '## Repeated predictive reliance', '',
-           'Thirty permutations per held-out fold for 38 source factors and ten non-overlapping domains; 34 saved FULL models replayed across six fivefold partitions and the separate four-region stress test. Regional/company entity structure and the four interactions are preserved. Primary summaries score original49; added50/all99 are separately labeled. Regional shuffles use all metros in each outer held-out fold, including added metros. This differs from the older matched-original49-only shuffle pool, so old/new importance changes are not a paired model comparison. Intervals resample whole metros after averaging shuffles and partitions and omit full source, spatial and selection uncertainty. Sign counts use a 1e-12 numerical tolerance; raw values are retained.', '',
-           '| Domain | Mean count-MAE increase | Descriptive interval | Positive partitions |', '| --- | ---: | --- | ---: |']
-    for r in domain.itertuples():
-        md.append(f'| {names[r.signal_id]} | {fmt(r.count_mae)} | [{fmt(r.count_mae_low)}, {fmt(r.count_mae_high)}] | {r.positive_partitions}/6 |')
-    md += ['', 'A strong domain signal cannot be assigned to a convenient member; domain/member signals are never summed. Joint company-context shuffling preserves the entire roster of company trait bundles and therefore leaves aggregate counts invariant to numerical precision, although firm-level probability losses can change. This is not evidence that company context has no predictive value. Predictive importance supplies no beneficial direction or causal HQ effect. The unchanged benchmark has no validated negative Atlanta sector gap; Transportation concentration does not establish retention risk.', '',
-           '## Reproduction', '',
-           'Run `sh incentive_weighting/run.sh diagnostics`, then `sh incentive_weighting/run.sh build`, then `sh incentive_weighting/run.sh verify`. Diagnostics replay saved fits without retraining; build is offline from curated evidence. Reproduction overwrites only generated application outputs. The old research preparation script is not run and the original templates remain unchanged. Read [APPLICATION_README.md](APPLICATION_README.md) for file roles and update rules.', '']
-    (ROOT/'DIRECTION_RECOMMENDATIONS.md').write_text('\n'.join(md))
-    e = html.escape
-    headers = ['Program → factor','Predictive signal','Attainable change','Evidence quality','Eligibility','Cost / horizon','Recommendation / stability']
-    body = []
-    for r in table.to_dict('records'):
-        signal = 'Outside R1' if not r['factor_in_r1'] else f"{fmt(r['predictive_signal'])} [{fmt(r['signal_low'])}, {fmt(r['signal_high'])}]"
-        group = f"Domain context: {r['source_block']} {fmt(r['group_signal'])} [{fmt(r['group_low'])}, {fmt(r['group_high'])}]. Not added to factor signal."
-        move = 'U / U / U — net effects unestimated'
-        if r['estimate_status'] == 'government_assumption_scenario':
-            move = ' / '.join(fmt(r['delta_raw_'+x]) for x in ['low','base','high'])+' jobs (assumption scenario)'
-        fs = ' / '.join(fmt(r['feasibility_'+x]) for x in ['low','base','high'])
-        ss = ' / '.join(fmt(r['score_'+x]) for x in ['low','base','high'])
-        dimensions = '; '.join(f'{name.replace("_"," ")}: {r[name]}' for name in cfg['dimension_order'])
-        source_links = ', '.join(f'<a href="#source-{e(s)}">{e(s)}</a>' for s in r['sources'].split(';'))
-        cells = [f'<b>{e(r["pathway_id"])} · {e(r["program"])}</b><br><code>{e(r["factor"])}</code><p>{e(r["target"])}</p><details><summary>Mechanism and review dimensions</summary><p>{e(r["mechanism"])}</p><p>{e(dimensions)}</p><p>Ordinal judgments are not numerical feasibility weights.</p></details>',
-                 f'<b>{e(signal)}</b><p>{fmt(r["positive_partitions"])}/6 positive partitions; split range {fmt(r["signal_split_min"])}–{fmt(r["signal_split_max"])}; region stress {fmt(r["regional_stress_signal"])}.</p><details><summary>Domain and interpretation</summary><p>{e(group)}</p><p>Original49; count-MAE increase. Descriptive fixed-prediction intervals. No causal direction.</p></details>',
-                 f'<b>{e(move)}</b><p>Feasibility SD: {e(fs)}<br>Index: {e(ss)}</p><p>{e(r["capacity_ceiling_note"])}</p><details><summary>Units and assumptions</summary><p>{e(r["attainable_change_units"])}</p><p>Baseline {fmt(r["raw_baseline"])}; transformed reference SD {fmt(r["reference_sd"])}.</p><p>{e(r["beneficial_direction"])}</p><p>Conservative base index: {fmt(r["conservative_score_base"])}.</p></details>',
-                 f'<b>{e(r["design_grade"])}</b><p>{e(r["alignment"])}</p><p>{e(r["effect_gap"])}</p><p>Evidence: {e(r["evidence_ids"])}<br>Sources: {source_links}</p>',
-                 f'<b>{e(r["scope"])}</b><p>Gate: {e(str(r["eligibility_gate"]))}</p><p>{e(r["eligibility"])}</p>',
-                 f'<p>{e(r["cost_detail"])}</p><b>{r["horizon_years"]} years</b><p>{e(r["timing_detail"])}</p><p>Full comparable PV cost: {fmt(r["public_cost_pv_2026_usd"])}</p>',
-                 f'<b class="status">{e(r["recommendation_status"])}</b><p>{e(r["recommendation"])}</p><p>{e(r["ranking_stability"])}</p><small>{e(r["estimate_status"])}</small>']
-        body.append(f'<tr data-status="{e(r["recommendation_status"])}">'+''.join(f'<td>{c}</td>' for c in cells)+'</tr>')
-    source_html = ''.join(f'<li id="source-{e(s["source_id"])}"><b>{e(s["source_id"])}</b> <a href="{e(s["url"])}">{e(s["title"])}</a>. {e(s["publication_date"])}. {e(s["locator"])}. {e(s["limitation"])}</li>' for s in sources if s['source_id'] in {x for r in table.sources for x in r.split(';')})
-    statuses = list(dict.fromkeys(table.recommendation_status))
-    output = f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Incentive direction recommendations</title>
-<style>body{{font:15px/1.5 system-ui,sans-serif;margin:28px;color:#172b3a;background:#f5f7f8}}h1{{font-size:30px;margin-bottom:8px}}.intro{{max-width:1100px}}.notice{{padding:18px;background:#fff3d6;border-left:5px solid #b47e16}}.controls{{display:flex;gap:12px;margin:22px 0;align-items:center;flex-wrap:wrap}}input,select{{font:inherit;padding:10px;border:1px solid #bbc8cf;border-radius:6px}}input{{min-width:300px}}.scroll{{overflow:auto;background:white;border:1px solid #cad5db}}table{{border-collapse:collapse;width:100%;min-width:1900px;table-layout:fixed}}th,td{{padding:15px;vertical-align:top;text-align:left;border-bottom:1px solid #dce4e8;overflow-wrap:anywhere}}th{{position:sticky;top:0;background:#173e50;color:white}}td:nth-child(1){{width:18%}}td p{{margin:9px 0}}td small{{color:#536777}}code{{font-size:12px}}details{{margin:12px 0}}summary{{cursor:pointer;color:#13677c}}a{{color:#08677e}}.status{{color:#81530a}}li{{margin:12px 0}}[hidden]{{display:none}}@media print{{.controls{{display:none}}body{{margin:0;background:white;font-size:10px}}table{{min-width:0}}th,td{{padding:5px}}details{{display:block}}}}</style>
-<h1>Evidence-informed incentive direction recommendations</h1><p>28 November 2026 · Expanded R1 FULL_RAW preserved · Program-to-factor assessment</p>
-<div class="intro"><p>{e(headline)}</p><p class="notice"><b>Read the labels before the numbers.</b> U means unknown, not zero. No pathway currently earns Supported direction. Announced opportunities are capacity anchors, not causal job estimates. The one numerical net-effect row is an explicitly labeled government-assumption scenario. Recommendations are conditional policy directions, with no spending amount or expected HQ gain implied.</p><p>Each row defines a program, measurement, target, scope, cost and horizon. Expand row details for the mechanism and all eight review dimensions. Factor and domain importances overlap and are not added. Evidence records and source locators remain auditable.</p><p><a href="../DIRECTION_RECOMMENDATIONS.md">Methods and findings</a> · <a href="../tables/incentive_direction_recommendations.csv">Full table CSV</a> · <a href="../tables/application_evidence_records.csv">Evidence records</a> · <a href="planning_scenarios.csv">Planning grid</a></p></div>
-<div class="controls"><input id="query" type="search" placeholder="Search programs, factors or evidence" aria-label="Search table"><select id="status" aria-label="Filter recommendation"><option value="">All recommendation labels</option>{''.join(f'<option>{e(s)}</option>' for s in statuses)}</select><span id="count"></span></div>
-<div class="scroll"><table><thead><tr>{''.join(f'<th>{e(h)}</th>' for h in headers)}</tr></thead><tbody>{''.join(body)}</tbody></table></div>
-<h2>Sources used in this table</h2><p>Design grade and alignment are distinct. Current program rules do not establish additional effects. One analyst performed extraction and a consistency pass; no independent second review is claimed.</p><ul>{source_html}</ul>
-<script>const rows=[...document.querySelectorAll('tbody tr')];const query=document.querySelector('#query'),status=document.querySelector('#status');function filter(){{let n=0;for(const row of rows){{row.hidden=!(row.textContent.toLowerCase().includes(query.value.toLowerCase())&&(!status.value||row.dataset.status===status.value));if(!row.hidden)n++;}}document.querySelector('#count').textContent=n+' of '+rows.length+' pathways';}}query.addEventListener('input',filter);status.addEventListener('change',filter);filter();</script></html>'''
-    (ROOT/'reports/incentive_direction_recommendations.html').write_text(output)
-    write_json(ROOT/'reports/application_build.json', dict(pathways=len(table), local_pathways=int(table.pathway_id.str.startswith('L').sum()),
-               external_references=int(table.pathway_id.str.startswith('R').sum()), evidence_records=len(evidence['evidence_records']),
-               empirical_numerical_weights=0, numerical_planning_scenarios=int(table.estimate_status.eq('government_assumption_scenario').sum()),
-               recommendation_counts=table.recommendation_status.value_counts().to_dict(), scenario_grid_rows=len(read(ROOT/'reports/planning_scenarios.csv')),
-               independent_reviewers=1, protocol_sha256=sha(ROOT/'APPLICATION_PROTOCOL.md'), built_utc=datetime.now(timezone.utc).isoformat()))
+def winners(paths,weights,case='base',city=False):
+    out={}
+    for factor,group in paths.assign(value=feasible(paths,weights,case,city)).groupby('factor',sort=False):
+        ok=group[group.gate.eq(1)]
+        if city:ok=ok[~ok.requires_state_partner]
+        complete=ok.dropna(subset=['value'])
+        if ok.empty:out[factor]=(0.,'','','')
+        elif complete.empty:out[factor]=(np.nan,'','','')
+        else:
+            top=complete[complete.value.ge(complete.value.max()-1e-10)].sort_values(['program_id','pathway_id'])
+            out[factor]=(float(top.value.iloc[0]),top.pathway_id.iloc[0],top.program.iloc[0],';'.join(sorted(top.program_id.unique())))
+    return out
 
+def build():
+    cfg=load(ROOT/'config/scoring_rubric.json'); profiles={p['id']:p for p in load(ROOT/'config/program_profiles.json')['programs']}
+    register=read(ROOT/'tables/parameter_assessment.csv'); paths=make_pathways(register,profiles)
+    save(ROOT/'tables/scored_program_inventory.csv',[dict(program_id=p['id'],program=p['name'],source_ids=';'.join(p['sources']),requires_state_partner=p['partner'],availability_gate=p['availability'],eligibility=p['eligibility'],basis=p['basis']) for p in profiles.values()])
+    audit=[dict(pathway_id=r['pathway_id'],factor=r['factor'],program_id=r['program_id'],dimension=d,low=r[d+'_low'],base=r[d],high=r[d+'_high'],
+                source_ids=r['source_ids'],rationale=r[d+'_rationale'],basis='Analyst rating: source provides facts, not score') for r in paths.to_dict('records') for d in DIMS]
+    save(ROOT/'tables/scoring_dimension_audit.csv',audit)
+    signals=read(ROOT/'reports/predictive_signals.csv')
+    factors=signals[signals.population.eq('original49') & signals.signal_type.eq('factor')].copy()
+    factors['factor']=factors.signal_id;factors['factor_label']=factors.factor.map(label)
+    factors['predictive_share_pct']=share(positive(factors.count_mae))
+    factors['predictive_rank']=factors.predictive_share_pct.where(factors.predictive_share_pct.gt(0)).rank(method='min',ascending=False)
+    factors['source_block']=factors.factor.map(register.set_index('feature').source_block)
+    factors['raw_importance_note']='Model-reliance index share, not additive explained HQ presence; raw negative values retained.'
+    base=winners(paths,cfg['base_weights']);city=winners(paths,cfg['base_weights'],city=True)
+    low=winners(paths,cfg['base_weights'],'low');high=winners(paths,cfg['base_weights'],'high')
+    table=factors.copy()
+    for key,pos in [('feasibility_pct',0),('best_pathway',1),('best_program',2),('tied_best_program_ids',3)]:
+        table[key]=[base.get(f,(0,'','',''))[pos] for f in table.factor]
+    for key,win in [('feasibility_low_pct',low),('feasibility_high_pct',high),('city_only_feasibility_pct',city)]:
+        table[key]=[win.get(f,(0,'','',''))[0] for f in table.factor]
+    table['combined_score']=table.predictive_share_pct*table.feasibility_pct/100
+    table['adjusted_priority_pct']=share(table.combined_score)
+    table['adjusted_rank']=table.combined_score.where(table.combined_score.gt(1e-12)).rank(method='min',ascending=False)
+    table['rank_change']=table.predictive_rank-table.adjusted_rank
+    table['city_only_priority_pct']=share(table.predictive_share_pct*table.city_only_feasibility_pct/100)
+    table['source_ids']=table.best_pathway.map(paths.set_index('pathway_id').source_ids).fillna('')
+    chosen=paths.set_index('pathway_id')
+    for field in ['eligibility','gate_reason','confidence',*DIMS]:
+        table[field]=table.best_pathway.map(chosen[field])
+    table['recommendation']=[('Conditional relative incentive priority' if a>0 else 'No positive incremental predictive signal; pathway may have other value' if i<=1e-12 else
+                             'Predictive context / no identified current exact-factor pathway') for a,i in zip(table.combined_score,table.count_mae)]
+    table['empirical_factor_effect']='Unestimated; index is not a success probability or fraction of factor moved'
+    table['scope']=cfg['scope'];table['horizon_years']=5;table['planning_budget_pv_2026_usd']=1000000
+    split=read(ROOT/'reports/signal_partition_summary.csv');split=split[split.population.eq('original49')].set_index(['partition','signal_id'])
+    predictive={'repeat_mean':factors.set_index('factor').count_mae,'lower_interval':factors.set_index('factor').count_mae_low}
+    for name in ['provided',*[f'random_{i}' for i in range(1,6)]]:predictive[name]=split.loc[name].count_mae.reindex(table.factor)
+    grid=[]
+    for (wn,weights),case,scope,(pn,raw) in itertools.product(cfg['weight_scenarios'].items(),['low','base','high'],['city','partners'],predictive.items()):
+        win=winners(paths,weights,case,scope=='city');p=share(positive(raw.reindex(table.factor).to_numpy()))
+        f=np.array([win.get(x,(0,'','',''))[0] for x in table.factor]);a=p*f/100;w=share(a)
+        rmin=pd.Series(a).where(a>1e-12).rank(method='min',ascending=False).to_numpy()
+        rmax=pd.Series(a).where(a>1e-12).rank(method='max',ascending=False).to_numpy()
+        scenario=f'{wn}|{case}|{scope}|{pn}'
+        grid.extend(dict(scenario=scenario,factor=x,predictive_share_pct=p[i],feasibility_pct=f[i],combined_score=a[i],priority_pct=w[i],
+                         rank_min=rmin[i],rank_max=rmax[i],top_three=bool(rmax[i]<=3),best_pathway=win.get(x,(0,'','',''))[1]) for i,x in enumerate(table.factor))
+    grid=save(ROOT/'reports/scoring_scenarios.csv',grid)
+    stability=grid.groupby('factor').agg(rank_min=('rank_min','min'),rank_max=('rank_max','max'),top_three_grid_fraction=('top_three','mean'),
+                ranked_grid_cases=('rank_min','count'),priority_min_pct=('priority_pct','min'),priority_max_pct=('priority_pct','max')).reset_index()
+    stability['grid_cases']=grid.scenario.nunique();save(ROOT/'reports/scoring_stability.csv',stability)
+    table=table.merge(stability,on='factor',validate='one_to_one')
+    for child,parent in PARENTS.items():
+        factors=pd.concat([factors,pd.DataFrame([dict(factor=child,factor_label=label(child),source_block='Derived interaction',raw_importance_note='Inherits '+parent+'; no independent share')])],ignore_index=True)
+        table=pd.concat([table,pd.DataFrame([dict(factor=child,factor_label=label(child),source_block='Derived interaction',recommendation='Inherit '+parent+'; no separate policy weight',empirical_factor_effect='Dependent input')])],ignore_index=True)
+    for nonr1 in ['project_property_carrying_cost_pv','usable_project_sites']:
+        value,pid,name,ties=base[nonr1]
+        extra=dict(factor=nonr1,factor_label=label(nonr1),source_block='Complementary project measure',feasibility_pct=value,
+                best_pathway=pid,best_program=name,tied_best_program_ids=ties,source_ids=paths.set_index('pathway_id').loc[pid,'source_ids'],
+                recommendation='Practical project pathway outside R1; no borrowed predictive share or combined rank',empirical_factor_effect='Direct project outcomes require separate evaluation',
+                scope=cfg['scope'],horizon_years=5,planning_budget_pv_2026_usd=1000000)
+        extra.update({field:chosen.loc[pid,field] for field in ['eligibility','gate_reason','confidence',*DIMS]})
+        table=pd.concat([table,pd.DataFrame([extra])],ignore_index=True)
+    factors=factors.sort_values(['predictive_share_pct','factor'],ascending=[False,True],na_position='last')
+    table=table.sort_values(['adjusted_priority_pct','predictive_share_pct','factor'],ascending=[False,False,True],na_position='last')
+    save(ROOT/'tables/factor_predictive_strength.csv',factors);save(ROOT/'tables/factor_practical_priorities.csv',table)
+    for case in ['low','base','high']:paths['feasibility_'+case+'_pct']=feasible(paths,cfg['base_weights'],case)
+    save(ROOT/'tables/pathway_feasibility_scores.csv',paths);save(ROOT/'tables/incentive_direction_recommendations.csv',paths)
+    save(ROOT/'tables/application_factor_coverage.csv',[dict(feature=r.feature,source_block=r.source_block,
+          pathway_ids=';'.join(paths.loc[paths.factor.eq(r.feature),'pathway_id']),
+          treatment='Inherit '+PARENTS[r.feature] if r.feature in PARENTS else 'Source factor; retain raw signal and context/gate status') for r in register.itertuples()])
+    meanings={'predictive_share_pct':'Normalized positive source-factor MAE importance; totals 100%, not additive explanation',
+      'feasibility_pct':'Highest complete eligible 0-3 rubric pathway index /100; not success probability or attainable fraction',
+      'combined_score':'Predictive share times feasibility/100 before normalization',
+      'adjusted_priority_pct':'Normalized positive combined score; relative incentive direction, not spending share',
+      'top_three_grid_fraction':'Fraction of the declared 240 cases with maximum tied rank <=3; not statistical confidence',
+      'rank_min':'Best rank among positive modeled products in the grid; blank when never ranked',
+      'rank_max':'Worst rank among positive modeled products in the grid; blank when never ranked',
+      'source_ids':'References in sources/scoring_sources.json and SCORING_SOURCES.md',
+      'tied_best_program_ids':'All equal-scoring routes; displayed lowest-ID label does not imply superiority'}
+    save(ROOT/'tables/application_data_dictionary.csv',[dict(field=c,meaning=meanings.get(c,c.replace('_',' ')+'; see protocol and source audit'),missing='Blank: unestimated/not applicable; zero index: explicit gate/no positive modeled product, not zero causal effect') for c in table.columns])
+    summary=dict(version='2.0',date='2026-11-30',factor_rows=len(factors),source_factors=38,dependent_inputs=4,practical_rows=len(table),pathways=len(paths),
+                 dimensions=8,scenario_cases=int(grid.scenario.nunique()),ranked_factors=int(table.adjusted_priority_pct.gt(0).sum()),
+                 predictive_share_total=float(factors.predictive_share_pct.sum()),adjusted_share_total=float(table.adjusted_priority_pct.sum()),raw_combined_total=float(table.combined_score.sum()),
+                 predictive_mass_with_modeled_pathway=float(table.loc[table.feasibility_pct.gt(0),'predictive_share_pct'].sum()),factor_assessment_coverage_pct=100,
+                 empirical_local_factor_effect_coverage_pct=0,scoring_sources=len(load(ROOT/'sources/scoring_sources.json')['sources']),new_model_fits=0,
+                 interpretation='Conditional relative investment directions; no causal/budget interpretation')
+    summary['input_hashes']={str(p.relative_to(REPO)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [ROOT/'config/scoring_rubric.json',ROOT/'config/program_profiles.json',ROOT/'sources/scoring_sources.json',ROOT/'scripts/application_build.py']}
+    (ROOT/'reports/scoring_summary.json').write_text(json.dumps(summary,indent=2)+'\n')
+    (ROOT/'reports/application_build.json').write_text(json.dumps(summary,indent=2)+'\n')
+    render(factors,table,paths,summary)
+    print(json.dumps(summary,indent=2),flush=True)
 
-def main():
-    report(*build_tables())
-    print('Built detailed CSV, filterable HTML, findings, evidence tables and planning-scenario grid.', flush=True)
+def fmt(x):
+    if pd.isna(x):return '—'
+    return f'{x:.2f}' if isinstance(x,(float,np.floating,int,np.integer)) and not isinstance(x,bool) else str(x)
 
+def html_table(title,data,columns,notice):
+    e=html.escape
+    rows=[]
+    for r in data.to_dict('records'):
+        cells=[]
+        for k,_ in columns:
+            content=e(fmt(r.get(k)))
+            if k=='factor_label' and 'feasibility_pct' in r:
+                dimensions='; '.join(d.replace('_',' ')+': '+fmt(r.get(d)) for d in DIMS)
+                content+='<details><summary>Pathway details</summary><p>'+e(fmt(r.get('factor','')))+'<br>'+e(fmt(r.get('best_pathway','')))+'<br>'+e(fmt(r.get('source_ids','')))+'<br>'+e(fmt(r.get('tied_best_program_ids','')))+' (tied program IDs)</p><p>'+e(fmt(r.get('eligibility','Not applicable to independent factor scoring')))+'<br>'+e(fmt(r.get('confidence','')))+'<br>'+e(dimensions)+'</p><p>Five-year horizon; $1m PV planning envelope. Full actual cost/dose and participant/project eligibility require verification. No appropriation implied.</p><p>'+e(fmt(r.get('empirical_factor_effect','')))+'<br>'+e(fmt(r.get('recommendation','')))+'<br>City-led priority: '+e(fmt(r.get('city_only_priority_pct')))+'%</p></details>'
+            cells.append('<td>'+content+'</td>')
+        rows.append('<tr>'+''.join(cells)+'</tr>')
+    return f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}</title>
+<style>body{{font:15px/1.5 system-ui;margin:28px;color:#193340;background:#f5f7fa}}.notice{{max-width:1150px;background:#fff2d0;padding:18px;border-left:5px solid #ba841d}}.scroll{{overflow:auto}}table{{border-collapse:collapse;min-width:1400px;background:white}}th,td{{text-align:left;padding:12px;border-bottom:1px solid #d5e0e6;vertical-align:top;max-width:300px;overflow-wrap:anywhere}}th{{background:#173e50;color:white}}input{{font:inherit;padding:10px;min-width:320px;margin:18px 0}}a{{color:#086780}}[hidden]{{display:none}}</style>
+<h1>{e(title)}</h1><p>Version 2 · 30 November 2026 · HQ benchmark unchanged</p><p class="notice">{e(notice)}</p>
+<p><a href="../results.md">Findings</a> · <a href="../process.md">Process</a> · <a href="../../incentive_weighting/SCORING_SOURCES.md">Scoring sources</a> · <a href="../../incentive_weighting/SCORING_FRAMEWORK.md">Equations and rubric</a> · <a href="../../incentive_weighting/tables/pathway_feasibility_scores.csv">All pathway scores</a></p>
+<input type="search" id="search" aria-label="Search factors and programs" placeholder="Search factors or programs"><span id="count"></span><div class="scroll"><table><thead><tr>{''.join('<th>'+e(t)+'</th>' for _,t in columns)}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>
+<script>const rows=[...document.querySelectorAll('tbody tr')],q=document.querySelector('#search');function filter(){{let n=0;for(const row of rows){{row.hidden=!row.textContent.toLowerCase().includes(q.value.toLowerCase());if(!row.hidden)n++;}}document.querySelector('#count').textContent=n+' / '+rows.length+' rows';}}q.addEventListener('input',filter);filter();</script></html>'''
 
-if __name__ == '__main__':
-    main()
+def render(factors,table,paths,s):
+    dest=FINDINGS/'deliverables';dest.mkdir(parents=True,exist_ok=True)
+    c1=[('factor_label','Factor'),('factor','Exact input'),('source_block','Domain'),('count_mae','Raw MAE increase'),('count_mae_low','Descriptive interval low'),
+        ('count_mae_high','Descriptive interval high'),('predictive_share_pct','Predictive share %'),('predictive_rank','Rank'),('positive_partitions','Positive partitions /6'),('raw_importance_note','Interpretation')]
+    c2=[('factor_label','Factor / details'),('predictive_share_pct','Predictive %'),('best_program','Highest-scoring modeled route'),('feasibility_low_pct','Feasibility low'),
+        ('feasibility_pct','Feasibility /100'),('feasibility_high_pct','Feasibility high'),('adjusted_priority_pct','Adjusted share %'),('adjusted_rank','Rank'),
+        ('rank_min','Grid best rank'),('rank_max','Grid worst rank'),('top_three_grid_fraction','Top-three grid fraction'),('ranked_grid_cases','Ranked cases /240')]
+    notices=['38 source factors have normalized positive-importance shares totaling 100%; four derived inputs inherit parents. Raw negative values remain. Shares describe model reliance, not additive explained HQ presence. Correlations and uncertainty matter.',
+      f'Feasibility is an analyst index, not a success probability or fraction moved. Adjusted shares total 100% of positive combined scores. Absolute combined total: {s["raw_combined_total"]:.2f}/100. Modeled-route coverage: {s["predictive_mass_with_modeled_pathway"]:.2f}% of original positive predictive mass. No automatic budget allocation. Grid frequencies are not confidence levels.']
+    for name,data,cols,notice,title in zip(['deliverable_1_hq_predictive_strength','deliverable_2_practical_incentive_priorities'],[factors,table],[c1,c2],notices,
+            ['Deliverable 1: What helps predict HQ presence','Deliverable 2: Where practical incentive opportunities appear strongest']):
+        save(dest/(name+'.csv'),data)
+        markup=html_table(title,data,cols,notice);(dest/(name+'.html')).write_text(markup)
+        local=markup.replace('href="../results.md"','href="../../findings/results.md"').replace('href="../process.md"','href="../../findings/process.md"').replace('href="../../incentive_weighting/','href="../')
+        (ROOT/'reports'/(name+'.html')).write_text(local)
+    lines=['# Quantitative incentive direction results','','Version 2 · 30 November 2026. HQ benchmark and saved diagnostics unchanged.','',
+       f'Predictive shares total {s["predictive_share_total"]:.2f}%; adjusted shares total {s["adjusted_share_total"]:.2f}%. Absolute combined total: {s["raw_combined_total"]:.2f}/100. Modeled-route coverage: {s["predictive_mass_with_modeled_pathway"]:.2f}% of original positive predictive mass. Empirical local factor-effect coverage remains zero.','',
+       '| Factor | Predictive % | Feasibility /100 | Adjusted % | Program route |','| --- | ---: | ---: | ---: | --- |']
+    for r in table[table.adjusted_priority_pct.gt(0)].head(8).itertuples():lines.append(f'| {r.factor_label} | {r.predictive_share_pct:.2f} | {r.feasibility_pct:.2f} | {r.adjusted_priority_pct:.2f} | {r.best_program} |')
+    lines+=['','These are conditional relative incentive directions, not causal effects or spending percentages. All tied routes remain visible; display tie-breaking does not establish superiority. Population, GDP and management-company concentration remain important predictive context where no independent exact-factor route is identified.','',
+       'Five weight vectors × three assessment bounds × eight predictive cases × two scopes = 240 explicit grid cases. Top-three fractions describe this grid, not confidence. City-led and named-partner scopes are distinct. Zero base shares do not establish a program has no public value.','',
+       'See [equations and rubric](SCORING_FRAMEWORK.md), [scoring sources](SCORING_SOURCES.md), [Deliverable 1](../findings/deliverables/deliverable_1_hq_predictive_strength.html) and [Deliverable 2](../findings/deliverables/deliverable_2_practical_incentive_priorities.html).','']
+    (ROOT/'DIRECTION_RECOMMENDATIONS.md').write_text('\n'.join(lines))
+
+if __name__=='__main__':build()
