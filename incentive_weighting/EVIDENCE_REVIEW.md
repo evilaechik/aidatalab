@@ -1,3 +1,5 @@
+> Background research snapshot: 28 November 2026. Current version-2 indices and deliverables are in [README.md](README.md), [SCORING_FRAMEWORK.md](SCORING_FRAMEWORK.md) and [SCORING_SOURCES.md](SCORING_SOURCES.md). This retained research content is not the current numerical-results specification.
+
 # Evidence review: incentives, reach and success measures
 
 Review date: 28 November 2026. This is a targeted review of original research, official program rules, public performance reports and audits. It is not an exhaustive systematic review or a new causal evaluation. The [source registry](sources/source_registry.csv) records publication dates, access limits, study type and transfer cautions. Current program descriptions establish possible tools; they do not establish their marginal effects.

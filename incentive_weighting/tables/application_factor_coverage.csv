@@ -1,43 +1,43 @@
-feature,source_block,policy_role,linked_pathways,treatment
-log_msa_private_employment,Scale and growth,predictive_context,L01;L12;L15;L16;L19;R01;R03,Program-specific assessment in final table
-log_msa_population,Scale and growth,predictive_context,R04,Program-specific assessment in final table
-log_msa_gdp,Scale and growth,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
-msa_private_employment_growth_q4_2023_2024,Scale and growth,indirect_outcome_proxy,,Retained predictive/segmentation context; no independently established policy effect
-msa_population_growth_2023_2024,Scale and growth,indirect_outcome_proxy,,Retained predictive/segmentation context; no independently established policy effect
-bachelors_plus_share_2024,Education,proxy_mismatch,L11,Program-specific assessment in final table
-log_median_household_income,Household costs and access,indirect_outcome_proxy,,Retained predictive/segmentation context; no independently established policy effect
-log_median_gross_rent,Household costs and access,proxy_mismatch,L03,Program-specific assessment in final table
-transit_commute_share_2024,Household costs and access,indirect_outcome_proxy,L06,Program-specific assessment in final table
-regional_price_parity_2024,Household costs and access,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
-log_msa_private_average_pay,Pay levels and relative wages,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
-private_establishments_per_1000_jobs,Employer establishment density,conditional_mechanism_proxy,L05;L07;L08,Program-specific assessment in final table
-cbp_manufacturing_share_2023,Industry structure,conditional_mechanism_proxy,L04,Program-specific assessment in final table
-cbp_retail_share_2023,Industry structure,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
-cbp_transport_warehousing_share_2023,Industry structure,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
-cbp_information_share_2023,Industry structure,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
-cbp_finance_insurance_share_2023,Industry structure,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
-cbp_professional_technical_share_2023,Industry structure,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
-cbp_health_social_share_2023,Industry structure,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
-soc_management_jobs_per_1000,Occupational job composition,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
-soc_management_wage_us_relative,Pay levels and relative wages,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
-soc_business_financial_jobs_per_1000,Occupational job composition,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
-soc_business_financial_wage_us_relative,Pay levels and relative wages,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
-soc_computer_math_jobs_per_1000,Occupational job composition,conditional_mechanism_proxy,L10;L13;L14,Program-specific assessment in final table
-soc_computer_math_wage_us_relative,Pay levels and relative wages,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
-soc_architecture_engineering_jobs_per_1000,Occupational job composition,conditional_mechanism_proxy,L09,Program-specific assessment in final table
-soc_architecture_engineering_wage_us_relative,Pay levels and relative wages,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
-soc_legal_jobs_per_1000,Occupational job composition,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
-soc_legal_wage_us_relative,Pay levels and relative wages,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
-soc_office_admin_jobs_per_1000,Occupational job composition,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
-soc_office_admin_wage_us_relative,Pay levels and relative wages,predictive_context,,Retained predictive/segmentation context; no independently established policy effect
-log_company_revenue,Company context,segmentation_or_control,,Retained predictive/segmentation context; no independently established policy effect
-log_company_workforce,Company context,segmentation_or_control,,Retained predictive/segmentation context; no independently established policy effect
-company_broad_industry,Company context,segmentation_or_control,,Retained predictive/segmentation context; no independently established policy effect
-ownership_listing_type_2025,Company context,segmentation_or_control,,Retained predictive/segmentation context; no independently established policy effect
-tech_x_computer_math_intensity,Derived interactions,inherit_underlying_pathway,,Dependent interaction; no independent weight
-financials_x_finance_share,Derived interactions,inherit_underlying_pathway,,Dependent interaction; no independent weight
-health_care_x_health_share,Derived interactions,inherit_underlying_pathway,,Dependent interaction; no independent weight
-industrial_x_manufacturing_share,Derived interactions,inherit_underlying_pathway,,Dependent interaction; no independent weight
-cbp_management_employment_share_2023,Management-company industry,conditional_mechanism_proxy,L18,Program-specific assessment in final table
-bds_establishment_entry_rate_2023,Business dynamics,conditional_mechanism_proxy,,Retained predictive/segmentation context; no independently established policy effect
-bds_establishment_exit_rate_2023,Business dynamics,conditional_mechanism_proxy,L17,Program-specific assessment in final table
+feature,source_block,pathway_ids,treatment
+log_msa_private_employment,Scale and growth,Q001;Q002;Q003;Q087;Q093;Q095;Q097,Source factor; retain raw signal and context/gate status
+log_msa_population,Scale and growth,Q004,Source factor; retain raw signal and context/gate status
+log_msa_gdp,Scale and growth,Q005;Q006;Q007,Source factor; retain raw signal and context/gate status
+msa_private_employment_growth_q4_2023_2024,Scale and growth,Q008;Q009;Q010;Q088,Source factor; retain raw signal and context/gate status
+msa_population_growth_2023_2024,Scale and growth,Q011,Source factor; retain raw signal and context/gate status
+bachelors_plus_share_2024,Education,Q012;Q013,Source factor; retain raw signal and context/gate status
+log_median_household_income,Household costs and access,Q014;Q015;Q016,Source factor; retain raw signal and context/gate status
+log_median_gross_rent,Household costs and access,Q017,Source factor; retain raw signal and context/gate status
+transit_commute_share_2024,Household costs and access,Q018,Source factor; retain raw signal and context/gate status
+regional_price_parity_2024,Household costs and access,Q019,Source factor; retain raw signal and context/gate status
+log_msa_private_average_pay,Pay levels and relative wages,Q020;Q021;Q022;Q090;Q092;Q094;Q096,Source factor; retain raw signal and context/gate status
+private_establishments_per_1000_jobs,Employer establishment density,Q023;Q024;Q025;QX1,Source factor; retain raw signal and context/gate status
+cbp_manufacturing_share_2023,Industry structure,Q026;Q027,Source factor; retain raw signal and context/gate status
+cbp_retail_share_2023,Industry structure,Q028;Q029,Source factor; retain raw signal and context/gate status
+cbp_transport_warehousing_share_2023,Industry structure,Q030;Q031,Source factor; retain raw signal and context/gate status
+cbp_information_share_2023,Industry structure,Q032;Q033;Q034,Source factor; retain raw signal and context/gate status
+cbp_finance_insurance_share_2023,Industry structure,Q035;Q036,Source factor; retain raw signal and context/gate status
+cbp_professional_technical_share_2023,Industry structure,Q037;Q038;Q039,Source factor; retain raw signal and context/gate status
+cbp_health_social_share_2023,Industry structure,Q040;Q041,Source factor; retain raw signal and context/gate status
+soc_management_jobs_per_1000,Occupational job composition,Q042;Q043;Q044,Source factor; retain raw signal and context/gate status
+soc_management_wage_us_relative,Pay levels and relative wages,Q045;Q046;Q047,Source factor; retain raw signal and context/gate status
+soc_business_financial_jobs_per_1000,Occupational job composition,Q048;Q049;Q050,Source factor; retain raw signal and context/gate status
+soc_business_financial_wage_us_relative,Pay levels and relative wages,Q051;Q052;Q053,Source factor; retain raw signal and context/gate status
+soc_computer_math_jobs_per_1000,Occupational job composition,Q054;Q055;Q056;Q089;Q091,Source factor; retain raw signal and context/gate status
+soc_computer_math_wage_us_relative,Pay levels and relative wages,Q057;Q058;Q059,Source factor; retain raw signal and context/gate status
+soc_architecture_engineering_jobs_per_1000,Occupational job composition,Q060;Q061;Q062,Source factor; retain raw signal and context/gate status
+soc_architecture_engineering_wage_us_relative,Pay levels and relative wages,Q063;Q064;Q065,Source factor; retain raw signal and context/gate status
+soc_legal_jobs_per_1000,Occupational job composition,Q066;Q067;Q068,Source factor; retain raw signal and context/gate status
+soc_legal_wage_us_relative,Pay levels and relative wages,Q069;Q070;Q071,Source factor; retain raw signal and context/gate status
+soc_office_admin_jobs_per_1000,Occupational job composition,Q072;Q073;Q074,Source factor; retain raw signal and context/gate status
+soc_office_admin_wage_us_relative,Pay levels and relative wages,Q075;Q076;Q077,Source factor; retain raw signal and context/gate status
+log_company_revenue,Company context,,Source factor; retain raw signal and context/gate status
+log_company_workforce,Company context,,Source factor; retain raw signal and context/gate status
+company_broad_industry,Company context,,Source factor; retain raw signal and context/gate status
+ownership_listing_type_2025,Company context,,Source factor; retain raw signal and context/gate status
+tech_x_computer_math_intensity,Derived interactions,,Inherit soc_computer_math_jobs_per_1000
+financials_x_finance_share,Derived interactions,,Inherit cbp_finance_insurance_share_2023
+health_care_x_health_share,Derived interactions,,Inherit cbp_health_social_share_2023
+industrial_x_manufacturing_share,Derived interactions,,Inherit cbp_manufacturing_share_2023
+cbp_management_employment_share_2023,Management-company industry,Q078;Q079;Q080,Source factor; retain raw signal and context/gate status
+bds_establishment_entry_rate_2023,Business dynamics,Q081;Q082;Q083,Source factor; retain raw signal and context/gate status
+bds_establishment_exit_rate_2023,Business dynamics,Q084;Q085;Q086,Source factor; retain raw signal and context/gate status

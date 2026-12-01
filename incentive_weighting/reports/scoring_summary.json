@@ -1,0 +1,27 @@
+{
+  "version": "2.0",
+  "date": "2026-11-30",
+  "factor_rows": 42,
+  "source_factors": 38,
+  "dependent_inputs": 4,
+  "practical_rows": 44,
+  "pathways": 100,
+  "dimensions": 8,
+  "scenario_cases": 240,
+  "ranked_factors": 13,
+  "predictive_share_total": 100.0,
+  "adjusted_share_total": 100.0,
+  "raw_combined_total": 19.041894632668,
+  "predictive_mass_with_modeled_pathway": 44.32119836402343,
+  "factor_assessment_coverage_pct": 100,
+  "empirical_local_factor_effect_coverage_pct": 0,
+  "scoring_sources": 11,
+  "new_model_fits": 0,
+  "interpretation": "Conditional relative investment directions; no causal/budget interpretation",
+  "input_hashes": {
+    "incentive_weighting/config/scoring_rubric.json": "52f3fb50e6c312d553516bd23c48a28be45d1781c56429ed947932077b468091",
+    "incentive_weighting/config/program_profiles.json": "eda00fba8f331d15c3c4eebcf87ef010cf0b523c62f0f67c01451b3b4fc0b343",
+    "incentive_weighting/sources/scoring_sources.json": "7c06e4a64aa8a5e70e81c04640b56dbed9c1a52c705f4bf525ee82c30de1afc1",
+    "incentive_weighting/scripts/application_build.py": "6c7ba9bd4318acd6b3200cc0b11b6a69523c220c65bd4a31304e58817173cda2"
+  }
+}

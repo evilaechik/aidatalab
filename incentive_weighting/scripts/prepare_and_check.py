@@ -277,4 +277,4 @@ The [complete CSV](tables/parameter_assessment.csv) contains required first-stag
 
 
 if __name__=='__main__':
-    main()
+    raise SystemExit('Retired version-1 research generator. Use: sh incentive_weighting/run.sh build ; sh incentive_weighting/run.sh verify. Original source is preserved in archive/2026-11-28_application_v1.zip.')

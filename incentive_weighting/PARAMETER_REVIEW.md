@@ -1,3 +1,5 @@
+> Background research snapshot: 28 November 2026. Current version-2 indices and deliverables are in [README.md](README.md), [SCORING_FRAMEWORK.md](SCORING_FRAMEWORK.md) and [SCORING_SOURCES.md](SCORING_SOURCES.md). This retained research content is not the current numerical-results specification.
+
 # Assessment of all 42 R1 inputs
 
 These are preliminary **analyst judgments grounded in program rules and mechanism evidence**, not final estimated weights. Control and exact-metric proximity use the 0–3 anchors in [the framework](SCORING_FRAMEWORK.md). U/unknown is required where a program-specific effect cannot be estimated; the final numerical-weight column in the CSV remains empty for every input. A zero proximity rating means the identified tool does not directly establish a change in this measurement, not that all public policy has no effect.

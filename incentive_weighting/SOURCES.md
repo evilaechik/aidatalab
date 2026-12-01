@@ -1,3 +1,5 @@
+> Background research snapshot: 28 November 2026. Current version-2 indices and deliverables are in [README.md](README.md), [SCORING_FRAMEWORK.md](SCORING_FRAMEWORK.md) and [SCORING_SOURCES.md](SCORING_SOURCES.md). This retained research content is not the current numerical-results specification.
+
 # Sources and review scope
 
 Reviewed 28 November 2026. Primary research and official sources only support the findings. This targeted review does not certify every project or constitute a full systematic review. Access limitations are recorded rather than silently filled with secondary claims.
